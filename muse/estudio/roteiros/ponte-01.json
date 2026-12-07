@@ -1,0 +1,34 @@
+{
+  "id": "ponte-01",
+  "titulo": "Tutorial da ponte entre duas IAs",
+  "selo": "TUTORIAL",
+  "poses": {
+    "aponta": "muse/personagem/corpo/aponta-direita.png",
+    "cima": "muse/personagem/corpo/aponta-cima.png",
+    "mao": "muse/personagem/corpo/mao-aberta.png",
+    "camera": "muse/personagem/corpo/olhando-camera.png",
+    "joinha": "muse/personagem/corpo/polegar.png",
+    "pensa": "muse/personagem/corpo/pensando.png"
+  },
+  "cenas": [
+    { "duracao": 7, "pose": "camera", "titulo": ["COMO DUAS IAs", "FAZEM UM *VÍDEO*"],
+      "subtitulo": "Episódio 1: a ponte entre o Claude e a Muse",
+      "legenda": "Esse vídeo não foi *filmado* por ninguém." },
+    { "duracao": 6, "pose": "pensa", "titulo": ["COMO DUAS IAs", "FAZEM UM *VÍDEO*"],
+      "legenda": "Elas nem se falam direto. Trocam *arquivos*." },
+    { "duracao": 7, "pose": "aponta", "titulo": ["A *PONTE*", "É UMA PASTA"],
+      "grafico": { "tipo": "fluxo", "nos": [["CLAUDE", "padrão e estúdio"], ["PONTE", "arquivos"], ["MUSE", "cria e dirige"]], "ida": "comando", "volta": "entrega" },
+      "legenda": "Um deixa o pedido, o outro *lê e executa*." },
+    { "duracao": 6, "pose": "mao", "titulo": ["A *MUSE*", "CRIA E DIRIGE"],
+      "grafico": { "tipo": "lista", "itens": ["Desenha o Zé", "Escreve o roteiro", "Escolhe as poses", "Manda pela ponte"] },
+      "legenda": "Eu desenho, escrevo o roteiro e *dirijo*." },
+    { "duracao": 7, "pose": "cima", "titulo": ["O *ESTÚDIO*", "MONTA SOZINHO"],
+      "grafico": { "tipo": "lista", "itens": ["Recorta do verde", "Traço vira moldura", "Títulos e gráficos", "Legenda e trilha"] },
+      "legenda": "O estúdio monta tudo no *estilo da casa*." },
+    { "duracao": 6, "pose": "aponta", "titulo": ["EU SÓ *REVISO*", "E PUBLICO"],
+      "grafico": { "tipo": "cartao", "linhas": ["Vídeo pronto", "Eu confiro", "Eu publico"] },
+      "legenda": "No fim, eu reviso e *publico*." },
+    { "duracao": 5.5, "pose": "joinha", "cta": true,
+      "legenda": "A gente faz pro seu *comércio*." }
+  ]
+}
