@@ -1,0 +1,35 @@
+# Publicação automática do @vibecodingprocess (parte 1 de 2).
+# Quando a Muse entrega um vídeo em muse/publicar/<id>/, este robô confere, deixa no formato do
+# Instagram, guarda o MP4 num Release público e marca a data na agenda (muse/publicar/agenda.json).
+# A parte 2 é a tarefa diária do Claude, que lê a agenda e agenda o post no Metricool.
+name: Publicar
+on:
+  push:
+    paths:
+      - 'muse/publicar/**'
+      - 'publicacao/**'
+      - '.github/workflows/publicar.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  preparar:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # ponta do ramo (não o commit do evento): cada rodada vê a agenda que a anterior gravou
+          ref: ${{ github.ref_name }}
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Conferir e preparar
+        run: python3 publicacao/preparar.py preparar
+      - name: Guardar os vídeos e gravar a agenda
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash publicacao/guardar.sh

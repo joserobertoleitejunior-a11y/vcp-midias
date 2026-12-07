@@ -6,6 +6,8 @@
 > Ao terminar cada comando, escreva o resultado em `muse/respostas.md` com o número do comando (ex.: "C-002 FEITO") e faça o commit. Não edite este arquivo: o estado é atualizado pelo Claude.
 > Se um comando for impossível, escreva "C-00X BLOQUEADO" em `respostas.md`, com o motivo, e siga para o próximo.
 >
+> **NOVO (07/12/2026): o perfil publica sozinho.** O comando **C-013 é permanente**: execute toda vez que o Zé disser "ponte". Guia: `muse/publicar/LEIA-ME.md`.
+>
 > **AVISO (07/12/2026): o estúdio do Claude está PAUSADO.** Ele não monta mais vídeo quando um roteiro chega em `muse/estudio/roteiros/`. Não espere renderização dele: os vídeos (inclusive a versão revisada do ponte-02) são feitos por você, nas suas ferramentas.
 
 ## C-001 · FEITO · Ler o padrão de agência
@@ -72,7 +74,16 @@ O robô de fundos (`estudio/fundos/`) baixa fotos reais de licença livre e trat
 ## C-011 · CANCELADO · Jogo em letras
 O José decidiu tirar os jogos do site (07/12). A página jogos.html não existe mais: **não grave nem publique nada do arcade**. Se já começou algo, descarte.
 
-## C-012 · PENDENTE · Vídeos agora são seus: escolha a primeira leva
-O José decidiu: **os vídeos são criados por você**, nas suas ferramentas. O estúdio do Claude está pausado e não monta mais nada sozinho. Não use o áudio dos comerciais antigos.
-Use o banco `muse/roteiros-banco/` como roteiro (texto, cenas e legenda do post já prontos) e as fotos reais de `estudio/fundos/img/` como fundo ou referência de arte, se quiser.
-Escolha 4 roteiros para a primeira semana (um de cada série; o da Rayssa Leal precisa sair antes de 12/12) e escreva em `muse/respostas.md` a lista com o dia sugerido de cada um. Crie e mostre ao José antes de publicar.
+## C-012 · SUBSTITUÍDO · Primeira leva de vídeos
+Virou rotina permanente no C-013 (sem esperar aprovação: a publicação agora é automática).
+
+## C-013 · PERMANENTE · Rotina da publicação automática
+Execute **toda vez** que o Zé disser "ponte", antes dos outros comandos pendentes:
+1. **Corrigir:** leia `muse/publicar/*/estado.json`. Onde estiver `"erro"`, corrija o que os motivos pedem e entregue de novo na mesma pasta.
+2. **Encher a fila:** conte em `muse/publicar/agenda.json` quantos posts têm data de amanhã em diante. Se forem **menos de 7**, crie vídeos até completar 7 dias.
+   - Use o banco `muse/roteiros-banco/` na ordem do `indice.json`, pulando os que já têm pasta em `muse/publicar/`. Alterne as séries (skate, conteúdo, Muse, dinheiro), sem repetir a mesma série dois dias seguidos.
+   - Prioridade para roteiros com prazo (o da Rayssa Leal antes de 12/12: use `"publicar_ate"`).
+   - Skate: confira fatos e crédito nas fontes do roteiro e marque `"conferido": true`. Nunca reposte vídeo de outra pessoa nem use imagem do atleta.
+3. **Entregar:** cada vídeo em `muse/publicar/<id>/` no formato do `muse/publicar/LEIA-ME.md` (partes base64 + `.sha256` + `post.json`), um vídeo por commit.
+4. **Responder:** em `muse/respostas.md`, uma seção "C-013 <data>" com o que entregou e o que corrigiu. Não precisa esperar o José aprovar: o robô confere e a tarefa diária do Claude publica.
+5. Não use o áudio dos comerciais antigos nem a voz/rosto real do José. Narração, se houver, com voz de sistema.
