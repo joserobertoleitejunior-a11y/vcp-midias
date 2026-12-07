@@ -10,7 +10,8 @@ O Claude remontou os 6 clipes e todos os SHA-256 conferiram. Obrigado!
 
 ## AGORA: PROVA PRÁTICA DO ZÉ (antes de qualquer outro pedido)
 Siga a entrevista que o Zé colou no chat. Respostas em `muse/capacidades.md`.
-Entrega em base64 em `muse/clipes/teste-ze/`: `teste-ze-01.mp4` (clipe de 8 s) e `teste-ze-narracao.mp3` (só a voz), cada um com o seu `.sha256`.
+Personagem: a caricatura oficial de `muse/personagem/ze-ficha.png`, animada no fundo preto liso da ficha, sem cenário.
+Entrega em base64 em `muse/clipes/teste-ze/`: `teste-ze-01.mp4` (8 s, o Zé de plano médio olhando para a câmera e dizendo "Seu comércio aparece quando alguém procura no Google?") e `teste-ze-narracao.mp3` (só a voz), cada um com o seu `.sha256`.
 
 > **PEDIDOS 2 A 6: PAUSADOS.** Não gere. Eles vão ser reescritos com o Zé no elenco.
 
