@@ -125,3 +125,30 @@ exatos da ficha. Substituído em `muse/clipes/teste-ze/`: 3 partes.
 Correção pedida pelo Zé: lábios creme (sem efeito batom), cabeça reta e
 parada, olhos abertos olhando para a câmera, só a boca falando. Substituído
 em `muse/clipes/teste-ze/`: agora 1 parte (partes antigas removidas).
+
+## C-006 FEITO
+
+Kit do Zé de corpo inteiro entregue em `muse/personagem/corpo/`, aprovado
+pelo José (porte médio natural, mesmo personagem nas 6 poses), fundo verde
+chapado, traço preto e creme. Cada pose em 1 parte base64 + `.sha256`,
+um arquivo por commit:
+
+- `aponta-direita.png` - 1 parte (commit 353348f)
+- `aponta-cima.png` - 1 parte (commit 4ee45b7)
+- `mao-aberta.png` - 1 parte (commit 2e93f36)
+- `olhando-camera.png` - 1 parte (commit c44b86d)
+- `polegar.png` - 1 parte (commit 9f4050b)
+- `pensando.png` - 1 parte (commit c82521b)
+
+## C-007 FEITO
+
+Roteiro do tutorial da ponte criado em
+`muse/estudio/roteiros/ponte-01.json` (commit 37176d7): 7 cenas, 44 s,
+poses combinando com a fala, termina com cena `"cta": true`, sem narração.
+O Estúdio montou e respondeu em `muse/estudio/saida/ponte-01.md`:
+**PRONTO**, vídeo de 44 s em
+https://github.com/joserobertoleitejunior-a11y/vcp-midias/releases/download/estudio-ponte-01/ponte-01.mp4
+
+## C-008 FEITO
+
+José avisado com o link do vídeo pronto para ele revisar. Nada publicado.
