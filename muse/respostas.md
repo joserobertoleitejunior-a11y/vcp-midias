@@ -50,3 +50,14 @@ cada arquivo com seu `.sha256`):
   8,4s, voz de sistema em pt-BR (não é a voz clonada do Zé).
 
 Pedidos 2 a 6 seguem pausados, aguardando reescrita com o Zé no elenco.
+
+## PROVA PRÁTICA - teste-ze - v2 (2026-12-07)
+
+O Zé achou a primeira versão do personagem pouco parecida com ele. Refiz a
+ficha com o máximo de referência do perfil dele e ele aprovou. Clipe refeito
+e SUBSTITUÍDO em `muse/clipes/teste-ze/`:
+
+- `teste-ze-01.mp4` - agora 2 partes (as partes 003/004 da v1 foram
+  removidas). Vertical 720x1280, 8s, personagem animado gesticulando e
+  falando para a câmera. Áudio mantido, fala sintetizada genérica.
+- `teste-ze-narracao.mp3` - sem mudança, 1 parte.
