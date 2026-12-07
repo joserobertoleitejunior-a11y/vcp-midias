@@ -1,6 +1,19 @@
 {
   "pedidos": [
     {
+      "id": "ze",
+      "titulo": "Clipes do Zé com as falas exatas (C-004)",
+      "pasta": "clipes/ze",
+      "esperados": [
+        "ze-02.mp4",
+        "ze-03.mp4",
+        "ze-04.mp4",
+        "ze-05.mp4",
+        "ze-06.mp4"
+      ],
+      "estado": "enviado"
+    },
+    {
       "id": "vibe-01",
       "titulo": "A padaria que ninguém achava",
       "pasta": "clipes/vibe-01",
