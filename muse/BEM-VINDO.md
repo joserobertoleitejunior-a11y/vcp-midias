@@ -39,3 +39,13 @@ O Claude remonta, confere o hash e edita. Se o hash não conferir, ele avisa qua
 
 ## Continuidade
 Quando um pedido tiver personagem fixo, use exatamente a mesma descrição em todos os clipes dele.
+
+## Elenco fixo
+- **ZÉ (protagonista):** o dono do perfil, uma pessoa real. Ele autorizou o uso do rosto e da voz dele nos vídeos do perfil Vibe Coding Process, e só neles. Roupa padrão: camiseta preta lisa. Jeito: simpático, direto, fala como quem conversa com o cliente no balcão.
+- **Dono de comércio e cliente:** personagens criados por você. Depois de definidos, use sempre a mesma descrição, palavra por palavra.
+
+## Privacidade (regra sem exceção)
+Este repositório é **público**. Nunca grave aqui as fotos do Zé, as gravações da voz dele, a ficha de rosto ou o modelo da voz clonada. Esse material fica só no chat com o Zé. No GitHub vão apenas os vídeos e áudios finais de cada pedido.
+
+## Áudio
+Narração (só a voz, sem vídeo) segue o mesmo protocolo: `<nome>.mp3.b64.001`, `.002` ... + `<nome>.mp3.sha256`.

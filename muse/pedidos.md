@@ -5,8 +5,14 @@ luz quente e dourada, câmera lenta e cinematográfica, final do clipe "respiran
 Entrega: em base64 por partes, como explicado em BEM-VINDO.md ("Entrega dos vídeos").
 Faça UM pedido por vez, na ordem. Ao terminar, marque o pedido como FEITO em respostas.md.
 
-## PEDIDO 1 - vibe-01 - Padaria (JÁ GERADO)
-Os 6 clipes já existem. Falta só entregar em base64 em `muse/clipes/vibe-01/` (vibe-01-01.mp4 ... vibe-01-06.mp4).
+## PEDIDO 1 - vibe-01 - Padaria - RECEBIDO
+O Claude remontou os 6 clipes e todos os SHA-256 conferiram. Obrigado!
+
+## AGORA: PROVA PRÁTICA DO ZÉ (antes de qualquer outro pedido)
+Siga a entrevista que o Zé colou no chat. Respostas em `muse/capacidades.md`.
+Entrega em base64 em `muse/clipes/teste-ze/`: `teste-ze-01.mp4` (clipe de 8 s) e `teste-ze-narracao.mp3` (só a voz), cada um com o seu `.sha256`.
+
+> **PEDIDOS 2 A 6: PAUSADOS.** Não gere. Eles vão ser reescritos com o Zé no elenco.
 
 ## PEDIDO 2 - vibe-02 - Bastidores: duas IAs (sem rostos, só mãos e ambientes)
 Pasta `muse/clipes/vibe-02/`:
