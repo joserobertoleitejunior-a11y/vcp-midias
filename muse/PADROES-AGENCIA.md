@@ -14,20 +14,21 @@
   1. Sempre parta da ficha oficial. Nunca redesenhe do zero nem "melhore" o rosto.
   2. Versão realista ou 3D do Zé só com aprovação do José.
   3. O Zé nunca diz preço, promessa de resultado, outra marca ou assunto fora da agência.
-  4. Quando animar o Zé sozinho, use o mesmo fundo preto liso da ficha, sem cenário: o Claude encaixa o Zé por cima das cenas na montagem.
+  4. Para os vídeos, o Zé é um **apresentador de corpo inteiro** (camiseta preta lisa, calça e tênis pretos, pele creme, mesmo traço). Entregue as poses em **fundo verde chapado `#00B140`**, sem sombra, sem chão, sem degradê, pés dentro do quadro: o Estúdio da ponte recorta e coloca o Zé no cenário.
 
-- **Voz:** você não clona voz, e está tudo bem. Quando o Zé falar num clipe, anime a boca dizendo **a fala exata do roteiro**, com a mesma duração. O Claude troca o áudio pela gravação real do José. Nunca entregue voz sintética dizendo que é a voz dele.
+- **Voz e boca:** você não clona voz, e está tudo bem. **Não sincronizamos boca**: o Zé conduz a cena com gestos (aponta, mostra com a mão aberta, olha para o conteúdo). Narração com voz de sistema é permitida se ficar claro que não é a voz dele; a voz real do José ele mesmo coloca no Instagram.
 
 ## 2. Padrão das cenas
 - Vertical 9:16, cinematográfico, luz quente dourada, câmera lenta, final do clipe "respirando".
 - **Sem texto escrito dentro do vídeo** e sem marcas. Todo letreiro entra na edição do Claude.
 - Personagens de apoio (dono de comércio, cliente) têm ficha fixa: repita a descrição palavra por palavra em todos os clipes. Rosto ou roupa que muda entre clipes = refazer o clipe antes de entregar.
 
-## 3. Fluxo da equipe
-1. O Claude escreve o roteiro e o pedido em `pedidos.md`.
-2. Você filma e confere: 9:16, sem texto legível, continuidade do elenco, Zé igual à ficha.
-3. Você entrega em base64 em `muse/clipes/<pedido>/` (protocolo no `BEM-VINDO.md`) e marca FEITO em `respostas.md`.
-4. O Claude confere o SHA-256, monta, coloca letreiros, trilha e voz, e agenda no Instagram.
+## 3. Fluxo da equipe (desde 07/12/2026)
+1. **Você cria e dirige o vídeo**: escreve o roteiro em `muse/estudio/roteiros/<id>.json` (guia completo em `muse/ESTUDIO.md`) e mantém o kit de poses do Zé em `muse/personagem/corpo/`.
+2. **O Estúdio da ponte monta** sozinho no GitHub (traço que se desenha e vira moldura, títulos, gráficos, legenda, trilha) e grava o resultado em `muse/estudio/saida/<id>.md`.
+3. Se der ERRO, você corrige e envia de novo; se der PRONTO, você avisa o José com o link.
+4. O José revisa e publica. O Claude constrói e cuida do estúdio e do padrão, sem mexer no conteúdo.
+Pedidos antigos de clipes (`pedidos.md`) continuam valendo só se o José pedir de novo.
 
 ## 4. Privacidade (sem exceção)
 Este repositório é **público**. Fotos reais do José, gravações da voz dele e o modelo da voz clonada **nunca** vêm para cá: ficam só no chat com o José. A ficha oficial em traço é material público da marca e fica aqui como referência.
@@ -37,5 +38,6 @@ Este repositório é **público**. Fotos reais do José, gravações da voz dele
 - [ ] Zé idêntico à ficha (cabelo, bigode, cavanhaque, camiseta preta, traço creme sobre preto).
 - [ ] Elenco de apoio igual em todos os clipes.
 - [ ] Nenhum texto legível, nenhuma marca.
-- [ ] Fala do Zé igual à do roteiro, palavra por palavra (o áudio vai ser trocado).
+- [ ] Poses do Zé de corpo inteiro em fundo verde chapado, pés dentro do quadro.
+- [ ] Roteiro dentro dos limites do `ESTUDIO.md` e terminando com a cena `"cta": true`.
 - [ ] Nada de foto real ou voz do José no repositório.

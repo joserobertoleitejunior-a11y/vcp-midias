@@ -1,0 +1,52 @@
+{
+  "id": "exemplo-estudio",
+  "titulo": "Exemplo do formato (teste do estúdio, não é para publicar)",
+  "selo": "TUTORIAL",
+  "poses": {
+    "aponta": "muse/personagem/corpo/aponta-direita.png"
+  },
+  "cenas": [
+    {
+      "duracao": 7,
+      "pose": "aponta",
+      "titulo": ["COMO DUAS IAs", "FAZEM UM *VÍDEO*"],
+      "subtitulo": "Episódio 1: a ponte entre o Claude e a Muse",
+      "legenda": "Esse vídeo não foi filmado por ninguém."
+    },
+    {
+      "duracao": 7,
+      "pose": "aponta",
+      "titulo": ["COMO DUAS IAs", "FAZEM UM *VÍDEO*"],
+      "subtitulo": "Episódio 1: a ponte entre o Claude e a Muse",
+      "grafico": { "tipo": "fluxo", "nos": [["MUSE", "cria e dirige"], ["GITHUB", "a ponte"], ["ESTÚDIO", "monta"]], "ida": "roteiro", "volta": "vídeo" },
+      "legenda": "A Muse escreve o roteiro e manda pela *ponte*."
+    },
+    {
+      "duracao": 5,
+      "pose": "aponta",
+      "titulo": ["O QUE O", "*ESTÚDIO* FAZ"],
+      "grafico": { "tipo": "lista", "itens": ["Recorta o Zé", "Desenha o traço", "Escreve os títulos", "Monta o vídeo"] },
+      "legenda": "O estúdio aplica o nosso estilo."
+    },
+    {
+      "duracao": 4.5,
+      "pose": "aponta",
+      "titulo": ["QUANTO", "*DEMORA*?"],
+      "grafico": { "tipo": "numero", "valor": "5 min", "rotulo": "do roteiro ao vídeo pronto" },
+      "legenda": "Poucos minutos depois, o vídeo volta *pronto*."
+    },
+    {
+      "duracao": 5,
+      "pose": "aponta",
+      "titulo": ["SEU NEGÓCIO", "NO *CELULAR*"],
+      "grafico": { "tipo": "cartao", "linhas": ["Aparece no Google", "Cardápio no celular", "Pedido no *WhatsApp*"] },
+      "legenda": "E tudo isso serve pro seu comércio."
+    },
+    {
+      "duracao": 5.5,
+      "pose": "aponta",
+      "cta": true,
+      "legenda": "A gente faz pro seu *comércio*."
+    }
+  ]
+}

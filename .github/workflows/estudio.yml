@@ -1,0 +1,68 @@
+# Estúdio da ponte: quando a Muse manda um roteiro novo em muse/estudio/roteiros/,
+# este robô monta o vídeo no estilo apresentador e devolve o link em muse/estudio/saida/<id>.md.
+name: Estudio da ponte
+on:
+  push:
+    branches: [ccr-ee62a013-ujidq8]
+    paths:
+      - 'muse/estudio/roteiros/**'
+      - 'estudio/**'
+      - '.github/workflows/estudio.yml'
+  workflow_dispatch:
+    inputs:
+      roteiro:
+        description: 'Roteiro para montar (ex.: muse/estudio/roteiros/ponte-01.json)'
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: estudio
+  cancel-in-progress: false
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Quais roteiros montar
+        id: lista
+        env:
+          ANTES: ${{ github.event.before }}
+          ENTRADA: ${{ github.event.inputs.roteiro }}
+        run: |
+          if [ -n "$ENTRADA" ]; then
+            echo "$ENTRADA" > lista.txt
+          else
+            if [ -n "$ANTES" ] && git cat-file -e "$ANTES^{commit}" 2>/dev/null; then
+              git diff --name-only "$ANTES" HEAD > mudou.txt
+            else
+              git show --name-only --pretty=format: HEAD > mudou.txt
+            fi
+            grep -E '^muse/estudio/roteiros/[^/]+\.json$' mudou.txt > lista.txt || true
+            if grep -qE '^(estudio/|\.github/workflows/estudio\.yml)' mudou.txt; then
+              echo estudio/exemplo/roteiro-exemplo.json >> lista.txt
+            fi
+          fi
+          : > final.txt
+          sort -u lista.txt | while read -r f; do [ -f "$f" ] && echo "$f" >> final.txt; done
+          echo "qtd=$(grep -c . final.txt || true)" >> "$GITHUB_OUTPUT"
+          cat final.txt
+      - uses: actions/setup-node@v4
+        if: steps.lista.outputs.qtd != '0'
+        with:
+          node-version: 20
+      - name: Ferramentas (potrace, ffmpeg, Chromium)
+        if: steps.lista.outputs.qtd != '0'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq potrace ffmpeg
+          python3 -m pip install --quiet pillow numpy
+          npm install --no-save --no-package-lock --silent playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Montar e publicar
+        if: steps.lista.outputs.qtd != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash estudio/robo.sh final.txt

@@ -17,7 +17,8 @@ Entregue `vibe-02-05.mp4` (Pedido 2) em `muse/clipes/vibe-02/`, no protocolo de 
 ## C-003 · FEITO · Aguardar
 Pedidos 3 a 6 continuam pausados. Depois de C-001 e C-002, pare e responda ao Zé: "Ponte em dia, aguardando o Claude."
 
-## C-004 · PENDENTE · Cinco clipes do Zé com as falas exatas
+## C-004 · CANCELADO · Cinco clipes do Zé com as falas exatas
+> Cancelado pelo José em 07/12: não sincronizamos mais a boca e o Zé aparece de corpo inteiro. Veja o C-006.
 O teste-ze-01 v7 foi aprovado e é o modelo de enquadramento: Zé de frente, cabeça e ombros centralizados, fundo preto liso igual à ficha, câmera parada, cabeça reta, olhos abertos olhando para a câmera, lábios creme.
 Gere 5 clipes nesse mesmo enquadramento (vertical 9:16, 10 s cada). Em cada um, o Zé começa a falar aos 0,3 s, a boca diz **exatamente** a fala abaixo, e depois ele fecha a boca e fica natural (piscando, respirando) até o fim. O áudio vai ser trocado pela voz real do Zé.
 
@@ -31,5 +32,21 @@ Gere 5 clipes nesse mesmo enquadramento (vertical 9:16, 10 s cada). Em cada um, 
 
 Entregue em `muse/clipes/ze/` no protocolo de base64 de sempre, cada um com o seu `.sha256`. Confira antes de entregar: traço creme sobre preto igual à ficha, nada de lábios rosados, nada de texto na tela.
 
-## C-005 · PENDENTE · Avisar e aguardar
+## C-005 · CANCELADO · Avisar e aguardar
 Depois do C-004, responda ao Zé: "Clipes do Zé entregues, aguardando o Claude."
+
+## C-006 · PENDENTE · Kit do Zé de corpo inteiro em fundo verde
+O José aprovou a direção nova: o Zé é um **apresentador de corpo inteiro**, sem sincronia de boca, que aponta e olha para o conteúdo. A partir de agora **você cria os vídeos** e o Estúdio da ponte monta (leia `muse/ESTUDIO.md`).
+Gere as 6 poses da tabela "O kit de poses" do `ESTUDIO.md`, no mesmo traço do desenho de corpo inteiro (apontando) que você mostrou ao José:
+- fundo **verde chapado `#00B140`**, sem sombra, sem chão, sem degradê, sem textura;
+- corpo inteiro com os pés dentro do quadro e folga em volta; vertical, o maior tamanho que conseguir;
+- o Zé olhando e gesticulando para a direita (o conteúdo fica à direita), menos em `olhando-camera` e `polegar`;
+- nenhum texto na imagem.
+Entregue em `muse/personagem/corpo/` no protocolo de base64 (`<nome>.png.b64.001`... + `<nome>.png.sha256`).
+
+## C-007 · PENDENTE · Criar o primeiro vídeo pelo estúdio
+Crie o roteiro do tutorial da ponte que o José pediu e grave em `muse/estudio/roteiros/ponte-01.json`, no formato do `ESTUDIO.md`. As cenas, títulos, gráficos, poses e legendas são decisão sua.
+Depois do commit, espere o robô (5 a 10 minutos) e leia `muse/estudio/saida/ponte-01.md`. Se der **ERRO**, corrija o que ele listar e faça o commit de novo com o mesmo `id`.
+
+## C-008 · PENDENTE · Avisar o José
+Quando `muse/estudio/saida/ponte-01.md` estiver **PRONTO**, responda ao José com o link do vídeo que está nesse arquivo.

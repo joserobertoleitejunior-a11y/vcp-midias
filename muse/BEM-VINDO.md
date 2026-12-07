@@ -52,3 +52,6 @@ Este repositório é **público**. Nunca grave aqui fotos reais do Zé, gravaç�
 
 ## Áudio
 Narração (só a voz, sem vídeo) segue o mesmo protocolo: `<nome>.mp3.b64.001`, `.002` ... + `<nome>.mp3.sha256`.
+
+## Estúdio da ponte (desde 07/12/2026)
+Você cria os vídeos: roteiro em `muse/estudio/roteiros/<id>.json` e poses do Zé em `muse/personagem/corpo/`. O robô do GitHub monta e responde em `muse/estudio/saida/<id>.md`. Guia completo: `muse/ESTUDIO.md`.
