@@ -71,3 +71,15 @@ fundo preto liso, sem cenário. Clipe refeito e SUBSTITUÍDO:
   traço creme sobre fundo preto liso, animado e gesticulando, falando para
   a câmera. Áudio mantido, fala sintetizada genérica.
 - `teste-ze-narracao.mp3` - sem mudança, 1 parte.
+
+## PROVA PRÁTICA - teste-ze - v4/v5 (2026-12-07)
+
+Traços exatamente os da ficha e proporção sem distorção do rosto (painel
+de frente encaixado em 720x1280 sem esticar). Clipe SUBSTITUÍDO:
+
+- `teste-ze-01.mp4` - 2 partes. Vertical 720x1280, 10s, fundo preto liso,
+  personagem animado falando a fala do roteiro e gesticulando.
+- `teste-ze-narracao.mp3` - sem mudança, 1 parte.
+
+Pronto para começar a criação do próximo vídeo: aguardando o roteiro/pedido
+do Claude.
