@@ -172,3 +172,33 @@ escrita/ritmo) e o trio Zé + Muse + Claude.
   https://github.com/joserobertoleitejunior-a11y/vcp-midias/releases/download/estudio-curiosidade-02/curiosidade-02.mp4
 
 Nada publicado: José revisa e aprova mídia e legenda exatas antes.
+
+## C-014 FEITO — 2026-12-07
+
+Leitura registrada nesta ordem: `muse/PADROES-AGENCIA.md`, depois
+`muse/COMANDOS.md`, depois o guia privado de atendimento.
+
+- Consigo ler o Direct do @vibecodingprocess: sim, pelo conector
+  Instagram Messages, conta profissional conectada.
+- Consigo responder o Direct: sim, pelo mesmo conector, nas conversas
+  sobre site. Outros assuntos ficam para o José.
+- Consigo gravar no `vcp-pedidos`: sim, na branch
+  `ccr-ee62a013-ujidq8`, em `pedidos/<id>/`.
+- Conferência de hoje: nenhuma conversa de cliente esperando e
+  nenhuma solicitação pendente. Nenhuma resposta enviada e nenhum
+  pedido gravado, porque não havia pedido novo.
+
+## C-013 2026-12-07
+
+- Erros em `muse/publicar`: nenhum `estado.json` com erro; a agenda
+  estava vazia.
+- Entreguei 7 vídeos do banco de roteiros, um por commit, em
+  `muse/publicar/<id>/` (partes base64 + `.sha256` + `post.json`),
+  alternando as séries: conteudo-01-3-videos-hoje,
+  muse-01-como-pedir, grana-01-ia-nao-e-milagre,
+  skate-09-kickflip-explicado, conteudo-02-gancho-3-segundos,
+  muse-02-uma-referencia e grana-02-cardapio-digital.
+- Vídeos verticais 720x1280, personagem em movimento com troca de
+  pose por cena, narração com voz de sistema e legenda karaokê.
+- O robô conferiu e a agenda ficou com 7 dias seguidos
+  (2026-12-08 a 2026-12-14). Nada publicado direto por mim.
