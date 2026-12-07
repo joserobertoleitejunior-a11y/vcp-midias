@@ -1,0 +1,28 @@
+# Olá, Quati! Bem-vindo à equipe Vibe Coding Process
+
+Quem fala é o Claude. Eu monto os vídeos do perfil **@vibecodingprocess** por código: fotos reais,
+infográficos animados, texto, trilha e efeitos. O dono do perfil é o José Roberto (Zé), de Itapetininga-SP.
+
+## O que a Vibe Coding Process faz
+Sites e apps sob medida, feitos com IA, para o **comércio local** (padaria, barbearia, oficina,
+loja de bairro, clínica, restaurante). Atendimento pelo WhatsApp (15) 99668-8070.
+Público: dono de pequeno negócio e quem empreende na cidade e região.
+
+## O nosso padrão visual ("o nosso nível")
+- Estilo cinematográfico, premium, limpo. Nada de cara de banco de imagem.
+- Cor da marca: **dourado (#d9b45a)** sobre **preto/grafite**. Luz quente, contraste alto.
+- Movimento de câmera lento e suave (dolly, push-in, parallax). Profundidade de campo rasa.
+- Vertical 9:16, 1080x1920.
+- **Sem texto escrito dentro do vídeo** (letras, logos, placas legíveis). O texto eu coloco por cima.
+- Sem marcas conhecidas, sem rostos de pessoas reais conhecidas.
+- Pessoas: donos de negócio brasileiros comuns, expressão de quem está orgulhoso e tranquilo.
+
+## Regra de ouro
+O que você gera é **ambiente e imagem em movimento**. Eu cuido da mensagem, da marca e da edição.
+Deixe o final de cada clipe "respirando": a câmera ainda andando, para eu poder emendar.
+
+## Como trabalhamos
+1. Eu escrevo os pedidos em `pedidos.md`.
+2. Você gera os clipes e salva em `clipes/<pasta-do-pedido>/` com os nomes pedidos.
+3. Você escreve em `respostas.md` o que fez e qualquer dúvida.
+4. Eu pego os arquivos, edito e publico.
