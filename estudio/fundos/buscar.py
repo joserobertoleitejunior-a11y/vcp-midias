@@ -33,6 +33,8 @@ W, H = 1080, 1920
 UA = 'EstudioFundos/1.0 (fundos de video; cliente generico)'
 SOMBRA = np.array([15, 14, 12], dtype=np.float32)
 LUZ = np.array([252, 234, 180], dtype=np.float32)
+# prazo de cada rodada: o robô para sozinho antes do limite da Action, grava o que já tem e a próxima rodada continua
+PRAZO = time.time() + 60 * float(os.environ.get('FUNDOS_MINUTOS', '18'))
 LICENCAS_OK = ('cc0', 'pdm', 'by')  # sem NC (não comercial), sem ND (não pode editar), sem SA (obrigaria a mesma licença no vídeo)
 
 
@@ -54,12 +56,27 @@ def gravar_json(caminho, dados):
         f.write('\n')
 
 
-def baixar(url, tentativas=3, limite=25_000_000):
+def no_prazo():
+    return time.time() < PRAZO
+
+
+def menor(url):
+    """Pede uma versão de ~2000-2560 px em vez do original gigante (Wikimedia e Flickr), para baixar rápido."""
+    m = re.match(r'^(https://upload\.wikimedia\.org/wikipedia/commons)/([0-9a-f])/([0-9a-f]{2})/([^/]+\.(?:jpe?g|png))$', url, re.I)
+    if m:
+        return f'{m.group(1)}/thumb/{m.group(2)}/{m.group(3)}/{m.group(4)}/2560px-{m.group(4)}'
+    m = re.match(r'^(https://(?:live|farm\d+)\.staticflickr\.com/.+/\d+_[0-9a-f]+)(?:_[a-z0-9]+)?\.jpg$', url, re.I)
+    if m:
+        return f'{m.group(1)}_k.jpg'
+    return url
+
+
+def baixar(url, tentativas=2, limite=25_000_000):
     ultimo = None
     for i in range(tentativas):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': '*/*'})
-            with urllib.request.urlopen(req, timeout=40) as r:
+            with urllib.request.urlopen(req, timeout=25) as r:
                 dados = r.read(limite + 1)
                 if len(dados) > limite:
                     raise ValueError('arquivo grande demais')
@@ -256,6 +273,10 @@ def main():
     agora = datetime.now(timezone.utc).strftime('%Y-%m-%d')
     novos, falhas = 0, 0
 
+    def salvar():
+        cat.sort(key=lambda f: f['id'])
+        gravar_json(CATALOGO, {'atualizado_em': agora, 'total': len(cat), 'fundos': cat})
+
     def guardar(cand, tema):
         nonlocal novos
         base = slug(tema)
@@ -263,7 +284,10 @@ def main():
         while f'{base}-{n:02d}' in ids:
             n += 1
         fid = f'{base}-{n:02d}'
-        dados = baixar(cand['origem_url'])
+        try:
+            dados = baixar(menor(cand['origem_url']), tentativas=1)
+        except Exception:  # noqa: BLE001  (a versão menor nem sempre existe: tenta o original)
+            dados = baixar(cand['origem_url'])
         jpg = tratar(dados, int(hashlib.md5(cand['chave'].encode()).hexdigest()[:8], 16))
         with open(os.path.join(IMG, f'{fid}.jpg'), 'wb') as fh:
             fh.write(jpg)
@@ -272,6 +296,7 @@ def main():
         ids.add(fid)
         chaves.add(cand['chave'])
         novos += 1
+        salvar()
         log('ok', fid, '<-', cand['fonte'], '|', cand['autor'], '|', cand['licenca'])
 
     # 1) escolhas da Muse
@@ -294,6 +319,8 @@ def main():
 
     # 2) buscas automáticas por tema, até completar a quantidade de cada um
     for t in temas:
+        if not no_prazo():
+            break
         tema, quer = t['tema'], int(t.get('quantidade', 3))
         tem = sum(1 for f in cat if f['tema'] == tema)
         if tem >= quer:
@@ -308,7 +335,7 @@ def main():
                 time.sleep(1.5)
         vistos = set()
         for cand in cands:
-            if tem >= quer:
+            if tem >= quer or not no_prazo():
                 break
             if cand['chave'] in chaves or cand['origem_url'] in vistos:
                 continue
@@ -323,11 +350,13 @@ def main():
         if tem < quer:
             log(f'tema "{tema}": só {tem} de {quer}')
 
-    cat.sort(key=lambda f: f['id'])
-    gravar_json(CATALOGO, {'atualizado_em': agora, 'total': len(cat), 'fundos': cat})
+    salvar()
     creditos(cat)
     previa(cat)
-    log(f'pronto: {len(cat)} fundos no catálogo ({novos} novos, {falhas} falhas)')
+    faltam = sum(max(0, int(t.get('quantidade', 3)) - sum(1 for f in cat if f['tema'] == t['tema'])) for t in temas)
+    log(f'pronto: {len(cat)} fundos no catálogo ({novos} novos, {falhas} falhas, faltam {faltam})')
+    if faltam and not no_prazo():
+        log('CONTINUAR: o prazo da rodada acabou; a próxima rodada continua de onde parou')
 
 
 if __name__ == '__main__':

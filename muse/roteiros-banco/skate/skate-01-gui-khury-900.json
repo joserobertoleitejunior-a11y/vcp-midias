@@ -1,0 +1,141 @@
+{
+ "id": "skate-01-gui-khury-900",
+ "serie": "skate",
+ "selo": "SKATE",
+ "titulo": "Gui Khury: kickflip body varial 900 de primeira",
+ "fundo": "pista-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "900 GRAUS",
+    "DE *PRIMEIRA*"
+   ],
+   "legenda": "Ó, o que o Gui Khury fez esse ano não é normal, não.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "900°",
+    "rotulo": "duas voltas e meia no ar"
+   },
+   "subtitulo": "X Games Sacramento 2026 · Best Trick Vert"
+  },
+  {
+   "duracao": 6,
+   "pose": "aponta",
+   "titulo": [
+    "TRÊS COISAS",
+    "AO MESMO *TEMPO*"
+   ],
+   "legenda": "Kickflip, body varial e 900. Tudo junto, numa manobra só.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "KICKFLIP",
+      "o shape gira"
+     ],
+     [
+      "BODY VARIAL",
+      "o corpo gira"
+     ],
+     [
+      "900",
+      "2 voltas e meia"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "O *SHAPE* VAI",
+    "PRUM LADO"
+   ],
+   "legenda": "O skate gira debaixo do pé, e o corpo gira separado dele.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Shape gira no eixo",
+     "Corpo troca de base",
+     "Pé reencontra o shape"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "E O DETALHE:",
+    "*MÃO QUEBRADA*"
+   ],
+   "legenda": "E segundo a cobertura, ele mandou isso com a mão quebrada.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Best Trick Vert",
+     "Acertou de *primeira*",
+     "Competindo machucado"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "pensa",
+   "titulo": [
+    "CURITIBANO",
+    "DE *OURO*"
+   ],
+   "legenda": "Brasileiro, de Curitiba, colecionando ouro no Best Trick.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "BR",
+    "rotulo": "Gui Khury, de Curitiba"
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "ISSO É",
+    "*TREINO*"
+   ],
+   "legenda": "Isso não é sorte. É mil quedas antes de acertar uma."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Ó, o que o Gui Khury fez esse ano não é normal, não. Kickflip, body varial e 900. Tudo junto, numa manobra só. O skate gira debaixo do pé, e o corpo gira separado dele. E segundo a cobertura, ele mandou isso com a mão quebrada. Brasileiro, de Curitiba, colecionando ouro no Best Trick. Isso não é sorte. É mil quedas antes de acertar uma. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "O Gui Khury mandou um kickflip body varial 900 nos X Games Sacramento 2026. Explico a manobra em 3 partes.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#skate #skateboarding #skatebrasil #manobra #itapetininga #vibecodingprocess #guikhury #xgames",
+ "fontes": [
+  "https://bleacherreport.com/articles/25447686-x-games-2026-full-results-medal-winners-and-best-trick-highlights",
+  "https://www.xgames.com/athletes/gui-khury/"
+ ],
+ "conferir": "Muse: antes de publicar, confira os fatos nas fontes com o seu navegador, ache o vídeo ORIGINAL (perfil oficial do atleta ou do evento) e coloque o link e o @ certo no post. Não baixe nem reposte o vídeo de ninguém. Se o perfil original permitir, dá para publicar como Remix do Instagram com o Zé comentando. Confirme: \"de primeira\" e \"mão quebrada\" (as fontes divergem na contagem de ouros seguidos; por isso o vídeo não cita número)."
+}

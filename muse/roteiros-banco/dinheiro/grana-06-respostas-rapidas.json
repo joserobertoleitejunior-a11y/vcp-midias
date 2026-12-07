@@ -1,0 +1,124 @@
+{
+ "id": "grana-06-respostas-rapidas",
+ "serie": "dinheiro",
+ "selo": "GRANA COM IA",
+ "titulo": "Respostas rápidas no WhatsApp Business",
+ "fundo": "celular-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "O CLIENTE",
+    "*ESPEROU*"
+   ],
+   "legenda": "Cliente que espera resposta compra no concorrente.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "rápido",
+    "rotulo": "quem responde primeiro vende"
+   },
+   "subtitulo": "Ideia 5 de serviço com IA"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "AS MESMAS",
+    "*PERGUNTAS*"
+   ],
+   "legenda": "Todo comércio responde as mesmas perguntas o dia inteiro.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Que horas abre?",
+     "Onde fica?",
+     "Tem tal coisa?",
+     "Entrega?"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "RESPOSTA",
+    "*PRONTA*"
+   ],
+   "legenda": "A IA escreve as respostas e você configura no WhatsApp Business.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "PERGUNTAS",
+      "frequentes"
+     ],
+     [
+      "IA",
+      "escreve"
+     ],
+     [
+      "ATALHO",
+      "no WhatsApp"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "MENSAGEM DE",
+    "*AUSÊNCIA*"
+   ],
+   "legenda": "Configura também a saudação e a mensagem de fora do horário.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Saudação",
+     "Fora do horário",
+     "Catálogo no *perfil*"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "SERVIÇO",
+    "*RÁPIDO*"
+   ],
+   "legenda": "Serviço rápido de fazer e que o dono sente no mesmo dia."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Cliente que espera resposta compra no concorrente. Todo comércio responde as mesmas perguntas o dia inteiro. A IA escreve as respostas e você configura no WhatsApp Business. Configura também a saudação e a mensagem de fora do horário. Serviço rápido de fazer e que o dono sente no mesmo dia. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Ideia de serviço com IA: respostas rápidas, saudação e mensagem de ausência no WhatsApp Business.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#rendaextra #ia #empreendedorismo #comerciolocal #itapetininga #vibecodingprocess",
+ "conferir": "Muse: não prometer valor de ganho nem dinheiro fácil. Sem preço no vídeo nem na legenda."
+}

@@ -1,0 +1,123 @@
+{
+ "id": "grana-01-ia-nao-e-milagre",
+ "serie": "dinheiro",
+ "selo": "GRANA COM IA",
+ "titulo": "IA não é dinheiro fácil: é ferramenta",
+ "fundo": "feira-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "DINHEIRO",
+    "COM *IA*?"
+   ],
+   "legenda": "Todo mundo promete dinheiro fácil com IA. Vou te falar a verdade.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Não é mágica",
+     "Não é *fácil*",
+     "É ferramenta"
+    ]
+   },
+   "subtitulo": "O jeito honesto"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "QUEM PAGA",
+    "É O *PROBLEMA*"
+   ],
+   "legenda": "Ninguém paga pela IA. As pessoas pagam pra resolver um problema.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "PROBLEMA",
+      "do cliente"
+     ],
+     [
+      "IA",
+      "acelera"
+     ],
+     [
+      "VOCÊ",
+      "resolve"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "OLHA EM",
+    "*VOLTA*"
+   ],
+   "legenda": "Olha o comércio da sua rua. Quantos não têm site nem foto boa?",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Sem site",
+     "Sem cardápio digital",
+     "Foto escura"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "A IA TE DÁ",
+    "*VELOCIDADE*"
+   ],
+   "legenda": "A IA te deixa fazer em horas o que levava dias. Esse é o ganho.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "dias → h",
+    "rotulo": "o mesmo trabalho, mais rápido"
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "pensa",
+   "titulo": [
+    "TRABALHO",
+    "CONTINUA *SENDO*"
+   ],
+   "legenda": "Mas continua sendo trabalho. E isso é bom."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Todo mundo promete dinheiro fácil com IA. Vou te falar a verdade. Ninguém paga pela IA. As pessoas pagam pra resolver um problema. Olha o comércio da sua rua. Quantos não têm site nem foto boa? A IA te deixa fazer em horas o que levava dias. Esse é o ganho. Mas continua sendo trabalho. E isso é bom. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Dinheiro com IA, o jeito honesto: ninguém paga pela IA, paga para resolver um problema. A IA te dá velocidade.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#rendaextra #ia #empreendedorismo #comerciolocal #itapetininga #vibecodingprocess",
+ "conferir": "Muse: não prometer valor de ganho nem dinheiro fácil. Sem preço no vídeo nem na legenda."
+}

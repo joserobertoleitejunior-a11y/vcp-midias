@@ -1,0 +1,130 @@
+{
+ "id": "muse-01-como-pedir",
+ "serie": "muse",
+ "selo": "MUSE",
+ "titulo": "Como pedir para a Muse: objetivo, público, formato e exemplo",
+ "fundo": "computador-03",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "PEDIR",
+    "DO *JEITO CERTO*"
+   ],
+   "legenda": "A Muse faz muita coisa. Mas o resultado depende de como você pede.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "OBJETIVO",
+      "o que você quer"
+     ],
+     [
+      "PÚBLICO",
+      "pra quem"
+     ],
+     [
+      "FORMATO",
+      "como sai"
+     ],
+     [
+      "EXEMPLO",
+      "parecido com"
+     ]
+    ]
+   },
+   "subtitulo": "O pedido em 4 partes"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "1. O",
+    "*OBJETIVO*"
+   ],
+   "legenda": "Primeiro o objetivo: vender, explicar ou chamar pro WhatsApp.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Vender",
+     "Explicar",
+     "Chamar no WhatsApp"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "2. PRA",
+    "*QUEM*"
+   ],
+   "legenda": "Depois pra quem é: dono de padaria não fala igual a skatista.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Idade",
+     "Cidade",
+     "O que ele *precisa*"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "3. FORMATO",
+    "4. *EXEMPLO*"
+   ],
+   "legenda": "Diga o formato e mande um exemplo do que você gostou.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Reels vertical",
+     "Duração",
+     "Link de referência"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "PEDIDO BOM",
+    "*RESULTADO* BOM"
+   ],
+   "legenda": "Pedido bom, resultado bom."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "A Muse faz muita coisa. Mas o resultado depende de como você pede. Primeiro o objetivo: vender, explicar ou chamar pro WhatsApp. Depois pra quem é: dono de padaria não fala igual a skatista. Diga o formato e mande um exemplo do que você gostou. Pedido bom, resultado bom. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Para pedir à Muse: objetivo, público, formato e um exemplo. Quanto mais claro o pedido, melhor o resultado.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#ia #inteligenciaartificial #muse #criacaodeconteudo #vibecodingprocess",
+ "conferir": "Muse: confira se cada passo descreve como você trabalha de verdade; ajuste o que não bater antes de publicar."
+}

@@ -1,0 +1,123 @@
+{
+ "id": "skate-05-maior-grind",
+ "serie": "skate",
+ "selo": "SKATE",
+ "titulo": "O maior grind em corrimão do mundo: 78 metros",
+ "fundo": "rua-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "78 METROS",
+    "DE *CORRIMÃO*"
+   ],
+   "legenda": "Sabe aquele corrimão da escadaria? Agora imagina ele com 78 metros.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "78 m",
+    "rotulo": "deslizando no ferro sem parar"
+   },
+   "subtitulo": "Recorde de julho de 2026"
+  },
+  {
+   "duracao": 6,
+   "pose": "aponta",
+   "titulo": [
+    "O QUE É",
+    "*GRIND*"
+   ],
+   "legenda": "Grind é quando o eixo do skate desliza no ferro, sem as rodas.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Pula no corrimão",
+     "Trava o eixo",
+     "Desliza até o fim"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "QUEM FEZ",
+    "E *ONDE*"
+   ],
+   "legenda": "Foi o tcheco Maxim Habanec, numa estrutura feita pro recorde.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Maxim Habanec",
+     "República Tcheca",
+     "Julho de 2026"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "O RECORDE",
+    "*ANTERIOR*"
+   ],
+   "legenda": "O recorde do Guinness antes era de uns 62 metros.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "ANTES",
+      "62 metros"
+     ],
+     [
+      "AGORA",
+      "78 metros"
+     ]
+    ],
+    "ida": "+16 m"
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "pensa",
+   "titulo": [
+    "EQUILÍBRIO",
+    "E *PACIÊNCIA*"
+   ],
+   "legenda": "Equilíbrio por quase dez segundos em cima de um ferro."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Sabe aquele corrimão da escadaria? Agora imagina ele com 78 metros. Grind é quando o eixo do skate desliza no ferro, sem as rodas. Foi o tcheco Maxim Habanec, numa estrutura feita pro recorde. O recorde do Guinness antes era de uns 62 metros. Equilíbrio por quase dez segundos em cima de um ferro. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Maxim Habanec, da República Tcheca, fez um grind de cerca de 78 metros (255,9 pés) em julho de 2026.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#skate #skateboarding #skatebrasil #manobra #itapetininga #vibecodingprocess #grind #recorde",
+ "fontes": [
+  "https://unofficialnetworks.com/2026/07/29/skateboarder-breaks-world-record-for-longest-grind-255-feet/"
+ ],
+ "conferir": "Muse: antes de publicar, confira os fatos nas fontes com o seu navegador, ache o vídeo ORIGINAL (perfil oficial do atleta ou do evento) e coloque o link e o @ certo no post. Não baixe nem reposte o vídeo de ninguém. Se o perfil original permitir, dá para publicar como Remix do Instagram com o Zé comentando. Confira se o recorde já foi homologado pelo Guinness e ajuste o texto do post se não foi."
+}

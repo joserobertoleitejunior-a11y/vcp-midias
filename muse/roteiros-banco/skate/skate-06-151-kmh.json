@@ -1,0 +1,126 @@
+{
+ "id": "skate-06-151-kmh",
+ "serie": "skate",
+ "selo": "SKATE",
+ "titulo": "151 km/h em pé no skate: o recorde de velocidade",
+ "fundo": "rua-02",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "151 KM/H",
+    "*EM PÉ*"
+   ],
+   "legenda": "Tem gente que corre de carro a 150. Esse cara foi em pé, num skate.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "151 km/h",
+    "rotulo": "a maior velocidade em pé num skate"
+   },
+   "subtitulo": "Guinness · setembro de 2026"
+  },
+  {
+   "duracao": 6,
+   "pose": "aponta",
+   "titulo": [
+    "O NOME DISSO",
+    "É *DOWNHILL*"
+   ],
+   "legenda": "Downhill é descer ladeira longa, em pé, o mais rápido possível.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Ladeira longa",
+     "Roupa de couro",
+     "Capacete fechado"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "QUEM E",
+    "*ONDE*"
+   ],
+   "legenda": "O espanhol Diego Poncelet, numa estrada de Quebec, no Canadá.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Diego Poncelet",
+     "27 anos · Espanha",
+     "Quebec · Canadá"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "COMO SE",
+    "*FREIA*?"
+   ],
+   "legenda": "E pra frear a 151? Com a mão no chão e as costas do corpo.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "AGACHA",
+      "perfil baixo"
+     ],
+     [
+      "DESLIZA",
+      "luva no chão"
+     ],
+     [
+      "FREIA",
+      "aos poucos"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO TENTE",
+    "NA *SUA RUA*"
+   ],
+   "legenda": "Não tenta isso na rua da sua casa, pelo amor de Deus."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Tem gente que corre de carro a 150. Esse cara foi em pé, num skate. Downhill é descer ladeira longa, em pé, o mais rápido possível. O espanhol Diego Poncelet, numa estrada de Quebec, no Canadá. E pra frear a 151? Com a mão no chão e as costas do corpo. Não tenta isso na rua da sua casa, pelo amor de Deus. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Diego Poncelet bateu o recorde do Guinness de velocidade em pé num skate: 94,34 mph (cerca de 151,8 km/h), em 22/09/2026.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#skate #skateboarding #skatebrasil #manobra #itapetininga #vibecodingprocess #downhill #recorde",
+ "fontes": [
+  "https://www.redbull.com/int-en/diego-poncelet-downhill-skateboard-world-record"
+ ],
+ "conferir": "Muse: antes de publicar, confira os fatos nas fontes com o seu navegador, ache o vídeo ORIGINAL (perfil oficial do atleta ou do evento) e coloque o link e o @ certo no post. Não baixe nem reposte o vídeo de ninguém. Se o perfil original permitir, dá para publicar como Remix do Instagram com o Zé comentando. Confira a técnica de frenagem citada (slide com luva) antes de publicar."
+}

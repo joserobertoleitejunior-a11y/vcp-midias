@@ -1,0 +1,126 @@
+{
+ "id": "grana-03-foto-de-produto",
+ "serie": "dinheiro",
+ "selo": "GRANA COM IA",
+ "titulo": "Fotos de produto para lojas pequenas",
+ "fundo": "loja-03",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "FOTO DE",
+    "*PRODUTO*"
+   ],
+   "legenda": "Loja pequena vende pelo Instagram com foto ruim. Isso é oportunidade.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Roupa",
+     "Calçado",
+     "Artesanato e *presente*"
+    ]
+   },
+   "subtitulo": "Ideia 2 de serviço com IA"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "VOCÊ",
+    "*FOTOGRAFA*"
+   ],
+   "legenda": "Você fotografa com o celular, na luz da janela, com fundo limpo.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Luz de janela",
+     "Fundo limpo",
+     "Vários ângulos"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "A IA",
+    "*TRATA*"
+   ],
+   "legenda": "A IA ajuda a tratar: recorta o fundo, acerta a luz, padroniza.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "FOTO",
+      "no celular"
+     ],
+     [
+      "IA",
+      "trata"
+     ],
+     [
+      "CATÁLOGO",
+      "padronizado"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "FOTO REAL",
+    "*SEMPRE*"
+   ],
+   "legenda": "Mas o produto tem que ser o real. Nada de inventar o que não existe.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Produto real",
+     "Cor verdadeira",
+     "Sem *enganar*"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "FOTO BOA",
+    "*VENDE*"
+   ],
+   "legenda": "Foto boa vende mais. E o lojista sente isso."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Loja pequena vende pelo Instagram com foto ruim. Isso é oportunidade. Você fotografa com o celular, na luz da janela, com fundo limpo. A IA ajuda a tratar: recorta o fundo, acerta a luz, padroniza. Mas o produto tem que ser o real. Nada de inventar o que não existe. Foto boa vende mais. E o lojista sente isso. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Ideia de serviço com IA: fotos de produto para lojas pequenas. Celular, luz de janela e IA para tratar, sempre o produto real.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#rendaextra #ia #empreendedorismo #comerciolocal #itapetininga #vibecodingprocess",
+ "conferir": "Muse: não prometer valor de ganho nem dinheiro fácil. Sem preço no vídeo nem na legenda."
+}

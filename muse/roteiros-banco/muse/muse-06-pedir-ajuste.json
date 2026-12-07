@@ -1,0 +1,126 @@
+{
+ "id": "muse-06-pedir-ajuste",
+ "serie": "muse",
+ "selo": "MUSE",
+ "titulo": "Como pedir ajuste sem recomeçar do zero",
+ "fundo": "camera-02",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "NÃO GOSTOU?",
+    "*AJUSTA*"
+   ],
+   "legenda": "Não gostou do resultado? Não recomeça. Pede ajuste do jeito certo.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "O QUE",
+      "mudar"
+     ],
+     [
+      "ONDE",
+      "na cena"
+     ],
+     [
+      "COMO",
+      "deve ficar"
+     ]
+    ]
+   },
+   "subtitulo": "Ajuste específico"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "DIGA O",
+    "*QUE* MUDA"
+   ],
+   "legenda": "Diga exatamente o que muda: não é ficou ruim, é a boca está vermelha.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Ficou ruim (não)",
+     "Lábio vermelho: tirar",
+     "Cabeça *parada*"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "UMA COISA",
+    "POR *VEZ*"
+   ],
+   "legenda": "Um ajuste por vez. Muda muito de uma vez e perde o que estava bom.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Um ajuste",
+     "Confere",
+     "Próximo ajuste"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "ELOGIA O",
+    "QUE *FICOU*"
+   ],
+   "legenda": "E diga o que ficou bom, pra ela manter.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Isso fica",
+     "Isso muda",
+     "Isso *some*"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "SETE VERSÕES",
+    "ATÉ *ACERTAR*"
+   ],
+   "legenda": "O meu teste teve sete versões até ficar certo. Normal."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Não gostou do resultado? Não recomeça. Pede ajuste do jeito certo. Diga exatamente o que muda: não é ficou ruim, é a boca está vermelha. Um ajuste por vez. Muda muito de uma vez e perde o que estava bom. E diga o que ficou bom, pra ela manter. O meu teste teve sete versões até ficar certo. Normal. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Para pedir ajuste: diga o que muda, onde e como deve ficar. Um ajuste por vez e diga o que ficou bom.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#ia #inteligenciaartificial #muse #criacaodeconteudo #vibecodingprocess",
+ "conferir": "Muse: confira se cada passo descreve como você trabalha de verdade; ajuste o que não bater antes de publicar."
+}

@@ -1,0 +1,114 @@
+{
+ "id": "conteudo-06-stories-do-dia",
+ "serie": "conteudo",
+ "selo": "CONTEÚDO",
+ "titulo": "Stories do dia a dia que aproximam o cliente",
+ "fundo": "vitrine-02",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "STORIES",
+    "SEM *ROTEIRO*"
+   ],
+   "legenda": "Stories não precisa ser produzido. Precisa ser de verdade.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "24 h",
+    "rotulo": "e some: pode ser simples"
+   },
+   "subtitulo": "O dia a dia vende"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "O DIA EM",
+    "*4 STORIES*"
+   ],
+   "legenda": "Faz quatro stories por dia, seguindo o seu expediente.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Abriu a loja",
+     "Chegou novidade",
+     "Pedido saindo",
+     "Fechou o dia"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "USA AS",
+    "*FIGURINHAS*"
+   ],
+   "legenda": "Usa enquete e caixinha de pergunta. O cliente adora opinar.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Enquete: qual sabor?",
+     "Caixinha: dúvidas",
+     "Contagem: *promoção*"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "DESTAQUE",
+    "O *IMPORTANTE*"
+   ],
+   "legenda": "O que é importante vai pro destaque: horário, endereço e cardápio.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Horário",
+     "Endereço",
+     "Cardápio"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "GENTE GOSTA",
+    "DE *GENTE*"
+   ],
+   "legenda": "Gente gosta de gente. Aparece."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Stories não precisa ser produzido. Precisa ser de verdade. Faz quatro stories por dia, seguindo o seu expediente. Usa enquete e caixinha de pergunta. O cliente adora opinar. O que é importante vai pro destaque: horário, endereço e cardápio. Gente gosta de gente. Aparece. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Stories do dia a dia: abriu, chegou novidade, pedido saindo, fechou. Use enquete e destaque o essencial.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#marketingdigital #comerciolocal #instagramparanegocios #itapetininga #vibecodingprocess"
+}

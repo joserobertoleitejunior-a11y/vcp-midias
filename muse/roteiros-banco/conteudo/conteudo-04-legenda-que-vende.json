@@ -1,0 +1,113 @@
+{
+ "id": "conteudo-04-legenda-que-vende",
+ "serie": "conteudo",
+ "selo": "CONTEÚDO",
+ "titulo": "A legenda que vende em 3 linhas",
+ "fundo": "celular-02",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "LEGENDA QUE",
+    "*VENDE*"
+   ],
+   "legenda": "Legenda não é enfeite. É ela que transforma curtida em mensagem.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Problema",
+     "Solução",
+     "*Chamada*"
+    ]
+   },
+   "subtitulo": "A fórmula de 3 linhas"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "1. O",
+    "*PROBLEMA*"
+   ],
+   "legenda": "Primeira linha: o problema do cliente, com as palavras dele.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Cansou de esperar",
+     "a pizza chegar fria?"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "2. A",
+    "*SOLUÇÃO*"
+   ],
+   "legenda": "Segunda: como você resolve, em uma frase.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Entrega em 30 min",
+     "na caixa térmica."
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "3. A",
+    "*CHAMADA*"
+   ],
+   "legenda": "Terceira: o que a pessoa faz agora. Chama no WhatsApp, passa aqui.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Pede pelo WhatsApp",
+     "do perfil."
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "TESTA NO",
+    "*PRÓXIMO*"
+   ],
+   "legenda": "Testa no próximo post e me conta."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Legenda não é enfeite. É ela que transforma curtida em mensagem. Primeira linha: o problema do cliente, com as palavras dele. Segunda: como você resolve, em uma frase. Terceira: o que a pessoa faz agora. Chama no WhatsApp, passa aqui. Testa no próximo post e me conta. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Legenda que vende: problema (com as palavras do cliente), solução em uma frase e chamada clara.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#marketingdigital #comerciolocal #instagramparanegocios #itapetininga #vibecodingprocess"
+}

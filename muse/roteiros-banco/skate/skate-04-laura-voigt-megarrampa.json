@@ -1,0 +1,114 @@
+{
+ "id": "skate-04-laura-voigt-megarrampa",
+ "serie": "skate",
+ "selo": "SKATE",
+ "titulo": "Laura Voigt: a mais nova do mundo a descer a megarrampa",
+ "fundo": "manobra-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "9 ANOS NA",
+    "*MEGARRAMPA*"
+   ],
+   "legenda": "Com nove anos eu mal descia a ladeira. Ela desceu uma megarrampa.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "9 anos",
+    "rotulo": "a mais nova do mundo na megarrampa"
+   },
+   "subtitulo": "Recorde do Guinness · Curitiba"
+  },
+  {
+   "duracao": 6,
+   "pose": "aponta",
+   "titulo": [
+    "O QUE É UMA",
+    "*MEGARRAMPA*"
+   ],
+   "legenda": "Megarrampa é aquela rampa gigante, do tamanho de um prédio.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Altura de prédio",
+     "Velocidade de carro",
+     "Coragem *gigante*"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "E ELA",
+    "É DE *CURITIBA*"
+   ],
+   "legenda": "A Laura Voigt desceu em janeiro, na megarrampa da Greenbox, Curitiba.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Janeiro de 2026",
+     "Megarrampa Greenbox",
+     "Curitiba · PR"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "E VIROU",
+    "*GUINNESS*"
+   ],
+   "legenda": "Em outubro chegou o certificado do Guinness. Oficial.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "Guinness",
+    "rotulo": "certificado entregue em outubro de 2026"
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "O SKATE",
+    "É *DELAS* TAMBÉM"
+   ],
+   "legenda": "Menina no skate, sim. E no topo do mundo."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Com nove anos eu mal descia a ladeira. Ela desceu uma megarrampa. Megarrampa é aquela rampa gigante, do tamanho de um prédio. A Laura Voigt desceu em janeiro, na megarrampa da Greenbox, Curitiba. Em outubro chegou o certificado do Guinness. Oficial. Menina no skate, sim. E no topo do mundo. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "A curitibana Laura Voigt entrou para o Guinness como a skatista mais nova do mundo a descer uma megarrampa, aos 9 anos.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#skate #skateboarding #skatebrasil #manobra #itapetininga #vibecodingprocess #megarrampa #skatefeminino",
+ "fontes": [
+  "https://www.dgabc.com.br/Noticia/4366083/skatista-brasileira-entra-para-o-guinness-por-descer-megarrampa-aos-9-anos"
+ ],
+ "conferir": "Muse: antes de publicar, confira os fatos nas fontes com o seu navegador, ache o vídeo ORIGINAL (perfil oficial do atleta ou do evento) e coloque o link e o @ certo no post. Não baixe nem reposte o vídeo de ninguém. Se o perfil original permitir, dá para publicar como Remix do Instagram com o Zé comentando. Atenção: ela é menor de idade. Não use foto nem vídeo dela; o Zé só comenta, com crédito ao perfil oficial."
+}

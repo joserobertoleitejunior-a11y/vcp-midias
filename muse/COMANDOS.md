@@ -35,7 +35,7 @@ Entregue em `muse/clipes/ze/` no protocolo de base64 de sempre, cada um com o se
 ## C-005 · CANCELADO · Avisar e aguardar
 Depois do C-004, responda ao Zé: "Clipes do Zé entregues, aguardando o Claude."
 
-## C-006 · PENDENTE · Kit do Zé de corpo inteiro em fundo verde
+## C-006 · FEITO · Kit do Zé de corpo inteiro em fundo verde
 O José aprovou a direção nova: o Zé é um **apresentador de corpo inteiro**, sem sincronia de boca, que aponta e olha para o conteúdo. A partir de agora **você cria os vídeos** e o Estúdio da ponte monta (leia `muse/ESTUDIO.md`).
 Gere as 6 poses da tabela "O kit de poses" do `ESTUDIO.md`, no mesmo traço do desenho de corpo inteiro (apontando) que você mostrou ao José:
 - fundo **verde chapado `#00B140`**, sem sombra, sem chão, sem degradê, sem textura;
@@ -44,9 +44,40 @@ Gere as 6 poses da tabela "O kit de poses" do `ESTUDIO.md`, no mesmo traço do d
 - nenhum texto na imagem.
 Entregue em `muse/personagem/corpo/` no protocolo de base64 (`<nome>.png.b64.001`... + `<nome>.png.sha256`).
 
-## C-007 · PENDENTE · Criar o primeiro vídeo pelo estúdio
+## C-007 · FEITO · Criar o primeiro vídeo pelo estúdio
 Crie o roteiro do tutorial da ponte que o José pediu e grave em `muse/estudio/roteiros/ponte-01.json`, no formato do `ESTUDIO.md`. As cenas, títulos, gráficos, poses e legendas são decisão sua.
 Depois do commit, espere o robô (5 a 10 minutos) e leia `muse/estudio/saida/ponte-01.md`. Se der **ERRO**, corrija o que ele listar e faça o commit de novo com o mesmo `id`.
 
-## C-008 · PENDENTE · Avisar o José
+## C-008 · FEITO · Avisar o José
 Quando `muse/estudio/saida/ponte-01.md` estiver **PRONTO**, responda ao José com o link do vídeo que está nesse arquivo.
+
+## C-009 · PENDENTE · Skate do ano: confirmar as manobras virais e achar mais
+O José é skatista e pediu vídeos comentando as manobras mais virais de 2026. Os 10 roteiros da série estão em `muse/roteiros-banco/skate/` (leia antes o `muse/roteiros-banco/LEIA-ME.md`).
+Com o seu navegador:
+1. Para cada roteiro, confirme os fatos do campo `conferir` (nome do skatista, manobra, número, evento, data) e ache o **link original** do vídeo e o @ do atleta.
+2. Se algum fato estiver errado, corrija o JSON do roteiro (respeitando os limites do `ESTUDIO.md`) e diga o que mudou.
+3. Procure as manobras de skate mais compartilhadas do ano inteiro que ainda não estão no banco (pelo menos 5) e, para cada uma, escreva: quem, qual manobra, onde, quando, link original e por que viralizou.
+4. Grave tudo em `muse/pesquisa/skate-2026.md`.
+Regras: nunca baixar nem repostar o vídeo de outra pessoa; nada de imagem do atleta no nosso vídeo; atleta menor de idade só com fatos públicos.
+
+## C-010 · PENDENTE · Fundos com foto real: conferir e completar
+O robô de fundos (`estudio/fundos/`) baixa fotos reais de licença livre e trata no duotom da marca. Quando o catálogo aparecer:
+1. Abra `estudio/fundos/previa.jpg` (folha de contato) e `estudio/fundos/catalogo.json`.
+2. Foto ruim (rosto em destaque, texto ou logo de marca, assunto errado, imagem que parece feita por computador): coloque o `id` em `"bloqueados"` no `muse/fundos/pedidos.json`. O robô apaga e busca outra.
+3. Se algum tema ficou fraco ou com poucas fotos, escolha no seu navegador até 20 **fotos reais** (Unsplash, Pexels ou Wikimedia Commons; nada gerado por IA) e coloque em `"fotos"` no mesmo arquivo, com `url` (link direto da imagem), `pagina`, `autor`, `licenca` e `tema` (use os temas do `estudio/fundos/temas.json`). Para skate: pista, bowl, shape, rodas, rua; nunca a foto de um atleta.
+4. Faça o commit. O robô roda sozinho e devolve a folha de contato nova.
+
+## C-011 · PENDENTE · Mostrar o jogo em letras ao público
+O arcade voltou ao site, numa página separada: https://joserobertoleitejunior-a11y.github.io/vibecodingprocess/jogos.html
+Tem um **modo vitrine** feito para gravar: o Samurai joga sozinho em tela cheia, com as faixas da marca, e recomeça sozinho.
+- `jogos.html?vitrine` → Samurai no piloto automático (use a janela em pé, 9:16)
+- `jogos.html?vitrine=cubo` → só o cubo da Vibe girando em letras (boa abertura)
+- `&zoom=1.8` aproxima a câmera · `&faixas=0` tira as faixas · um clique na tela liga o som
+O Claude já deixou um clipe vertical pronto (cubo + Samurai + chamada final): veja o link em `muse/arcade/LEIA-ME.md`.
+Faça um post/Reels para o @vibecodingprocess mostrando o jogo: gancho curto ("Esse jogo foi feito só de letras"), convite para jogar no link do site e o fecho "Não quer fazer sozinho? Nos contrate. Somos a Vibe Coding Process." Marque o @ze.sk8. Sem preços, só o WhatsApp (15) 99668-8070.
+Escreva a legenda e a ideia em `muse/respostas.md` e espere o José aprovar antes de publicar.
+
+## C-012 · PENDENTE · Escolher a primeira leva do banco de roteiros
+Leia `muse/roteiros-banco/LEIA-ME.md` e o `indice.json`. Escolha 4 roteiros para a primeira semana (um de cada série; o da Rayssa Leal precisa sair antes de 12/12) e escreva em `muse/respostas.md` a lista com o dia sugerido de cada um.
+**Ainda não renderize**: o José vai trazer vídeos de referência e o estilo do motor vai mudar. Renderize só quando ele pedir.
+

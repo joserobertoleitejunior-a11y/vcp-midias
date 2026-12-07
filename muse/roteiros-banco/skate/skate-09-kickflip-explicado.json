@@ -1,0 +1,128 @@
+{
+ "id": "skate-09-kickflip-explicado",
+ "serie": "skate",
+ "selo": "SKATE",
+ "titulo": "Por que o kickflip gira: a física em 30 segundos",
+ "fundo": "shape-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "POR QUE O",
+    "SKATE *GIRA*?"
+   ],
+   "legenda": "Você já se perguntou por que o skate gira no kickflip? Eu explico.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "360°",
+    "rotulo": "uma volta no próprio eixo"
+   },
+   "subtitulo": "Kickflip explicado por um skatista que programa"
+  },
+  {
+   "duracao": 6,
+   "pose": "aponta",
+   "titulo": [
+    "O OLLIE",
+    "VEM *PRIMEIRO*"
+   ],
+   "legenda": "Primeiro o ollie: o pé de trás bate a rabeta e o skate sobe.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "BATE",
+      "a rabeta"
+     ],
+     [
+      "SOBE",
+      "o skate"
+     ],
+     [
+      "ARRASTA",
+      "o pé da frente"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "O SEGREDO",
+    "É O *DEDINHO*"
+   ],
+   "legenda": "O pé da frente desliza e chuta a borda com o lado do pé.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Desliza pra frente",
+     "Chuta a *borda*",
+     "Tira o pé do caminho"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "O GIRO É",
+    "NO *EIXO*"
+   ],
+   "legenda": "Esse chute na borda faz o shape girar no eixo comprido.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Chute na borda",
+     "Giro no eixo comprido",
+     "Pé pega em cima"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "pensa",
+   "titulo": [
+    "IGUAL",
+    "*PROGRAMAR*"
+   ],
+   "legenda": "E igual a programar: você erra mil vezes até o corpo entender.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "1000x",
+    "rotulo": "tentativa e erro até sair"
+   }
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Você já se perguntou por que o skate gira no kickflip? Eu explico. Primeiro o ollie: o pé de trás bate a rabeta e o skate sobe. O pé da frente desliza e chuta a borda com o lado do pé. Esse chute na borda faz o shape girar no eixo comprido. E igual a programar: você erra mil vezes até o corpo entender. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "O kickflip em três passos: ollie, chute na borda e pegar em cima. Skate e código se aprendem igual: errando.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#skate #skateboarding #skatebrasil #manobra #itapetininga #vibecodingprocess #kickflip #fisica",
+ "conferir": "Muse: este é atemporal, sem fatos a conferir. Fundo de shape ou pista."
+}

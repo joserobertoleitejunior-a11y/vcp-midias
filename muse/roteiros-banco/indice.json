@@ -1,0 +1,322 @@
+[
+ {
+  "id": "skate-01-gui-khury-900",
+  "serie": "skate",
+  "titulo": "Gui Khury: kickflip body varial 900 de primeira",
+  "fundo": "pista-01",
+  "duracao": 42.0,
+  "arquivo": "muse/roteiros-banco/skate/skate-01-gui-khury-900.json"
+ },
+ {
+  "id": "skate-02-double-caballerial",
+  "serie": "skate",
+  "titulo": "Ao Nishikawa: o Double Caballerial que parecia impossível",
+  "fundo": "bowl-01",
+  "duracao": 37.0,
+  "arquivo": "muse/roteiros-banco/skate/skate-02-double-caballerial.json"
+ },
+ {
+  "id": "skate-03-luigi-cini-stu",
+  "serie": "skate",
+  "titulo": "Luigi Cini: prata no STU Rio e manobra com o próprio nome",
+  "fundo": "pista-02",
+  "duracao": 37.0,
+  "arquivo": "muse/roteiros-banco/skate/skate-03-luigi-cini-stu.json"
+ },
+ {
+  "id": "skate-04-laura-voigt-megarrampa",
+  "serie": "skate",
+  "titulo": "Laura Voigt: a mais nova do mundo a descer a megarrampa",
+  "fundo": "manobra-01",
+  "duracao": 37.0,
+  "arquivo": "muse/roteiros-banco/skate/skate-04-laura-voigt-megarrampa.json"
+ },
+ {
+  "id": "skate-05-maior-grind",
+  "serie": "skate",
+  "titulo": "O maior grind em corrimão do mundo: 78 metros",
+  "fundo": "rua-01",
+  "duracao": 37.0,
+  "arquivo": "muse/roteiros-banco/skate/skate-05-maior-grind.json"
+ },
+ {
+  "id": "skate-06-151-kmh",
+  "serie": "skate",
+  "titulo": "151 km/h em pé no skate: o recorde de velocidade",
+  "fundo": "rua-02",
+  "duracao": 37.0,
+  "arquivo": "muse/roteiros-banco/skate/skate-06-151-kmh.json"
+ },
+ {
+  "id": "skate-07-rayssa-super-crown",
+  "serie": "skate",
+  "titulo": "Rayssa Leal: o título decidido na última manobra e a Super Crown",
+  "fundo": "pista-03",
+  "duracao": 37.0,
+  "arquivo": "muse/roteiros-banco/skate/skate-07-rayssa-super-crown.json"
+ },
+ {
+  "id": "skate-08-salto-no-eclipse",
+  "serie": "skate",
+  "titulo": "O salto de skate no meio do eclipse que viralizou",
+  "fundo": "manobra-02",
+  "duracao": 37.0,
+  "arquivo": "muse/roteiros-banco/skate/skate-08-salto-no-eclipse.json"
+ },
+ {
+  "id": "skate-09-kickflip-explicado",
+  "serie": "skate",
+  "titulo": "Por que o kickflip gira: a física em 30 segundos",
+  "fundo": "shape-01",
+  "duracao": 37.5,
+  "arquivo": "muse/roteiros-banco/skate/skate-09-kickflip-explicado.json"
+ },
+ {
+  "id": "skate-10-skate-e-negocio",
+  "serie": "skate",
+  "titulo": "O que o skate me ensinou sobre abrir um negócio",
+  "fundo": "pista-04",
+  "duracao": 37.0,
+  "arquivo": "muse/roteiros-banco/skate/skate-10-skate-e-negocio.json"
+ },
+ {
+  "id": "conteudo-01-3-videos-hoje",
+  "serie": "conteudo",
+  "titulo": "3 vídeos que todo comércio pode gravar hoje",
+  "fundo": "vitrine-01",
+  "duracao": 37.0,
+  "arquivo": "muse/roteiros-banco/conteudo/conteudo-01-3-videos-hoje.json"
+ },
+ {
+  "id": "conteudo-02-gancho-3-segundos",
+  "serie": "conteudo",
+  "titulo": "O gancho dos 3 primeiros segundos",
+  "fundo": "celular-01",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/conteudo/conteudo-02-gancho-3-segundos.json"
+ },
+ {
+  "id": "conteudo-03-foto-luz-janela",
+  "serie": "conteudo",
+  "titulo": "Foto de produto com luz de janela",
+  "fundo": "loja-01",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/conteudo/conteudo-03-foto-luz-janela.json"
+ },
+ {
+  "id": "conteudo-04-legenda-que-vende",
+  "serie": "conteudo",
+  "titulo": "A legenda que vende em 3 linhas",
+  "fundo": "celular-02",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/conteudo/conteudo-04-legenda-que-vende.json"
+ },
+ {
+  "id": "conteudo-05-constancia",
+  "serie": "conteudo",
+  "titulo": "Constância: 3 posts por semana que você aguenta",
+  "fundo": "computador-01",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/conteudo/conteudo-05-constancia.json"
+ },
+ {
+  "id": "conteudo-06-stories-do-dia",
+  "serie": "conteudo",
+  "titulo": "Stories do dia a dia que aproximam o cliente",
+  "fundo": "vitrine-02",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/conteudo/conteudo-06-stories-do-dia.json"
+ },
+ {
+  "id": "conteudo-07-comentario-vira-post",
+  "serie": "conteudo",
+  "titulo": "Cada comentário é uma ideia de post",
+  "fundo": "celular-03",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/conteudo/conteudo-07-comentario-vira-post.json"
+ },
+ {
+  "id": "conteudo-08-antes-e-depois",
+  "serie": "conteudo",
+  "titulo": "Antes e depois: o vídeo que mais convence",
+  "fundo": "barbearia-01",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/conteudo/conteudo-08-antes-e-depois.json"
+ },
+ {
+  "id": "conteudo-09-roteiro-com-ia",
+  "serie": "conteudo",
+  "titulo": "Como fazer o roteiro de um vídeo de 30 s com IA",
+  "fundo": "computador-02",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/conteudo/conteudo-09-roteiro-com-ia.json"
+ },
+ {
+  "id": "conteudo-10-erros-do-perfil",
+  "serie": "conteudo",
+  "titulo": "4 erros que travam o perfil do seu comércio",
+  "fundo": "loja-02",
+  "duracao": 37.0,
+  "arquivo": "muse/roteiros-banco/conteudo/conteudo-10-erros-do-perfil.json"
+ },
+ {
+  "id": "muse-01-como-pedir",
+  "serie": "muse",
+  "titulo": "Como pedir para a Muse: objetivo, público, formato e exemplo",
+  "fundo": "computador-03",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/muse/muse-01-como-pedir.json"
+ },
+ {
+  "id": "muse-02-uma-referencia",
+  "serie": "muse",
+  "titulo": "Uma imagem de referência vale mais que um parágrafo",
+  "fundo": "camera-01",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/muse/muse-02-uma-referencia.json"
+ },
+ {
+  "id": "muse-03-cenas-curtas",
+  "serie": "muse",
+  "titulo": "Vídeo com IA: pense em cenas curtas",
+  "fundo": "estudio-01",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/muse/muse-03-cenas-curtas.json"
+ },
+ {
+  "id": "muse-04-texto-na-imagem",
+  "serie": "muse",
+  "titulo": "Não peça texto dentro da imagem gerada",
+  "fundo": "estudio-02",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/muse/muse-04-texto-na-imagem.json"
+ },
+ {
+  "id": "muse-05-pesquisa-com-fonte",
+  "serie": "muse",
+  "titulo": "Peça pesquisa com fonte e link",
+  "fundo": "computador-04",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/muse/muse-05-pesquisa-com-fonte.json"
+ },
+ {
+  "id": "muse-06-pedir-ajuste",
+  "serie": "muse",
+  "titulo": "Como pedir ajuste sem recomeçar do zero",
+  "fundo": "camera-02",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/muse/muse-06-pedir-ajuste.json"
+ },
+ {
+  "id": "muse-07-a-ponte",
+  "serie": "muse",
+  "titulo": "Muse e Claude: duas IAs trabalhando juntas",
+  "fundo": "computador-01",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/muse/muse-07-a-ponte.json"
+ },
+ {
+  "id": "muse-08-roteiro-vira-video",
+  "serie": "muse",
+  "titulo": "Do roteiro ao vídeo: como o estúdio monta",
+  "fundo": "estudio-03",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/muse/muse-08-roteiro-vira-video.json"
+ },
+ {
+  "id": "muse-09-semana-organizada",
+  "serie": "muse",
+  "titulo": "Organize a semana de posts com a Muse",
+  "fundo": "celular-04",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/muse/muse-09-semana-organizada.json"
+ },
+ {
+  "id": "muse-10-erros-comuns",
+  "serie": "muse",
+  "titulo": "3 erros comuns de quem começa a usar IA para vídeo",
+  "fundo": "camera-03",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/muse/muse-10-erros-comuns.json"
+ },
+ {
+  "id": "grana-01-ia-nao-e-milagre",
+  "serie": "dinheiro",
+  "titulo": "IA não é dinheiro fácil: é ferramenta",
+  "fundo": "feira-01",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/dinheiro/grana-01-ia-nao-e-milagre.json"
+ },
+ {
+  "id": "grana-02-cardapio-digital",
+  "serie": "dinheiro",
+  "titulo": "Cardápio digital para o restaurante do bairro",
+  "fundo": "padaria-01",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/dinheiro/grana-02-cardapio-digital.json"
+ },
+ {
+  "id": "grana-03-foto-de-produto",
+  "serie": "dinheiro",
+  "titulo": "Fotos de produto para lojas pequenas",
+  "fundo": "loja-03",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/dinheiro/grana-03-foto-de-produto.json"
+ },
+ {
+  "id": "grana-04-redes-do-comercio",
+  "serie": "dinheiro",
+  "titulo": "Cuidar das redes do comércio local",
+  "fundo": "cafe-01",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/dinheiro/grana-04-redes-do-comercio.json"
+ },
+ {
+  "id": "grana-05-site-48h",
+  "serie": "dinheiro",
+  "titulo": "Site para quem só tem Instagram",
+  "fundo": "vitrine-03",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/dinheiro/grana-05-site-48h.json"
+ },
+ {
+  "id": "grana-06-respostas-rapidas",
+  "serie": "dinheiro",
+  "titulo": "Respostas rápidas no WhatsApp Business",
+  "fundo": "celular-01",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/dinheiro/grana-06-respostas-rapidas.json"
+ },
+ {
+  "id": "grana-07-videos-curtos",
+  "serie": "dinheiro",
+  "titulo": "Vídeos curtos para o comércio, do jeito que a gente faz",
+  "fundo": "estudio-01",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/dinheiro/grana-07-videos-curtos.json"
+ },
+ {
+  "id": "grana-08-primeiro-cliente",
+  "serie": "dinheiro",
+  "titulo": "Como achar o primeiro cliente: comece pela rua",
+  "fundo": "rua-03",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/dinheiro/grana-08-primeiro-cliente.json"
+ },
+ {
+  "id": "grana-09-portfolio",
+  "serie": "dinheiro",
+  "titulo": "Monte um portfólio antes de vender",
+  "fundo": "computador-02",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/dinheiro/grana-09-portfolio.json"
+ },
+ {
+  "id": "grana-10-cobre-pelo-resultado",
+  "serie": "dinheiro",
+  "titulo": "Cobre pelo resultado, não pela ferramenta",
+  "fundo": "barbearia-02",
+  "duracao": 36.5,
+  "arquivo": "muse/roteiros-banco/dinheiro/grana-10-cobre-pelo-resultado.json"
+ }
+]

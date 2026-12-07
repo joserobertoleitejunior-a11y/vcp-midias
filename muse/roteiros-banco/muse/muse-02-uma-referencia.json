@@ -1,0 +1,126 @@
+{
+ "id": "muse-02-uma-referencia",
+ "serie": "muse",
+ "selo": "MUSE",
+ "titulo": "Uma imagem de referência vale mais que um parágrafo",
+ "fundo": "camera-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "MANDA UMA",
+    "*REFERÊNCIA*"
+   ],
+   "legenda": "Quer um personagem igual em todo vídeo? Manda uma referência.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Uma imagem",
+     "Do jeito que você quer",
+     "Sempre a *mesma*"
+    ]
+   },
+   "subtitulo": "Foi assim que eu virei personagem"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "UMA FICHA",
+    "DO *PERSONAGEM*"
+   ],
+   "legenda": "Eu fiz uma ficha da minha caricatura e mandei pra Muse.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Rosto de frente",
+     "Corpo inteiro",
+     "Cores e traço"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "SEMPRE A",
+    "*MESMA* IMAGEM"
+   ],
+   "legenda": "Trocar de referência toda hora muda o personagem. Use sempre a mesma.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "FICHA",
+      "uma só"
+     ],
+     [
+      "PEDIDO",
+      "cita a ficha"
+     ],
+     [
+      "RESULTADO",
+      "mesmo rosto"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "DIGA O QUE",
+    "*NÃO* MUDA"
+   ],
+   "legenda": "E diga o que não pode mudar: cabelo, bigode, camiseta preta.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Cabelo",
+     "Bigode",
+     "Camiseta *preta*"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "VIROU",
+    "*MARCA*"
+   ],
+   "legenda": "Personagem igual em todo post vira marca."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Quer um personagem igual em todo vídeo? Manda uma referência. Eu fiz uma ficha da minha caricatura e mandei pra Muse. Trocar de referência toda hora muda o personagem. Use sempre a mesma. E diga o que não pode mudar: cabelo, bigode, camiseta preta. Personagem igual em todo post vira marca. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Para manter o personagem igual: uma ficha de referência, sempre a mesma, e a lista do que não pode mudar.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#ia #inteligenciaartificial #muse #criacaodeconteudo #vibecodingprocess",
+ "conferir": "Muse: confira se cada passo descreve como você trabalha de verdade; ajuste o que não bater antes de publicar."
+}

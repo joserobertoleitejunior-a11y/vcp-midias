@@ -19,6 +19,7 @@ from PIL import Image, ImageFilter
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PADRAO = os.path.join(RAIZ, 'estudio', 'personagem', 'padrao')
+FUNDOS = os.path.join(RAIZ, 'estudio', 'fundos')
 TIPOS_GRAF = {'fluxo', 'lista', 'numero', 'cartao'}
 PROIBIDO = [r'r\$\s*\d', r'\bpre[cç]o\b', r'\brob[oô]\b', r'@\w+\.(com|br)', r'\b\d{4,5}-?\d{4}\b']
 ALT_VETOR = 2400  # altura em pixels usada para vetorizar (o traço fica liso)
@@ -109,6 +110,46 @@ def preparar_pose(nome, origem, destino):
     json.dump(meta, open(os.path.join(destino, 'meta.json'), 'w'))
 
 
+def resolver_fundo(valor):
+    """id do catálogo (ex.: "pista-02") ou caminho de uma foto no repositório. Devolve (caminho, item) ou (None, None)."""
+    if not valor or str(valor).lower() in ('nenhum', 'sem', 'liso'):
+        return None, None
+    valor = str(valor)
+    try:
+        cat = {f['id']: f for f in json.load(open(os.path.join(FUNDOS, 'catalogo.json'), encoding='utf-8'))['fundos']}
+    except (FileNotFoundError, KeyError, ValueError):
+        cat = {}
+    if valor in cat:
+        arq = os.path.join(FUNDOS, cat[valor]['arquivo'])
+        if os.path.isfile(arq):
+            return arq, cat[valor]
+    arq = os.path.join(RAIZ, valor)
+    if valor.lower().endswith(('.jpg', '.jpeg', '.png')) and os.path.isfile(arq):
+        return arq, None
+    avisos.append(f'fundo "{valor}" não está no catálogo (estudio/fundos/catalogo.json); a cena ficou com o fundo liso')
+    return None, None
+
+
+def preparar_fundos(r, trab):
+    os.makedirs(os.path.join(trab, 'fundos'), exist_ok=True)
+    creditos, feitos = [], {}
+    for c in r['cenas']:
+        valor = c.get('fundo', r.get('fundo'))
+        if valor in feitos:
+            c['fundoArq'] = feitos[valor]; continue
+        arq, item = resolver_fundo(valor)
+        feitos[valor] = None
+        if not arq:
+            continue
+        nome = re.sub(r'[^a-z0-9-]', '-', os.path.splitext(os.path.basename(arq))[0].lower()) + '.jpg'
+        Image.open(arq).convert('RGB').resize((1080, 1920), Image.LANCZOS).save(os.path.join(trab, 'fundos', nome), quality=88)
+        feitos[valor] = c['fundoArq'] = f'fundos/{nome}'
+        if item and 'BY' in str(item.get('licenca', '')).upper():
+            creditos.append(f"Foto de fundo: {item['autor']} ({item['licenca']}, {item['fonte']})")
+    for cr in dict.fromkeys(creditos):
+        avisos.append(f'crédito obrigatório na legenda do post -> {cr}')
+
+
 def texto_ok(onde, s, maximo):
     s = str(s)
     if len(s.replace('*', '')) > maximo:
@@ -178,6 +219,7 @@ def main():
             c['t0'] = round(t, 3); t += float(c['duracao']); c['t1'] = round(t, 3)
             c.setdefault('pose', primeira)
         r['duracaoTotal'] = round(t, 3)
+        preparar_fundos(r, trab)
         if r.get('narracao'):
             dados = juntar_b64(os.path.join(RAIZ, r['narracao']))
             if dados: open(os.path.join(trab, 'narracao.mp3'), 'wb').write(dados); r['temNarracao'] = True

@@ -1,0 +1,126 @@
+{
+ "id": "muse-09-semana-organizada",
+ "serie": "muse",
+ "selo": "MUSE",
+ "titulo": "Organize a semana de posts com a Muse",
+ "fundo": "celular-04",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "A SEMANA",
+    "*ORGANIZADA*"
+   ],
+   "legenda": "Segunda de manhã, eu peço uma coisa pra Muse: organiza minha semana.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Segunda: bastidor",
+     "Quarta: dica",
+     "Sexta: *cliente*"
+    ]
+   },
+   "subtitulo": "Agenda e organização"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "DÁ O",
+    "*CONTEXTO*"
+   ],
+   "legenda": "Dou o contexto: o que tem de novo, datas e o que vendeu bem.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Novidades",
+     "Datas especiais",
+     "O que vendeu"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "ELA MONTA",
+    "O *CALENDÁRIO*"
+   ],
+   "legenda": "Ela monta o calendário com tema, legenda e horário.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "TEMA",
+      "do post"
+     ],
+     [
+      "LEGENDA",
+      "pronta"
+     ],
+     [
+      "HORÁRIO",
+      "sugerido"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "EU SÓ",
+    "*AJUSTO*"
+   ],
+   "legenda": "Eu só ajusto o que não combina comigo e aprovo.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Lê",
+     "Ajusta",
+     "*Aprova*"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "MENOS",
+    "*ESTRESSE*"
+   ],
+   "legenda": "Menos estresse, mais constância."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Segunda de manhã, eu peço uma coisa pra Muse: organiza minha semana. Dou o contexto: o que tem de novo, datas e o que vendeu bem. Ela monta o calendário com tema, legenda e horário. Eu só ajusto o que não combina comigo e aprovo. Menos estresse, mais constância. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Peça para a Muse organizar a semana: dê o contexto, ela monta tema, legenda e horário, e você aprova.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#ia #inteligenciaartificial #muse #criacaodeconteudo #vibecodingprocess",
+ "conferir": "Muse: confira se cada passo descreve como você trabalha de verdade; ajuste o que não bater antes de publicar."
+}

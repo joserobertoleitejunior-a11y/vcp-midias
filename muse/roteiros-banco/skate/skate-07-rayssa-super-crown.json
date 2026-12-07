@@ -1,0 +1,127 @@
+{
+ "id": "skate-07-rayssa-super-crown",
+ "serie": "skate",
+ "selo": "SKATE",
+ "titulo": "Rayssa Leal: o título decidido na última manobra e a Super Crown",
+ "fundo": "pista-03",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "DECIDIU NA",
+    "*ÚLTIMA*"
+   ],
+   "legenda": "Sabe a pressão de acertar na última chance? A Rayssa vive isso.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "SLS Rio · agosto/2026",
+     "Maracanãzinho",
+     "Venceu na *última*"
+    ]
+   },
+   "subtitulo": "Rayssa Leal"
+  },
+  {
+   "duracao": 6,
+   "pose": "aponta",
+   "titulo": [
+    "COMO FUNCIONA",
+    "A *SLS*"
+   ],
+   "legenda": "Na Street League, cada manobra vale nota. As melhores somam.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "VOLTAS",
+      "notas da pista"
+     ],
+     [
+      "MANOBRAS",
+      "tentativas únicas"
+     ],
+     [
+      "SOMA",
+      "as melhores notas"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "O ANO DELA",
+    "EM *TRÊS* ATOS"
+   ],
+   "legenda": "Ganhou em Sydney, ganhou no Rio e ganhou a Copa do Mundo no Japão.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "SLS Sydney",
+     "SLS Rio Takeover",
+     "Copa do Mundo · Japão"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "E AGORA:",
+    "*SUPER CROWN*"
+   ],
+   "legenda": "E agora tem Super Crown aqui em São Paulo, no Ibirapuera.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "12 e 13/12",
+    "rotulo": "SLS Super Crown · Ginásio do Ibirapuera"
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "BORA",
+    "*TORCER*"
+   ],
+   "legenda": "Bora torcer. Comenta aí quem você acha que leva."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Sabe a pressão de acertar na última chance? A Rayssa vive isso. Na Street League, cada manobra vale nota. As melhores somam. Ganhou em Sydney, ganhou no Rio e ganhou a Copa do Mundo no Japão. E agora tem Super Crown aqui em São Paulo, no Ibirapuera. Bora torcer. Comenta aí quem você acha que leva. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Rayssa Leal fechou 2026 com títulos em Sydney, no Rio e na Copa do Mundo no Japão. A SLS Super Crown é em 12 e 13/12, no Ibirapuera.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#skate #skateboarding #skatebrasil #manobra #itapetininga #vibecodingprocess #rayssaleal #sls #supercrown",
+ "fontes": [
+  "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-08/rayssa-leal-e-campea-da-etapa-carioca-da-liga-internacional-de-skate",
+  "https://mais.opovo.com.br/jornal/esportes/2026/11/24/rayssa-leal-e-campea-de-etapa-do-japao-da-copa-do-mundo.html"
+ ],
+ "conferir": "Muse: antes de publicar, confira os fatos nas fontes com o seu navegador, ache o vídeo ORIGINAL (perfil oficial do atleta ou do evento) e coloque o link e o @ certo no post. Não baixe nem reposte o vídeo de ninguém. Se o perfil original permitir, dá para publicar como Remix do Instagram com o Zé comentando. Publicar ANTES de 12/12. Confira a data e o local da Super Crown."
+}

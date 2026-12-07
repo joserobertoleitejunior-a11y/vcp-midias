@@ -64,6 +64,20 @@ async function montar() {
   <radialGradient id="vinheta" cx="50%" cy="42%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
   <filter id="brilho" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`;
   el('rect', { width: W, height: H, fill: FUNDO });
+  // fotos de fundo (reais, já tratadas no duotom): cenas seguidas com o mesmo fundo viram um bloco só
+  const blocosFundo = [];
+  cenas.forEach((c, i) => {
+    const ult = blocosFundo[blocosFundo.length - 1];
+    if (ult && ult.arq === (c.fundoArq || null)) { ult.fim = c.t1; return; }
+    blocosFundo.push({ arq: c.fundoArq || null, ini: c.t0, fim: c.t1, primeiro: i === 0 });
+  });
+  const gFundo = el('g');
+  await Promise.all(blocosFundo.filter((b) => b.arq).map(async (b, k) => {
+    const url = `/${trab}/${b.arq}`;
+    const im = new Image(); im.src = url; await im.decode().catch(() => {});
+    b.el = el('image', { href: url, x: 0, y: 0, width: W, height: H, preserveAspectRatio: 'xMidYMid slice', opacity: 0 }, gFundo);
+    b.dir = k % 2 ? -1 : 1;
+  }));
   const luz = el('ellipse', { cx: 330, cy: 1330, rx: 520, ry: 700, fill: 'url(#luz)' });
   const luzCol = el('ellipse', { cx: 840, cy: 930, rx: 330, ry: 520, fill: 'url(#luz)' });
   const MOLD = [44, 44, 1036, 1876, 34];
@@ -325,6 +339,18 @@ async function montar() {
     svg.style.transformOrigin = '50% 52%';
     svg.style.transform = `scale(${1 + 0.035 * io(cl(t / DUR))})`;
     cab.setAttribute('opacity', fase(t, 0.3, 1.1)); luz.setAttribute('opacity', fase(t, 0.6, 2.6));
+    for (const b of blocosFundo) {
+      if (!b.el) continue;
+      const fimV = Math.abs(b.fim - DUR) < 1e-6;
+      const ent = b.primeiro ? fase(t, 0.8, 2.6) : fase(t, b.ini - 0.3, b.ini + 0.5);
+      const sai = fimV ? 0 : fase(t, b.fim - 0.3, b.fim + 0.5);
+      const vis = t >= b.ini - 0.3 && t <= b.fim + 0.5 ? Math.min(ent, 1 - sai) : 0;
+      b.el.setAttribute('opacity', (0.92 * vis).toFixed(3));
+      if (!vis) continue;
+      const u = cl((t - b.ini) / Math.max(1, b.fim - b.ini)); // movimento lento (Ken Burns) durante o bloco
+      const esc = 1.05 + 0.07 * u, dx = b.dir * (18 - 36 * u);
+      b.el.setAttribute('transform', `translate(${W / 2 + dx} ${H / 2}) scale(${esc.toFixed(4)}) translate(${-W / 2} ${-H / 2})`);
+    }
     // poses
     const resp = 1 + 0.006 * Math.sin((t * 2 * Math.PI) / 3.4), ang = 0.35 * Math.sin((t * 2 * Math.PI) / 5.1);
     for (const p of Object.values(poses)) {

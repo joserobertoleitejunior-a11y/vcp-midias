@@ -1,0 +1,126 @@
+{
+ "id": "grana-02-cardapio-digital",
+ "serie": "dinheiro",
+ "selo": "GRANA COM IA",
+ "titulo": "Cardápio digital para o restaurante do bairro",
+ "fundo": "padaria-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "CARDÁPIO",
+    "*DIGITAL*"
+   ],
+   "legenda": "Uma ideia pra começar: cardápio digital pros restaurantes do bairro.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Lanchonete",
+     "Pizzaria",
+     "Padaria e *café*"
+    ]
+   },
+   "subtitulo": "Ideia 1 de serviço com IA"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "O PROBLEMA",
+    "*REAL*"
+   ],
+   "legenda": "O problema: cardápio em foto borrada no WhatsApp e item que já acabou.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Foto borrada",
+     "Item que acabou",
+     "Cliente pergunta tudo"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "A IA",
+    "*AJUDA*"
+   ],
+   "legenda": "A IA ajuda a organizar os itens, escrever e montar a página.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "FOTO",
+      "do cardápio"
+     ],
+     [
+      "IA",
+      "organiza"
+     ],
+     [
+      "PÁGINA",
+      "com link"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "O CLIENTE",
+    "*GANHA*"
+   ],
+   "legenda": "O restaurante ganha um link bonito pra pôr na bio e no WhatsApp.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Link na bio",
+     "Foto de cada item",
+     "Pedido no *WhatsApp*"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "COMEÇA",
+    "COM *UM*"
+   ],
+   "legenda": "Faz um, bem feito. O próximo vem por indicação."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Uma ideia pra começar: cardápio digital pros restaurantes do bairro. O problema: cardápio em foto borrada no WhatsApp, preço desatualizado. A IA ajuda a organizar os itens, escrever e montar a página. O restaurante ganha um link bonito pra pôr na bio e no WhatsApp. Faz um, bem feito. O próximo vem por indicação. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Ideia de serviço com IA: cardápio digital para restaurantes do bairro, com link na bio e pedido no WhatsApp.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#rendaextra #ia #empreendedorismo #comerciolocal #itapetininga #vibecodingprocess",
+ "conferir": "Muse: não prometer valor de ganho nem dinheiro fácil. Sem preço no vídeo nem na legenda."
+}

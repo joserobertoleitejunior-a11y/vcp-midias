@@ -1,0 +1,122 @@
+{
+ "id": "conteudo-05-constancia",
+ "serie": "conteudo",
+ "selo": "CONTEÚDO",
+ "titulo": "Constância: 3 posts por semana que você aguenta",
+ "fundo": "computador-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "POSTAR",
+    "TODO DIA?"
+   ],
+   "legenda": "Todo mundo fala pra postar todo dia. Mas você aguenta?",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "3x",
+    "rotulo": "por semana, mas toda semana"
+   },
+   "subtitulo": "Constância vale mais que perfeição"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "UM PLANO",
+    "*REAL*"
+   ],
+   "legenda": "Faz um plano que cabe na sua rotina: três posts por semana.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Segunda: bastidor",
+     "Quarta: produto",
+     "Sexta: cliente"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "GRAVA DE",
+    "*UMA VEZ*"
+   ],
+   "legenda": "Grava tudo de uma vez num dia calmo e só posta nos outros.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "UM DIA",
+      "grava tudo"
+     ],
+     [
+      "AGENDA",
+      "os posts"
+     ],
+     [
+      "POSTA",
+      "sozinho"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "O ALGORITMO",
+    "GOSTA DE *RITMO*"
+   ],
+   "legenda": "O algoritmo gosta de ritmo. Quem some, é esquecido.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Mesmo dia",
+     "Mesmo horário",
+     "Toda *semana*"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "MELHOR",
+    "QUE *NADA*"
+   ],
+   "legenda": "Feito é melhor que perfeito."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Todo mundo fala pra postar todo dia. Mas você aguenta? Faz um plano que cabe na sua rotina: três posts por semana. Grava tudo de uma vez num dia calmo e só posta nos outros. O algoritmo gosta de ritmo. Quem some, é esquecido. Feito é melhor que perfeito. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Constância vence perfeição: 3 posts por semana, gravados de uma vez e agendados.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#marketingdigital #comerciolocal #instagramparanegocios #itapetininga #vibecodingprocess"
+}

@@ -1,0 +1,118 @@
+{
+ "id": "conteudo-10-erros-do-perfil",
+ "serie": "conteudo",
+ "selo": "CONTEÚDO",
+ "titulo": "4 erros que travam o perfil do seu comércio",
+ "fundo": "loja-02",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "4 ERROS",
+    "QUE *TRAVAM*"
+   ],
+   "legenda": "Quatro erros fazem o cliente sair do seu perfil sem falar com você.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "4",
+    "rotulo": "erros que espantam cliente"
+   },
+   "subtitulo": "Confere o seu agora"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "1. BIO",
+    "*VAZIA*"
+   ],
+   "legenda": "Primeiro: bio sem dizer o que você faz e onde fica.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "O que você faz",
+     "Onde fica",
+     "Horário"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "2. SEM",
+    "*WHATSAPP*"
+   ],
+   "legenda": "Segundo: não ter o botão do WhatsApp. O cliente desiste.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Botão de contato",
+     "Link do WhatsApp",
+     "Resposta rápida"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "3. FOTO",
+    "*ESCURA*"
+   ],
+   "legenda": "Terceiro: foto escura e tremida. Parece que a loja fechou.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Luz de janela",
+     "Lente limpa",
+     "Celular *firme*"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "pensa",
+   "titulo": [
+    "4. SUMIR",
+    "POR *MESES*"
+   ],
+   "legenda": "Quarto: último post de três meses atrás. O cliente acha que fechou.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "3 meses",
+    "rotulo": "sem post parece loja fechada"
+   }
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Quatro erros fazem o cliente sair do seu perfil sem falar com você. Primeiro: bio sem dizer o que você faz e onde fica. Segundo: não ter o botão do WhatsApp. O cliente desiste. Terceiro: foto escura e tremida. Parece que a loja fechou. Quarto: último post de três meses atrás. O cliente acha que fechou. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Quatro erros que travam o perfil: bio vazia, sem WhatsApp, foto escura e sumir por meses.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#marketingdigital #comerciolocal #instagramparanegocios #itapetininga #vibecodingprocess"
+}

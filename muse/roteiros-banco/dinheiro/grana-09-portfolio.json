@@ -1,0 +1,123 @@
+{
+ "id": "grana-09-portfolio",
+ "serie": "dinheiro",
+ "selo": "GRANA COM IA",
+ "titulo": "Monte um portfólio antes de vender",
+ "fundo": "computador-02",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "SEM",
+    "*PORTFÓLIO*?"
+   ],
+   "legenda": "Ninguém contrata quem não mostra trabalho. Então faz trabalho antes.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "3",
+    "rotulo": "projetos de exemplo antes de vender"
+   },
+   "subtitulo": "Mostra em vez de falar"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "3 EXEMPLOS",
+    "*REAIS*"
+   ],
+   "legenda": "Faz três exemplos de negócios reais da sua cidade, como se fosse pago.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Uma pizzaria",
+     "Uma oficina",
+     "Um salão"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "MOSTRA O",
+    "*ANTES*"
+   ],
+   "legenda": "Mostra o antes e o depois de cada um. Isso convence.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "ANTES",
+      "como está"
+     ],
+     [
+      "DEPOIS",
+      "sua proposta"
+     ],
+     [
+      "LINK",
+      "pra ver"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "PÕE NUM",
+    "*LUGAR SÓ*"
+   ],
+   "legenda": "Junta tudo num lugar só: um link que você manda no WhatsApp.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Um link",
+     "Três projetos",
+     "Seu *contato*"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "QUEM MOSTRA",
+    "*VENDE*"
+   ],
+   "legenda": "Quem mostra, vende."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Ninguém contrata quem não mostra trabalho. Então faz trabalho antes. Faz três exemplos de negócios reais da sua cidade, como se fosse pago. Mostra o antes e o depois de cada um. Isso convence. Junta tudo num lugar só: um link que você manda no WhatsApp. Quem mostra, vende. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Antes de vender, monte um portfólio: 3 exemplos de negócios reais da sua cidade, com antes e depois, num link só.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#rendaextra #ia #empreendedorismo #comerciolocal #itapetininga #vibecodingprocess",
+ "conferir": "Muse: não prometer valor de ganho nem dinheiro fácil. Sem preço no vídeo nem na legenda."
+}

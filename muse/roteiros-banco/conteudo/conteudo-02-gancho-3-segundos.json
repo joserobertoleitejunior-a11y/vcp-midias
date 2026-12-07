@@ -1,0 +1,122 @@
+{
+ "id": "conteudo-02-gancho-3-segundos",
+ "serie": "conteudo",
+ "selo": "CONTEÚDO",
+ "titulo": "O gancho dos 3 primeiros segundos",
+ "fundo": "celular-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "3 SEGUNDOS",
+    "DECIDEM"
+   ],
+   "legenda": "Você tem três segundos. Se não prender ali, a pessoa passa o dedo.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "3 s",
+    "rotulo": "para a pessoa decidir se fica"
+   },
+   "subtitulo": "O gancho do vídeo"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "COMECE PELO",
+    "*RESULTADO*"
+   ],
+   "legenda": "Comece pelo final: mostra o resultado primeiro, explica depois.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "RESULTADO",
+      "primeiro"
+     ],
+     [
+      "COMO FEZ",
+      "depois"
+     ],
+     [
+      "CHAMADA",
+      "no fim"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "FRASES QUE",
+    "*PRENDEM*"
+   ],
+   "legenda": "Use frases que geram curiosidade, tipo: ninguém te conta isso.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Ninguém te conta isso",
+     "Faça isso antes de...",
+     "Errei por *anos*"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "MOVIMENTO",
+    "NA *TELA*"
+   ],
+   "legenda": "E tenha movimento logo de cara: mão, produto, câmera andando.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Mão entrando",
+     "Produto girando",
+     "Câmera andando"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "PRENDEU?",
+    "*AGORA ENTREGA*"
+   ],
+   "legenda": "Prendeu a atenção? Agora entrega o que prometeu."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Você tem três segundos. Se não prender ali, a pessoa passa o dedo. Comece pelo final: mostra o resultado primeiro, explica depois. Use frases que geram curiosidade, tipo: ninguém te conta isso. E tenha movimento logo de cara: mão, produto, câmera andando. Prendeu a atenção? Agora entrega o que prometeu. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Os 3 primeiros segundos decidem tudo: comece pelo resultado, use uma frase curiosa e tenha movimento na tela.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#marketingdigital #comerciolocal #instagramparanegocios #itapetininga #vibecodingprocess"
+}

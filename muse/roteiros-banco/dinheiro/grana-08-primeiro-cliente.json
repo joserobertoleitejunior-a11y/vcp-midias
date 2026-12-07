@@ -1,0 +1,123 @@
+{
+ "id": "grana-08-primeiro-cliente",
+ "serie": "dinheiro",
+ "selo": "GRANA COM IA",
+ "titulo": "Como achar o primeiro cliente: comece pela rua",
+ "fundo": "rua-03",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "O PRIMEIRO",
+    "*CLIENTE*"
+   ],
+   "legenda": "O primeiro cliente não vem do anúncio. Vem da sua rua.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "10",
+    "rotulo": "comércios perto de você"
+   },
+   "subtitulo": "Do jeito que eu comecei"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "ANOTA",
+    "*10 LOJAS*"
+   ],
+   "legenda": "Anota dez comércios perto de você e o que falta em cada um.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Sem site",
+     "Foto escura",
+     "Sem WhatsApp no perfil"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "LEVA UM",
+    "*EXEMPLO*"
+   ],
+   "legenda": "Faz um exemplo antes, pronto no celular, e leva pra mostrar.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "EXEMPLO",
+      "pronto"
+     ],
+     [
+      "MOSTRA",
+      "no celular"
+     ],
+     [
+      "CONVERSA",
+      "sem pressa"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "OUVE MAIS",
+    "QUE *FALA*"
+   ],
+   "legenda": "Pergunta o que mais dá trabalho no dia dele. Ouve mais do que fala.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "O que dá trabalho?",
+     "O que perde cliente?",
+     "O que você *queria*?"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "UM SIM",
+    "MUDA *TUDO*"
+   ],
+   "legenda": "Um sim já muda tudo. O resto vem por indicação."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "O primeiro cliente não vem do anúncio. Vem da sua rua. Anota dez comércios perto de você e o que falta em cada um. Faz um exemplo antes, pronto no celular, e leva pra mostrar. Pergunta o que mais dá trabalho no dia dele. Ouve mais do que fala. Um sim já muda tudo. O resto vem por indicação. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Primeiro cliente: anote 10 comércios perto de você, leve um exemplo pronto e ouça mais do que fala.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#rendaextra #ia #empreendedorismo #comerciolocal #itapetininga #vibecodingprocess",
+ "conferir": "Muse: não prometer valor de ganho nem dinheiro fácil. Sem preço no vídeo nem na legenda."
+}

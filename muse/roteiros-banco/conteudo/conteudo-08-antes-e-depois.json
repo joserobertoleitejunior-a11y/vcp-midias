@@ -1,0 +1,122 @@
+{
+ "id": "conteudo-08-antes-e-depois",
+ "serie": "conteudo",
+ "selo": "CONTEÚDO",
+ "titulo": "Antes e depois: o vídeo que mais convence",
+ "fundo": "barbearia-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "ANTES E",
+    "*DEPOIS*"
+   ],
+   "legenda": "Se você presta serviço, o antes e depois é o vídeo que mais convence.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Oficina",
+     "Salão e barbearia",
+     "Limpeza e *reforma*"
+    ]
+   },
+   "subtitulo": "Prova em vez de promessa"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "MESMO",
+    "*ÂNGULO*"
+   ],
+   "legenda": "O segredo: o mesmo ângulo e a mesma luz no antes e no depois.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Mesmo lugar",
+     "Mesma luz",
+     "Mesma distância"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "O MEIO",
+    "TAMBÉM *VENDE*"
+   ],
+   "legenda": "Grava um pedacinho do meio. Mostra o trabalho que dá.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "ANTES",
+      "o problema"
+     ],
+     [
+      "MEIO",
+      "o trabalho"
+     ],
+     [
+      "DEPOIS",
+      "o resultado"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "CORTA",
+    "NA *BATIDA*"
+   ],
+   "legenda": "Na edição, corta do antes pro depois na batida da música.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "1 corte",
+    "rotulo": "no tempo da música"
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "MOSTRA O",
+    "*RESULTADO*"
+   ],
+   "legenda": "Não fala que é bom. Mostra."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Se você presta serviço, o antes e depois é o vídeo que mais convence. O segredo: o mesmo ângulo e a mesma luz no antes e no depois. Grava um pedacinho do meio. Mostra o trabalho que dá. Na edição, corta do antes pro depois na batida da música. Não fala que é bom. Mostra. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Antes e depois: mesmo ângulo e mesma luz, um pedaço do trabalho no meio e o corte na batida.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#marketingdigital #comerciolocal #instagramparanegocios #itapetininga #vibecodingprocess"
+}

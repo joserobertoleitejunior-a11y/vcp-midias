@@ -1,0 +1,127 @@
+{
+ "id": "grana-04-redes-do-comercio",
+ "serie": "dinheiro",
+ "selo": "GRANA COM IA",
+ "titulo": "Cuidar das redes do comércio local",
+ "fundo": "cafe-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "CUIDAR DAS",
+    "*REDES*"
+   ],
+   "legenda": "O dono da loja não tem tempo de postar. Você pode cuidar disso.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Planejar",
+     "Criar",
+     "*Postar*"
+    ]
+   },
+   "subtitulo": "Ideia 3 de serviço com IA"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "A IA FAZ",
+    "O *PESADO*"
+   ],
+   "legenda": "A IA ajuda no pesado: ideias, roteiros, legendas e calendário.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Ideias de post",
+     "Roteiros",
+     "Legendas",
+     "Calendário"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "VOCÊ FAZ",
+    "O *HUMANO*"
+   ],
+   "legenda": "Você faz o humano: vai até a loja, grava, conversa com o dono.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "VISITA",
+      "a loja"
+     ],
+     [
+      "GRAVA",
+      "o real"
+     ],
+     [
+      "IA",
+      "acelera o resto"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "UM PACOTE",
+    "*MENSAL*"
+   ],
+   "legenda": "Monte um pacote mensal simples: tantos posts, tantos stories.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Posts por semana",
+     "Stories por dia",
+     "Relatório *mensal*"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "CONSTÂNCIA",
+    "PRO *CLIENTE*"
+   ],
+   "legenda": "Você vende constância. Isso o dono não consegue sozinho."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "O dono da loja não tem tempo de postar. Você pode cuidar disso. A IA ajuda no pesado: ideias, roteiros, legendas e calendário. Você faz o humano: vai até a loja, grava, conversa com o dono. Monte um pacote mensal simples: tantos posts, tantos stories. Você vende constância. Isso o dono não consegue sozinho. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Ideia de serviço com IA: cuidar das redes do comércio local, com a IA no pesado e você no humano.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#rendaextra #ia #empreendedorismo #comerciolocal #itapetininga #vibecodingprocess",
+ "conferir": "Muse: não prometer valor de ganho nem dinheiro fácil. Sem preço no vídeo nem na legenda."
+}

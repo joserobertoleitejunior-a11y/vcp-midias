@@ -1,0 +1,123 @@
+{
+ "id": "muse-05-pesquisa-com-fonte",
+ "serie": "muse",
+ "selo": "MUSE",
+ "titulo": "Peça pesquisa com fonte e link",
+ "fundo": "computador-04",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "PESQUISA",
+    "COM *FONTE*"
+   ],
+   "legenda": "A Muse tem navegador próprio e pesquisa pra você. Mas peça a fonte.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Navegador próprio",
+     "Pesquisa na internet",
+     "Traz o *link*"
+    ]
+   },
+   "subtitulo": "Confiança se confere"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "SEMPRE",
+    "PEÇA O *LINK*"
+   ],
+   "legenda": "Toda informação vem com o link de onde saiu. Assim você confere.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Informação",
+     "Link da fonte",
+     "Data da notícia"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "DUAS FONTES",
+    "É *MELHOR*"
+   ],
+   "legenda": "Pra coisa importante, peça duas fontes diferentes.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "FONTE 1",
+      "diz X"
+     ],
+     [
+      "FONTE 2",
+      "confirma X"
+     ],
+     [
+      "VOCÊ",
+      "publica"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "NA DÚVIDA",
+    "*NÃO* POSTA"
+   ],
+   "legenda": "Fonte não bate? Não posta. Melhor perder o assunto que a confiança.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "2",
+    "rotulo": "fontes antes de publicar"
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "CONFERIU",
+    "*POSTOU*"
+   ],
+   "legenda": "Conferiu? Agora posta."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "A Muse tem navegador próprio e pesquisa pra você. Mas peça a fonte. Toda informação vem com o link de onde saiu. Assim você confere. Pra coisa importante, peça duas fontes diferentes. Fonte não bate? Não posta. Melhor perder o assunto que a confiança. Conferiu? Agora posta. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Peça pesquisa sempre com o link da fonte e, para coisa importante, duas fontes que confirmem.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#ia #inteligenciaartificial #muse #criacaodeconteudo #vibecodingprocess",
+ "conferir": "Muse: confira se cada passo descreve como você trabalha de verdade; ajuste o que não bater antes de publicar."
+}

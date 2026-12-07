@@ -1,0 +1,124 @@
+{
+ "id": "grana-05-site-48h",
+ "serie": "dinheiro",
+ "selo": "GRANA COM IA",
+ "titulo": "Site para quem só tem Instagram",
+ "fundo": "vitrine-03",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "SÓ TEM",
+    "*INSTAGRAM*?"
+   ],
+   "legenda": "Muito negócio só tem Instagram. E aí some no Google.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Some no Google",
+     "Depende do algoritmo",
+     "Sem *endereço próprio*"
+    ]
+   },
+   "subtitulo": "Ideia 4 de serviço com IA"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "UM SITE",
+    "*SIMPLES*"
+   ],
+   "legenda": "Um site simples resolve: quem é, o que faz, onde fica, WhatsApp.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Quem é",
+     "O que faz",
+     "Onde fica",
+     "WhatsApp"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "COM IA",
+    "É *RÁPIDO*"
+   ],
+   "legenda": "Com IA dá pra entregar em até 48 horas, com o cliente aprovando antes.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "48 h",
+    "rotulo": "do pedido ao site no ar"
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "É O QUE",
+    "A GENTE *FAZ*"
+   ],
+   "legenda": "É exatamente o que a gente faz aqui na Vibe, pro comércio da região.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "6 PERGUNTAS",
+      "no WhatsApp"
+     ],
+     [
+      "PRÉVIA",
+      "pra aprovar"
+     ],
+     [
+      "NO AR",
+      "em 48 h"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "TODO NEGÓCIO",
+    "MERECE UM"
+   ],
+   "legenda": "Todo negócio merece um endereço próprio na internet."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Muito negócio só tem Instagram. E aí some no Google. Um site simples resolve: quem é, o que faz, onde fica, WhatsApp. Com IA dá pra entregar em até 48 horas, com o cliente aprovando antes. É exatamente o que a gente faz aqui na Vibe, pro comércio da região. Todo negócio merece um endereço próprio na internet. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Ideia de serviço com IA: site simples para quem só tem Instagram. É o que a gente faz na Vibe, em até 48 horas.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#rendaextra #ia #empreendedorismo #comerciolocal #itapetininga #vibecodingprocess",
+ "conferir": "Muse: não prometer valor de ganho nem dinheiro fácil. Sem preço no vídeo nem na legenda."
+}

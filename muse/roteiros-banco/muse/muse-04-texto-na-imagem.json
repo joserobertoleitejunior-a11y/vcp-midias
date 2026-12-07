@@ -1,0 +1,126 @@
+{
+ "id": "muse-04-texto-na-imagem",
+ "serie": "muse",
+ "selo": "MUSE",
+ "titulo": "Não peça texto dentro da imagem gerada",
+ "fundo": "estudio-02",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "TEXTO NA",
+    "*IMAGEM*?"
+   ],
+   "legenda": "Um erro comum: pedir texto escrito dentro da imagem que a IA gera.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Letra torta",
+     "Palavra errada",
+     "Muda a cada *cena*"
+    ]
+   },
+   "subtitulo": "O que a gente aprendeu fazendo"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "A IA",
+    "*DESENHA* LETRA"
+   ],
+   "legenda": "A IA desenha a letra como desenho. Por isso sai torta ou errada.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Letra vira desenho",
+     "Erra acento",
+     "Muda a cada cena"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "TEXTO VAI",
+    "NA *EDIÇÃO*"
+   ],
+   "legenda": "O certo: a cena sai limpa e o texto entra depois, na edição.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "IA",
+      "cena limpa"
+     ],
+     [
+      "EDIÇÃO",
+      "texto por cima"
+     ],
+     [
+      "VÍDEO",
+      "letra perfeita"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "É ASSIM",
+    "QUE A GENTE *FAZ*"
+   ],
+   "legenda": "Aqui é assim: a Muse cria a cena, o estúdio põe o texto.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Muse: a cena",
+     "Estúdio: o texto",
+     "Zé: aprova"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "LETRA",
+    "*CERTA*"
+   ],
+   "legenda": "Letra certa, marca séria."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Um erro comum: pedir texto escrito dentro da imagem que a IA gera. A IA desenha a letra como desenho. Por isso sai torta ou errada. O certo: a cena sai limpa e o texto entra depois, na edição. Aqui é assim: a Muse cria a cena, o estúdio põe o texto. Letra certa, marca séria. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Não peça texto dentro da imagem gerada: a cena sai limpa e o texto entra na edição.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#ia #inteligenciaartificial #muse #criacaodeconteudo #vibecodingprocess",
+ "conferir": "Muse: confira se cada passo descreve como você trabalha de verdade; ajuste o que não bater antes de publicar."
+}

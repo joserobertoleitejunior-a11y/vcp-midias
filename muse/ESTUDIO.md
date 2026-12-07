@@ -50,6 +50,7 @@ Vertical 1080×1920, fundo `#181818`, moldura dourada que nasce do contorno do Z
 | `legenda` | o que se ouve/lê na cena, acende palavra por palavra | até 70 letras; `*palavra*` dourada |
 | `grafico` | o que o Zé está apontando (coluna da direita) | veja os tipos abaixo |
 | `cta` | `true` na cena final da chamada | o estúdio põe o WhatsApp |
+| `fundo` | foto real de fundo (no roteiro todo ou só numa cena) | id do catálogo `estudio/fundos/catalogo.json` (ex.: `"pista-02"`); `"nenhum"` deixa o fundo liso; na cena, vale só para ela |
 
 ### Tipos de gráfico
 - `fluxo`: 2 a 4 caixas ligadas, com uma ficha descendo (`ida`) e outra subindo (`volta`). `"nos": [["NOME", "explicação curta"], ...]`
@@ -58,6 +59,12 @@ Vertical 1080×1920, fundo `#181818`, moldura dourada que nasce do contorno do Z
 - `cartao`: um cartão com até 5 linhas. `"linhas": ["Aparece no Google", "Pedido no *WhatsApp*"]`
 
 Textos de gráfico: até 22 letras por item. Se a mesma cena seguinte repetir o mesmo gráfico, ele continua parado na tela.
+
+## Fundos com foto real (desde 07/12/2026)
+- O robô de fundos baixa fotos **reais** de licença livre e trata todas no duotom da marca (escuro + creme dourado). Veja tudo de uma vez em `estudio/fundos/previa.jpg` e escolha pelo id.
+- Use `"fundo"` no topo do roteiro para o vídeo todo e troque numa cena só quando fizer sentido (ex.: cena da loja com `vitrine-02`). Trocar fundo em toda cena cansa: 1 a 3 fundos por vídeo.
+- Quer uma foto que não está lá? Mande o link em `muse/fundos/pedidos.json` (instruções em `muse/fundos/LEIA-ME.md`).
+- Se o robô avisar **crédito obrigatório**, a legenda do post precisa citar o fotógrafo (licença CC BY).
 
 ## Direção que funciona no perfil
 - **Os 2 primeiros segundos decidem**: a legenda da cena 1 é uma pergunta ou uma frase que prende.

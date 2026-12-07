@@ -1,0 +1,125 @@
+{
+ "id": "muse-08-roteiro-vira-video",
+ "serie": "muse",
+ "selo": "MUSE",
+ "titulo": "Do roteiro ao vídeo: como o estúdio monta",
+ "fundo": "estudio-03",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "ROTEIRO",
+    "VIRA *VÍDEO*"
+   ],
+   "legenda": "Este vídeo começou como um arquivo de texto. Sério.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "ROTEIRO",
+      "texto"
+     ],
+     [
+      "ESTÚDIO",
+      "monta"
+     ],
+     [
+      "VÍDEO",
+      "pronto"
+     ]
+    ],
+    "ida": "json",
+    "volta": "mp4"
+   },
+   "subtitulo": "O estúdio da ponte"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "O ROTEIRO",
+    "*DIZ TUDO*"
+   ],
+   "legenda": "O roteiro diz as cenas, as poses, os títulos e o que aparece aqui.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Cenas",
+     "Poses do Zé",
+     "Títulos e gráficos"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "O ESTÚDIO",
+    "*DESENHA*"
+   ],
+   "legenda": "O estúdio desenha o meu traço, a moldura, o texto e a música.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Traço do Zé",
+     "Moldura e texto",
+     "Música em *código*"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "EM POUCOS",
+    "*MINUTOS*"
+   ],
+   "legenda": "Em poucos minutos o vídeo volta pronto pra eu revisar.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "minutos",
+    "rotulo": "do roteiro ao vídeo pronto"
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "ESCALA",
+    "COM *PADRÃO*"
+   ],
+   "legenda": "Muito vídeo, sempre no mesmo padrão."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Este vídeo começou como um arquivo de texto. Sério. O roteiro diz as cenas, as poses, os títulos e o que aparece aqui. O estúdio desenha o meu traço, a moldura, o texto e a música. Em poucos minutos o vídeo volta pronto pra eu revisar. Muito vídeo, sempre no mesmo padrão. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Este vídeo começou como texto: o roteiro diz as cenas e o estúdio em código monta tudo em minutos.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#ia #inteligenciaartificial #muse #criacaodeconteudo #vibecodingprocess",
+ "conferir": "Muse: confira se cada passo descreve como você trabalha de verdade; ajuste o que não bater antes de publicar."
+}

@@ -1,0 +1,122 @@
+{
+ "id": "conteudo-09-roteiro-com-ia",
+ "serie": "conteudo",
+ "selo": "CONTEÚDO",
+ "titulo": "Como fazer o roteiro de um vídeo de 30 s com IA",
+ "fundo": "computador-02",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "ROTEIRO",
+    "COM *IA*"
+   ],
+   "legenda": "Travou no roteiro? A IA escreve com você, se pedir do jeito certo.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "30 s",
+    "rotulo": "de vídeo, roteiro em 1 minuto"
+   },
+   "subtitulo": "O pedido em 4 partes"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "DIGA PRA",
+    "*QUEM* É"
+   ],
+   "legenda": "Primeiro, diga pra quem é: o seu cliente, a idade, o problema dele.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Quem é o cliente",
+     "Qual o problema",
+     "Onde ele está"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "DIGA O",
+    "*FORMATO*"
+   ],
+   "legenda": "Depois o formato: reels de 30 segundos, gancho forte, frases curtas.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Reels de 30 s",
+     "Gancho em 3 s",
+     "Frases *curtas*"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "PEÇA",
+    "*3 OPÇÕES*"
+   ],
+   "legenda": "Peça três versões e escolha a melhor. Depois peça ajuste.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "PEDE",
+      "3 versões"
+     ],
+     [
+      "ESCOLHE",
+      "a melhor"
+     ],
+     [
+      "AJUSTA",
+      "com você"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "pensa",
+   "titulo": [
+    "A VOZ É",
+    "*SUA*"
+   ],
+   "legenda": "Mas revisa com a sua voz. O cliente conhece você."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Travou no roteiro? A IA escreve com você, se pedir do jeito certo. Primeiro, diga pra quem é: o seu cliente, a idade, o problema dele. Depois o formato: reels de 30 segundos, gancho forte, frases curtas. Peça três versões e escolha a melhor. Depois peça ajuste. Mas revisa com a sua voz. O cliente conhece você. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Roteiro com IA: diga para quem é, qual o formato, peça 3 opções e ajuste com a sua voz.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#marketingdigital #comerciolocal #instagramparanegocios #itapetininga #vibecodingprocess"
+}

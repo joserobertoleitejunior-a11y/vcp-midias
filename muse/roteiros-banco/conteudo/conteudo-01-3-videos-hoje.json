@@ -1,0 +1,113 @@
+{
+ "id": "conteudo-01-3-videos-hoje",
+ "serie": "conteudo",
+ "selo": "CONTEÚDO",
+ "titulo": "3 vídeos que todo comércio pode gravar hoje",
+ "fundo": "vitrine-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "3 VÍDEOS",
+    "PRA *HOJE*"
+   ],
+   "legenda": "Três vídeos que qualquer comércio grava hoje, só com o celular.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "3",
+    "rotulo": "vídeos, sem precisar de equipe"
+   },
+   "subtitulo": "Só o celular e 10 minutos"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "1. O",
+    "*BASTIDOR*"
+   ],
+   "legenda": "Primeiro: o bastidor. Abrindo a loja, arrumando, preparando.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Abrindo a porta",
+     "Arrumando a vitrine",
+     "Preparando o pedido"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "2. PRODUTO",
+    "NA *MÃO*"
+   ],
+   "legenda": "Segundo: o produto na mão, de perto, mostrando o detalhe.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Close no detalhe",
+     "Mão mostrando",
+     "Luz da janela"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "cima",
+   "titulo": [
+    "3. QUEM",
+    "*COMPRA*"
+   ],
+   "legenda": "Terceiro: o cliente feliz, sempre com a autorização dele.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Pede autorização",
+     "Pergunta o que achou",
+     "Grava de pé, na luz"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "SIMPLES",
+    "FUNCIONA"
+   ],
+   "legenda": "Simples, verdadeiro e frequente. Isso funciona."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Três vídeos que qualquer comércio grava hoje, só com o celular. Primeiro: o bastidor. Abrindo a loja, arrumando, preparando. Segundo: o produto na mão, de perto, mostrando o detalhe. Terceiro: o cliente feliz, sempre com a autorização dele. Simples, verdadeiro e frequente. Isso funciona. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Três vídeos fáceis para gravar hoje: bastidor, produto na mão e cliente feliz (com autorização).\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#marketingdigital #comerciolocal #instagramparanegocios #itapetininga #vibecodingprocess"
+}

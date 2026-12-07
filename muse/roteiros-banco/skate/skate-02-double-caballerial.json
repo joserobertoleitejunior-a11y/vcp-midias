@@ -1,0 +1,128 @@
+{
+ "id": "skate-02-double-caballerial",
+ "serie": "skate",
+ "selo": "SKATE",
+ "titulo": "Ao Nishikawa: o Double Caballerial que parecia impossível",
+ "fundo": "bowl-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "DIZIAM QUE",
+    "ERA *IMPOSSÍVEL*"
+   ],
+   "legenda": "Tem manobra que o povo jurava que não dava. Até alguém acertar.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "720°",
+    "rotulo": "de costas, sem pegar no skate"
+   },
+   "subtitulo": "Mundial de Vert 2026 · Best Trick"
+  },
+  {
+   "duracao": 6,
+   "pose": "aponta",
+   "titulo": [
+    "O QUE É UM",
+    "*CABALLERIAL*"
+   ],
+   "legenda": "Caballerial é girar 360 vindo de costas, sem pôr a mão no shape.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Vem de fakie (costas)",
+     "Gira 360",
+     "Sem pegar no shape"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "cima",
+   "titulo": [
+    "AGORA",
+    "*DOBRA* ISSO"
+   ],
+   "legenda": "O Ao Nishikawa fez o dobro: 720, sem grab nenhum.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "CABALLERIAL",
+      "360 sem a mão"
+     ],
+     [
+      "DOUBLE",
+      "720 sem a mão"
+     ]
+    ],
+    "ida": "x2"
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "mao",
+   "titulo": [
+    "POR QUE",
+    "É TÃO *DIFÍCIL*"
+   ],
+   "legenda": "Sem a mão, o skate só fica no pé pela força da rotação.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Nada segura o shape",
+     "Só o *giro* e o pé",
+     "Um erro e acabou"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "pensa",
+   "titulo": [
+    "O NOME VEM",
+    "DE UMA *LENDA*"
+   ],
+   "legenda": "O nome homenageia o Steve Caballero, que criou a original.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "Cab",
+    "rotulo": "homenagem a Steve Caballero"
+   }
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Tem manobra que o povo jurava que não dava. Até alguém acertar. Caballerial é girar 360 vindo de costas, sem pôr a mão no shape. O Ao Nishikawa fez o dobro: 720, sem grab nenhum. Sem a mão, o skate só fica no pé pela força da rotação. O nome homenageia o Steve Caballero, que criou a original. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "O japonês Ao Nishikawa acertou um Double Caballerial (720 de fakie sem grab) no Best Trick do Mundial de Vert 2026.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#skate #skateboarding #skatebrasil #manobra #itapetininga #vibecodingprocess #vert #worldskate",
+ "fontes": [
+  "https://www.skateboarding.worldskate.org/news/1874-2026-vert-skateboarding-world-championships.html"
+ ],
+ "conferir": "Muse: antes de publicar, confira os fatos nas fontes com o seu navegador, ache o vídeo ORIGINAL (perfil oficial do atleta ou do evento) e coloque o link e o @ certo no post. Não baixe nem reposte o vídeo de ninguém. Se o perfil original permitir, dá para publicar como Remix do Instagram com o Zé comentando. Confirme o evento e o ano na página da World Skate (a página da busca estava sem data)."
+}

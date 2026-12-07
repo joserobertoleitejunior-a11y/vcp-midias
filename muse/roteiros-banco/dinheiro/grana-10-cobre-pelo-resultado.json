@@ -1,0 +1,126 @@
+{
+ "id": "grana-10-cobre-pelo-resultado",
+ "serie": "dinheiro",
+ "selo": "GRANA COM IA",
+ "titulo": "Cobre pelo resultado, não pela ferramenta",
+ "fundo": "barbearia-02",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "É SÓ IA,",
+    "NÉ?"
+   ],
+   "legenda": "Um dia alguém vai te falar: ah, mas isso aí é só IA, né?",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "É só IA (não)",
+     "É *resultado*",
+     "É seu tempo"
+    ]
+   },
+   "subtitulo": "Como falar do seu trabalho"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "FALA DO",
+    "*RESULTADO*"
+   ],
+   "legenda": "Não fala da ferramenta. Fala do resultado: mais pedido, menos dúvida.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Mais pedidos",
+     "Menos perguntas",
+     "Mais tempo pro dono"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "A FERRAMENTA",
+    "NÃO *DECIDE*"
+   ],
+   "legenda": "Martelo todo mundo tem. Nem todo mundo constrói uma casa.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "FERRAMENTA",
+      "todo mundo tem"
+     ],
+     [
+      "SABER USAR",
+      "poucos têm"
+     ],
+     [
+      "RESULTADO",
+      "o cliente paga"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "PACOTE",
+    "*CLARO*"
+   ],
+   "legenda": "Combina tudo antes: o que entrega, em quanto tempo e quantos ajustes.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "O que entrega",
+     "Prazo",
+     "Quantos *ajustes*"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "VALORIZA",
+    "SEU *TEMPO*"
+   ],
+   "legenda": "Valoriza o seu tempo. Ele vale."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Um dia alguém vai te falar: ah, mas isso aí é só IA, né? Não fala da ferramenta. Fala do resultado: mais pedido, menos dúvida. Martelo todo mundo tem. Nem todo mundo constrói uma casa. Combina tudo antes: o que entrega, em quanto tempo e quantos ajustes. Valoriza o seu tempo. Ele vale. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Fale do resultado, não da ferramenta. Combine antes o que entrega, o prazo e quantos ajustes.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#rendaextra #ia #empreendedorismo #comerciolocal #itapetininga #vibecodingprocess",
+ "conferir": "Muse: não prometer valor de ganho nem dinheiro fácil. Sem preço no vídeo nem na legenda."
+}

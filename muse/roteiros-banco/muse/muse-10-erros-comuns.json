@@ -1,0 +1,123 @@
+{
+ "id": "muse-10-erros-comuns",
+ "serie": "muse",
+ "selo": "MUSE",
+ "titulo": "3 erros comuns de quem começa a usar IA para vídeo",
+ "fundo": "camera-03",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "3 ERROS",
+    "DE *INICIANTE*"
+   ],
+   "legenda": "Três erros que todo mundo comete quando começa a fazer vídeo com IA.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "3",
+    "rotulo": "erros que eu já cometi"
+   },
+   "subtitulo": "Aprende com os meus"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "1. TUDO",
+    "DE UMA *VEZ*"
+   ],
+   "legenda": "Primeiro: pedir o vídeo inteiro de uma vez. Pede cena por cena.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "CENA",
+      "por cena"
+     ],
+     [
+      "CONFERE",
+      "cada uma"
+     ],
+     [
+      "JUNTA",
+      "no fim"
+     ]
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "2. SEM",
+    "*REFERÊNCIA*"
+   ],
+   "legenda": "Segundo: não mandar referência. Aí cada cena sai com um rosto.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Sem referência",
+     "Rosto muda",
+     "Marca *some*"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "3. PUBLICAR",
+    "SEM *REVISAR*"
+   ],
+   "legenda": "Terceiro: publicar sem revisar. A IA erra e quem responde é você.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Assiste inteiro",
+     "Confere os fatos",
+     "Só então publica"
+    ]
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "ERRA",
+    "*MENOS*"
+   ],
+   "legenda": "Agora você erra menos que eu errei."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Três erros que todo mundo comete quando começa a fazer vídeo com IA. Primeiro: pedir o vídeo inteiro de uma vez. Pede cena por cena. Segundo: não mandar referência. Aí cada cena sai com um rosto. Terceiro: publicar sem revisar. A IA erra e quem responde é você. Agora você erra menos que eu errei. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Três erros com IA para vídeo: pedir tudo de uma vez, não mandar referência e publicar sem revisar.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#ia #inteligenciaartificial #muse #criacaodeconteudo #vibecodingprocess",
+ "conferir": "Muse: confira se cada passo descreve como você trabalha de verdade; ajuste o que não bater antes de publicar."
+}

@@ -10,8 +10,14 @@ on:
       - 'estudio/fundos/temas.json'
       - '.github/workflows/fundos.yml'
   workflow_dispatch:
+    inputs:
+      rodada:
+        description: 'Rodada (o robô se chama de novo até completar, no máximo 5 rodadas)'
+        required: false
+        default: '1'
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: fundos
   cancel-in-progress: false
@@ -27,8 +33,11 @@ jobs:
       - name: Dependências
         run: pip install --quiet pillow numpy
       - name: Buscar e tratar as fotos
+        env:
+          FUNDOS_MINUTOS: '18'
         run: python3 estudio/fundos/buscar.py 2>&1 | tee fundos.log
       - name: Devolver para a ponte
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -41,3 +50,14 @@ jobs:
             sleep $((i * 5)); git pull --rebase -q origin ${GITHUB_REF_NAME}
           done
           exit 1
+      - name: Continuar numa nova rodada (se o prazo acabou e ainda faltam fotos)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RODADA: ${{ github.event.inputs.rodada || '1' }}
+        run: |
+          if grep -q 'CONTINUAR:' fundos.log && [ "$RODADA" -lt 5 ]; then
+            gh workflow run fundos.yml --ref "${GITHUB_REF_NAME}" -f rodada=$((RODADA + 1)) && echo "rodada $((RODADA + 1)) chamada"
+          else
+            echo "sem nova rodada"
+          fi

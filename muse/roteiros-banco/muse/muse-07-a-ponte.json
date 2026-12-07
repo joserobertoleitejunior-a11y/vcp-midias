@@ -1,0 +1,123 @@
+{
+ "id": "muse-07-a-ponte",
+ "serie": "muse",
+ "selo": "MUSE",
+ "titulo": "Muse e Claude: duas IAs trabalhando juntas",
+ "fundo": "computador-01",
+ "poses": {
+  "aponta": "muse/personagem/corpo/aponta-direita.png",
+  "cima": "muse/personagem/corpo/aponta-cima.png",
+  "mao": "muse/personagem/corpo/mao-aberta.png",
+  "camera": "muse/personagem/corpo/olhando-camera.png",
+  "joinha": "muse/personagem/corpo/polegar.png",
+  "pensa": "muse/personagem/corpo/pensando.png"
+ },
+ "cenas": [
+  {
+   "duracao": 7,
+   "pose": "camera",
+   "titulo": [
+    "DUAS IAs",
+    "*JUNTAS*"
+   ],
+   "legenda": "Aqui na Vibe trabalham duas IAs juntas. E elas não se falam direto.",
+   "grafico": {
+    "tipo": "fluxo",
+    "nos": [
+     [
+      "MUSE",
+      "cria e dirige"
+     ],
+     [
+      "GITHUB",
+      "a ponte"
+     ],
+     [
+      "CLAUDE",
+      "código e padrão"
+     ]
+    ]
+   },
+   "subtitulo": "A ponte da Vibe Coding"
+  },
+  {
+   "duracao": 5.5,
+   "pose": "aponta",
+   "titulo": [
+    "A PONTE",
+    "É UM *REPOSITÓRIO*"
+   ],
+   "legenda": "A ponte é uma pasta no GitHub. Uma deixa arquivo, a outra pega.",
+   "grafico": {
+    "tipo": "lista",
+    "itens": [
+     "Muse deixa arquivo",
+     "Claude lê e responde",
+     "Zé aprova"
+    ]
+   }
+  },
+  {
+   "duracao": 5.5,
+   "pose": "mao",
+   "titulo": [
+    "CADA UM",
+    "NO *SEU*"
+   ],
+   "legenda": "A Muse cria e pesquisa. O Claude cuida do código e do padrão.",
+   "grafico": {
+    "tipo": "cartao",
+    "linhas": [
+     "Muse: criação",
+     "Claude: código",
+     "Zé: *direção*"
+    ]
+   }
+  },
+  {
+   "duracao": 5,
+   "pose": "cima",
+   "titulo": [
+    "QUEM MANDA",
+    "É O *ZÉ*"
+   ],
+   "legenda": "E quem decide sou eu. Nada vai pro ar sem eu aprovar.",
+   "grafico": {
+    "tipo": "numero",
+    "valor": "100%",
+    "rotulo": "aprovado pelo Zé antes de ir ao ar"
+   }
+  },
+  {
+   "duracao": 4.5,
+   "pose": "joinha",
+   "titulo": [
+    "TIME",
+    "*HÍBRIDO*"
+   ],
+   "legenda": "Time híbrido: duas IAs e um skatista."
+  },
+  {
+   "duracao": 3.5,
+   "pose": "pensa",
+   "titulo": [
+    "NÃO QUER",
+    "*FAZER* ISSO?"
+   ],
+   "legenda": "E se você não quiser fazer nada disso..."
+  },
+  {
+   "duracao": 5.5,
+   "pose": "joinha",
+   "cta": true,
+   "titulo": [
+    "*NOS CONTRATE*",
+    "SOMOS A VIBE"
+   ],
+   "legenda": "nos contrate. Somos a *Vibe Coding Process*."
+  }
+ ],
+ "fala": "Aqui na Vibe trabalham duas IAs juntas. E elas não se falam direto. A ponte é uma pasta no GitHub. Uma deixa arquivo, a outra pega. A Muse cria e pesquisa. O Claude cuida do código e do padrão. E quem decide sou eu. Nada vai pro ar sem eu aprovar. Time híbrido: duas IAs e um skatista. E se você não quiser fazer nada disso... nos contrate. Somos a Vibe Coding Process.",
+ "post": "Como a Muse e o Claude trabalham juntos: uma pasta no GitHub é a ponte, cada um no seu papel, e o Zé aprova tudo.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro e estúdio do Claude, direção de arte da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#ia #inteligenciaartificial #muse #criacaodeconteudo #vibecodingprocess",
+ "conferir": "Muse: confira se cada passo descreve como você trabalha de verdade; ajuste o que não bater antes de publicar."
+}
