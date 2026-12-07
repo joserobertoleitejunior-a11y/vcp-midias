@@ -31,6 +31,15 @@ Os vídeos são criados **por você**, nas suas ferramentas (o estúdio do Claud
 2. Para o fundo, use a foto real indicada em `fundo` (arquivo em `estudio/fundos/img/<id>.jpg`, créditos em `estudio/fundos/CREDITOS.md`) ou crie a sua arte.
 3. Mostre ao José antes de publicar e use a legenda do campo `post`, sempre marcando o @ze.sk8.
 
+## Como desenhar o campo `grafico` de cada cena
+
+Nunca junte as partes com travessão ("—") nem corte texto com reticências ("..."). Se não couber, quebre a linha ou diminua a letra.
+
+- **`numero`** (`valor` + `rotulo`): o `valor` **grande**, em dourado (ex.: "3", "3x", "360°", "horas"), e o `rotulo` pequeno, logo abaixo. Não é lista.
+- **`fluxo`** (`nos`: pares [PALAVRA, complemento]): caixinhas em sequência, de cima para baixo, com uma seta (↓) entre elas. Em cada caixa, a PALAVRA em maiúsculas e negrito e o complemento em letra pequena, embaixo.
+- **`lista`** (`itens`): bolinhas, um item por linha (já está certo). Item longo quebra a linha.
+- **`cartao`** (`linhas`): um cartão com as linhas centralizadas. A palavra entre asteriscos (`*semana*`) fica em dourado, **sem** mostrar os asteriscos.
+
 ## Regras da série skate (importante)
 
 - **Nunca repostar o vídeo de outra pessoa.** O nosso vídeo comenta a manobra com arte própria; o post cita e marca o skatista e linka o vídeo original.

@@ -84,8 +84,8 @@
    "legenda": "A IA te deixa fazer em horas o que levava dias. Esse é o ganho.",
    "grafico": {
     "tipo": "numero",
-    "valor": "dias → h",
-    "rotulo": "o mesmo trabalho, mais rápido"
+    "valor": "horas",
+    "rotulo": "o que antes levava dias"
    }
   },
   {
