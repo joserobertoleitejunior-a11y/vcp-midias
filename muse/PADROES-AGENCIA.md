@@ -16,6 +16,8 @@
   3. O Zé nunca diz preço, promessa de resultado, outra marca ou assunto fora da agência.
   4. Quando animar o Zé sozinho, use o mesmo fundo preto liso da ficha, sem cenário: o Claude encaixa o Zé por cima das cenas na montagem.
 
+- **Voz:** você não clona voz, e está tudo bem. Quando o Zé falar num clipe, anime a boca dizendo **a fala exata do roteiro**, com a mesma duração. O Claude troca o áudio pela gravação real do José. Nunca entregue voz sintética dizendo que é a voz dele.
+
 ## 2. Padrão das cenas
 - Vertical 9:16, cinematográfico, luz quente dourada, câmera lenta, final do clipe "respirando".
 - **Sem texto escrito dentro do vídeo** e sem marcas. Todo letreiro entra na edição do Claude.
@@ -35,4 +37,5 @@ Este repositório é **público**. Fotos reais do José, gravações da voz dele
 - [ ] Zé idêntico à ficha (cabelo, bigode, cavanhaque, camiseta preta, traço creme sobre preto).
 - [ ] Elenco de apoio igual em todos os clipes.
 - [ ] Nenhum texto legível, nenhuma marca.
+- [ ] Fala do Zé igual à do roteiro, palavra por palavra (o áudio vai ser trocado).
 - [ ] Nada de foto real ou voz do José no repositório.
