@@ -9,6 +9,13 @@ Licenças aceitas: CC0, domínio público, CC BY, Unsplash e Pexels. Quando a li
 | `bowl-01` | bowl | Mikko J. Putkonen (Methem) | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Skate_bowl_outside_Kenneli_DIY_in_Tampere_20250721_001.jpg) |
 | `bowl-02` | bowl | Mikko J. Putkonen (Methem) | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Skate_bowl_outside_Kenneli_DIY_in_Tampere_20250721_002.jpg) |
 | `bowl-03` | bowl | Mikko J. Putkonen (Methem) | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Skate_bowl_outside_Kenneli_DIY_in_Tampere_20250721_003.jpg) |
+| `camera-01` | camera | Ratul Hasan | CC0 1.0 | [Openverse / wordpress](https://wordpress.org/photos/photo/18262964be/) |
+| `celular-01` | celular | Jens Kreuter | CC0 1.0 | [Openverse / stocksnap](https://stocksnap.io/photo/office-work-F9CY5LINR8) |
+| `computador-01` | computador | Shixart1985 | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Persons_hand_in_handcuffs_resting_on_a_laptop_keyboard_in_a_dark_setting.jpg) |
+| `computador-02` | computador | Lewis Ngugi ngeshlew | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:100DaysOfCode_(Unsplash).jpg) |
+| `computador-03` | computador | Hayden Schiff | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ASUS_PB278Q_(PXL_20250914_223256075).jpg) |
+| `computador-04` | computador | Sai Kiran Anagani _imkiran | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CSS_code_on_a_screen_(Unsplash).jpg) |
+| `estudio-01` | estudio | Alexander Krivitskiy | CC0 1.0 | [Openverse / stocksnap](https://stocksnap.io/photo/monochrome-girl-OCLC7O8PGF) |
 | `feira-01` | feira | Citycambridge (talk) (Uploads) | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cambridge,_ON_farmers_market.jpg) |
 | `feira-02` | feira | Britt Reints from Pittsburgh, PA | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Farmers_Market_024_(5925670887).jpg) |
 | `feira-03` | feira | Daderot | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Farmers_market_-_Napier,_New_Zealand.jpg) |
