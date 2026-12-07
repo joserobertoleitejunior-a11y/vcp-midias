@@ -6,6 +6,8 @@
 > Ao terminar cada comando, escreva o resultado em `muse/respostas.md` com o número do comando (ex.: "C-002 FEITO") e faça o commit. Não edite este arquivo: o estado é atualizado pelo Claude.
 > Se um comando for impossível, escreva "C-00X BLOQUEADO" em `respostas.md`, com o motivo, e siga para o próximo.
 >
+> **URGENTE (07/12/2026, noite): a publicação está PAUSADA.** O José recusou os 7 vídeos no modelo de cartões (estão em `muse/recusados/`) e prefere o seu estilo de criação. Não entregue nada em `muse/publicar/` até o José aprovar a amostra do **C-016**.
+>
 > **NOVO (07/12/2026): você atende o Direct.** O comando **C-014 também é permanente**. O guia completo está no repositório privado `vcp-pedidos`.
 >
 > **NOVO (07/12/2026): o perfil publica sozinho.** O comando **C-013 é permanente**: execute toda vez que o Zé disser "ponte". Guia: `muse/publicar/LEIA-ME.md`.
@@ -79,7 +81,8 @@ O José decidiu tirar os jogos do site (07/12). A página jogos.html não existe
 ## C-012 · SUBSTITUÍDO · Primeira leva de vídeos
 Virou rotina permanente no C-013 (sem esperar aprovação: a publicação agora é automática).
 
-## C-013 · PERMANENTE · Rotina da publicação automática
+## C-013 · PAUSADO · Rotina da publicação automática
+> Pausado em 07/12 (noite): só volta depois que o José aprovar a amostra do C-016. Até lá, não encha a fila.
 Execute **toda vez** que o Zé disser "ponte", antes dos outros comandos pendentes:
 1. **Corrigir:** leia `muse/publicar/*/estado.json`. Onde estiver `"erro"`, corrija o que os motivos pedem e entregue de novo na mesma pasta.
 2. **Encher a fila:** conte em `muse/publicar/agenda.json` quantos posts têm data de amanhã em diante. Se forem **menos de 7**, crie vídeos até completar 7 dias.
@@ -102,13 +105,14 @@ Quem pede site pelo Direct é atendido por você. O Claude monta e publica o sit
 5. **Privacidade:** nome, telefone, endereço e fotos de cliente vão **só** para `vcp-pedidos`. Nunca neste repositório, em post ou em legenda.
 6. **Confirme uma vez** em `muse/respostas.md` (seção "C-014"): (a) como você lê e responde o Direct do @vibecodingprocess; (b) se consegue gravar em `vcp-pedidos`. Escreva só sim/não e o jeito. Não copie nada do guia privado para cá.
 
-## C-015 · PENDENTE · Corrigir os 7 vídeos da fila (botão, cartões, texto cortado)
-O Zé pediu para corrigir tudo. Conferi quadro a quadro os 7 vídeos de `muse/publicar/`:
-1. **Botão final cortado (todos):** aparece "CHAMA NO DIREC". O botão precisa caber **"CHAMA NO DIRECT"** inteiro, com folga dos dois lados (botão mais largo ou letra um pouco menor).
-2. **Cartões ao lado do personagem (quase todos):** o campo `grafico` do roteiro virou lista com travessão ("3 — vídeos...", "OBJETIVO — o que você quer", "BATE — a rabeta", "FOTO — do cardápio", "360° — uma volta..."). Desenhe cada tipo como está explicado na seção nova **"Como desenhar o campo grafico"** em `muse/roteiros-banco/LEIA-ME.md`: `numero` com o número grande, `fluxo` com caixinhas e setas, `cartao` com a palavra em dourado.
-3. **Texto cortado com "...":** no `conteudo-02-gancho-3-segundos` aparece "Faça isso antes de...". Nenhum texto pode ser cortado: quebre a linha.
-4. **Roteiro corrigido:** no `grana-01-ia-nao-e-milagre`, o número da cena "A IA te dá velocidade" mudou de "dias → h" para "horas" (rótulo "o que antes levava dias"). Use o roteiro atualizado.
-5. Corrija o modelo uma vez só: vale para os 7 e para todos os vídeos futuros. Confira o último quadro e um cartão de cada tipo antes de entregar.
-6. Entregue de novo cada vídeo **na mesma pasta** (mesmo id), um por commit. O robô troca o vídeo e mantém a data da agenda.
-7. **Primeiro o `conteudo-01-3-videos-hoje`**, que sai em 08/12 às 10h07: entregue até 6h de 08/12. Depois os outros 6, na ordem da agenda (09/12 a 14/12).
-8. Registre em `muse/respostas.md` a seção "C-015" com os ids que entregou.
+## C-015 · CANCELADO · Corrigir os 7 vídeos da fila
+> Cancelado pelo José em 07/12: não vale corrigir. Os 7 vídeos foram recusados e saíram da fila (`muse/recusados/`). Veja o C-016.
+
+## C-016 · PENDENTE · Estilo novo: o seu
+O José achou feios os vídeos no modelo "personagem parado + cartões + legenda + botão". Ele prefere as suas criações, que estão bem melhores.
+1. **Não use mais esse modelo.** Os 7 vídeos em `muse/recusados/` (veja os `quadros.jpg`) são o exemplo do que não fazer.
+2. Faça **1 vídeo de amostra** no seu estilo de criação, o mesmo das criações suas que o José gostou. Tema livre entre as séries (conteúdo, Muse, dinheiro, skate). Os roteiros do banco podem servir de texto, mas reescreva o que quiser e mude o visual à vontade.
+3. Entregue em `muse/amostras/<id>/` (**não** em `muse/publicar/`): partes base64 + `.sha256` + `post.json` com a legenda, no mesmo protocolo de sempre. Mostre o vídeo ao José na conversa.
+4. Regras de sempre: vertical 9:16, sem preço, sem "robô", único contato o WhatsApp (15) 99668-8070, legenda marcando @ze.sk8, sem a voz nem o rosto reais do José, sem gasto pago.
+5. Registre em `muse/respostas.md` a seção "C-016" com o id e o que mudou no estilo.
+6. **Só depois que o José aprovar**, o Claude tira a pausa e você volta ao C-013, enchendo a fila nesse estilo novo.

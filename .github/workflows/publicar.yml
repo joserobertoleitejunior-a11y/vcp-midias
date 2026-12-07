@@ -40,10 +40,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash publicacao/guardar.sh
-      - name: Limpar releases de teste
+      - name: Apagar os vídeos que saíram da fila
+        # Release pub-<id> sem pasta em muse/publicar/ (teste, recusado ou removido) é apagado.
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release list -R "$GITHUB_REPOSITORY" --limit 200 --json tagName --jq '.[].tagName' | grep '^pub-teste' | while read -r t; do
-            gh release delete "$t" -R "$GITHUB_REPOSITORY" --yes --cleanup-tag && echo "apagado: $t"
+          gh release list -R "$GITHUB_REPOSITORY" --limit 200 --json tagName --jq '.[].tagName' | grep '^pub-' | while read -r t; do
+            id="${t#pub-}"
+            if [ ! -d "muse/publicar/$id" ]; then
+              gh release delete "$t" -R "$GITHUB_REPOSITORY" --yes --cleanup-tag && echo "apagado: $t"
+            fi
           done || true
