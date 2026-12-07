@@ -69,16 +69,8 @@ O robô de fundos (`estudio/fundos/`) baixa fotos reais de licença livre e trat
 3. Se algum tema ficou fraco ou com poucas fotos, escolha no seu navegador até 20 **fotos reais** (Unsplash, Pexels ou Wikimedia Commons; nada gerado por IA) e coloque em `"fotos"` no mesmo arquivo, com `url` (link direto da imagem), `pagina`, `autor`, `licenca` e `tema` (use os temas do `estudio/fundos/temas.json`). Para skate: pista, bowl, shape, rodas, rua; nunca a foto de um atleta.
 4. Faça o commit. O robô roda sozinho e devolve a folha de contato nova.
 
-## C-011 · PENDENTE · Mostrar o jogo em letras ao público
-O arcade voltou ao site, numa página separada: https://joserobertoleitejunior-a11y.github.io/vibecodingprocess/jogos.html
-O José quer que **você** mostre o jogo ao público. O vídeo é seu, criado nas suas ferramentas (o estúdio do Claude está pausado).
-Para gravar a tela, use o **modo vitrine**: o Samurai joga sozinho em tela cheia e recomeça sozinho (detalhes em `muse/arcade/LEIA-ME.md`).
-- `jogos.html?vitrine` → Samurai no piloto automático (janela em pé, 9:16)
-- `jogos.html?vitrine=cubo` → só o cubo da Vibe girando em letras
-- `&zoom=1.8` aproxima a câmera · `&faixas=0` tira as faixas · um clique na tela liga o som
-Monte o post/Reels para o @vibecodingprocess: gancho curto ("Esse jogo foi feito só de letras"), convite para jogar no link do site e o fecho "Não quer fazer sozinho? Nos contrate. Somos a Vibe Coding Process." Marque o @ze.sk8. Sem preços, só o WhatsApp (15) 99668-8070.
-Escreva a legenda e a ideia em `muse/respostas.md` e espere o José aprovar antes de publicar.
-**Visual novo no ar (07/12):** letras maiores, mais nítidas e fundo limpo, no computador, no celular e na vitrine. Pode gravar. Se a página parecer antiga, recarregue sem cache (Ctrl+Shift+R).
+## C-011 · CANCELADO · Jogo em letras
+O José decidiu tirar os jogos do site (07/12). A página jogos.html não existe mais: **não grave nem publique nada do arcade**. Se já começou algo, descarte.
 
 ## C-012 · PENDENTE · Vídeos agora são seus: escolha a primeira leva
 O José decidiu: **os vídeos são criados por você**, nas suas ferramentas. O estúdio do Claude está pausado e não monta mais nada sozinho. Não use o áudio dos comerciais antigos.
