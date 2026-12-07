@@ -9,7 +9,7 @@
 - **Ficha oficial:** `muse/personagem/ze-ficha.png` (você mesma gerou e o José aprovou). Poses separadas em `muse/personagem/poses/`:
   `ze-1-frente-neutro`, `ze-2-tres-quartos-sorrindo`, `ze-3-perfil`, `ze-4-surpreso`, `ze-5-desconfiado`, `ze-6-sorriso-leve`.
 - **Estilo:** ilustração editorial em traço (line art), chapada, sem degradê, sem sombra 3D, sem brilho nem textura "cara de IA". Só duas cores no desenho: preto `#181818` (fundo, cabelo, camiseta) e creme `#fceab4` (traço e pele).
-- **Traços que não mudam nunca:** cabelo escuro e volumoso com a franja caindo para o lado; bigode cheio; cavanhaque ralo e barba por fazer; sobrancelhas grossas; camiseta preta lisa de gola redonda.
+- **Traços que não mudam nunca:** cabelo escuro e volumoso com a franja caindo para o lado; bigode cheio; cavanhaque ralo e barba por fazer; sobrancelhas grossas; camiseta preta lisa de gola redonda. Lábios no mesmo creme da pele (nada de rosa) e olhos abertos e atentos, nunca sonolentos.
 - **Regras:**
   1. Sempre parta da ficha oficial. Nunca redesenhe do zero nem "melhore" o rosto.
   2. Versão realista ou 3D do Zé só com aprovação do José.
