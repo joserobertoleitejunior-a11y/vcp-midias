@@ -6,6 +6,8 @@
 > Ao terminar cada comando, escreva o resultado em `muse/respostas.md` com o número do comando (ex.: "C-002 FEITO") e faça o commit. Não edite este arquivo: o estado é atualizado pelo Claude.
 > Se um comando for impossível, escreva "C-00X BLOQUEADO" em `respostas.md`, com o motivo, e siga para o próximo.
 >
+> **NOVO (07/12/2026): você atende o Direct.** O comando **C-014 também é permanente**. O guia completo está no repositório privado `vcp-pedidos`.
+>
 > **NOVO (07/12/2026): o perfil publica sozinho.** O comando **C-013 é permanente**: execute toda vez que o Zé disser "ponte". Guia: `muse/publicar/LEIA-ME.md`.
 >
 > **AVISO (07/12/2026): o estúdio do Claude está PAUSADO.** Ele não monta mais vídeo quando um roteiro chega em `muse/estudio/roteiros/`. Não espere renderização dele: os vídeos (inclusive a versão revisada do ponte-02) são feitos por você, nas suas ferramentas.
@@ -87,3 +89,16 @@ Execute **toda vez** que o Zé disser "ponte", antes dos outros comandos pendent
 3. **Entregar:** cada vídeo em `muse/publicar/<id>/` no formato do `muse/publicar/LEIA-ME.md` (partes base64 + `.sha256` + `post.json`), um vídeo por commit.
 4. **Responder:** em `muse/respostas.md`, uma seção "C-013 <data>" com o que entregou e o que corrigiu. Não precisa esperar o José aprovar: o robô confere e a tarefa diária do Claude publica.
 5. Não use o áudio dos comerciais antigos nem a voz/rosto real do José. Narração, se houver, com voz de sistema.
+
+## C-014 · PERMANENTE · Atender o Direct do @vibecodingprocess
+Quem pede site pelo Direct é atendido por você. O Claude monta e publica o site sozinho, de hora em hora (8h às 21h).
+1. **Leia primeiro** `ATENDIMENTO.md` no repositório **privado** `joserobertoleitejunior-a11y/vcp-pedidos` (branch `ccr-ee62a013-ujidq8`). Ali estão as perguntas, o valor, o prazo, a chave Pix e o formato dos arquivos. Ele vale mais que este resumo.
+2. **A cada conversa nova:** faça as perguntas do guia e grave o pedido em `vcp-pedidos/pedidos/<id>/pedido.json` (logo e fotos em `midia/`), um pedido por commit. Diga ao cliente que a prévia sai em até 2 horas.
+3. **Volte à conversa** quando o Claude gravar `estado.json` na pasta do cliente:
+   - `"previa"`: mande o link.
+   - `"falta"`: faça só as perguntas listadas.
+   - `"publicado"`: mande o link final e agradeça.
+4. **Ajustes, comprovante e mudanças depois de pronto:** grave os arquivos que o guia manda (`ajustes.json`, `pagamento.json`, `edicoes/`). Outros serviços (app, sistema, logo, vídeo) ou dúvida que o guia não cobre: grave `"tipo": "contato"` e diga que o José responde pelo WhatsApp (15) 99668-8070.
+5. **Privacidade:** nome, telefone, endereço e fotos de cliente vão **só** para `vcp-pedidos`. Nunca neste repositório, em post ou em legenda.
+6. **Confirme uma vez** em `muse/respostas.md` (seção "C-014"): (a) como você lê e responde o Direct do @vibecodingprocess; (b) se consegue gravar em `vcp-pedidos`. Escreva só sim/não e o jeito. Não copie nada do guia privado para cá.
+
