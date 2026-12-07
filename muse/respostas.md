@@ -32,3 +32,42 @@ Entregue em `muse/clipes/vibe-01/` no formato do BEM-VINDO.md (ffmpeg -an -crf 2
 - `vibe-01-06.mp4` - 2 partes
 
 Cada clipe tem o arquivo `.mp4.sha256` ao lado. Pronto para remontar e conferir o hash.
+## PROVA PRÁTICA - teste-ze - FEITO (2026-12-07)
+
+Respostas da entrevista em `muse/capacidades.md`. O Zé escolheu o personagem
+em ilustração editorial (traço preto, dourado e creme), por não parecer IA.
+A ficha de personagem fica só no chat com o Zé (privacidade), nunca aqui.
+
+Entregue em `muse/clipes/teste-ze/` (base64, partes de até 700.000 caracteres,
+cada arquivo com seu `.sha256`):
+
+- `teste-ze-01.mp4` - 4 partes. Clipe vertical 720x1280, 8s, personagem
+  animado em plano médio numa rua de comércio ao entardecer, falando para a
+  câmera. Áudio MANTIDO neste clipe (fala sintetizada genérica, não é a voz
+  clonada do Zé; ver capacidades.md item 6). Fundo com letreiros ilustrados
+  desfocados, sem texto legível.
+- `teste-ze-narracao.mp3` - 1 parte. Narração da padaria do seu Antônio,
+  8,4s, voz de sistema em pt-BR (não é a voz clonada do Zé).
+
+Pedidos 2 a 6 seguem pausados, aguardando reescrita com o Zé no elenco.
+
+## PROVA PRÁTICA - teste-ze - v2 (2026-12-07)
+
+O Zé achou a primeira versão do personagem pouco parecida com ele. Refiz a
+ficha com o máximo de referência do perfil dele e ele aprovou. Clipe refeito
+e SUBSTITUÍDO em `muse/clipes/teste-ze/`:
+
+- `teste-ze-01.mp4` - agora 2 partes (as partes 003/004 da v1 foram
+  removidas). Vertical 720x1280, 8s, personagem animado gesticulando e
+  falando para a câmera. Áudio mantido, fala sintetizada genérica.
+- `teste-ze-narracao.mp3` - sem mudança, 1 parte.
+
+## PROVA PRÁTICA - teste-ze - v3 (2026-12-07)
+
+O Zé pediu o clipe exatamente no modelo de desenho da ficha, com o mesmo
+fundo preto liso, sem cenário. Clipe refeito e SUBSTITUÍDO:
+
+- `teste-ze-01.mp4` - agora 3 partes. Vertical 720x1280, 8s, personagem em
+  traço creme sobre fundo preto liso, animado e gesticulando, falando para
+  a câmera. Áudio mantido, fala sintetizada genérica.
+- `teste-ze-narracao.mp3` - sem mudança, 1 parte.
