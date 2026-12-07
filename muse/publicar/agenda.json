@@ -1,3 +1,14 @@
 {
-  "itens": []
+  "itens": [
+    {
+      "id": "teste-esteira",
+      "data": "2026-12-08T10:07:00-03:00",
+      "video": "https://github.com/joserobertoleitejunior-a11y/vcp-midias/releases/download/pub-teste-esteira/teste-esteira.mp4",
+      "legenda": "TESTE da esteira automática (não publicar).\n\nDireção: @ze.sk8\nWhatsApp: (15) 99668-8070",
+      "tipo": "REEL",
+      "capa_segundos": null,
+      "serie": "",
+      "quadros": "muse/publicar/teste-esteira/quadros.jpg"
+    }
+  ]
 }
