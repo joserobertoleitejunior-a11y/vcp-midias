@@ -152,3 +152,23 @@ https://github.com/joserobertoleitejunior-a11y/vcp-midias/releases/download/estu
 ## C-008 FEITO
 
 José avisado com o link do vídeo pronto para ele revisar. Nada publicado.
+## Leva ponte-02 + curiosidades (2026-12-07)
+
+Pedido do José: movimentação do personagem, pés menos abertos, quadros
+de tópicos com o Zé apontando, voz sintética animada em pt-BR (voz de
+sistema, não é a voz do José nem clonada; sotaque só aproximado pela
+escrita/ritmo) e o trio Zé + Muse + Claude.
+
+- Kit de poses atualizado em `muse/personagem/corpo/`: pés mais juntos,
+  mesmo personagem/porte médio/traço, 1 parte base64 + `.sha256` por pose.
+- Narrações em `muse/estudio/audio/` (base64 + `.sha256`):
+  ponte-02 (4 partes), curiosidade-01 (3), curiosidade-02 (3).
+- `ponte-02` PRONTO (39 s, 8 cenas, troca de pose a cada cena, quadros
+  de tópicos, trio nos quadros):
+  https://github.com/joserobertoleitejunior-a11y/vcp-midias/releases/download/estudio-ponte-02/ponte-02.mp4
+- `curiosidade-01` PRONTO (32 s, comércio bem avaliado mas invisível):
+  https://github.com/joserobertoleitejunior-a11y/vcp-midias/releases/download/estudio-curiosidade-01/curiosidade-01.mp4
+- `curiosidade-02` PRONTO (30 s, como começar a trabalhar com a Muse):
+  https://github.com/joserobertoleitejunior-a11y/vcp-midias/releases/download/estudio-curiosidade-02/curiosidade-02.mp4
+
+Nada publicado: José revisa e aprova mídia e legenda exatas antes.
