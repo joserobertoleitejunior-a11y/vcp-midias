@@ -78,7 +78,7 @@ Para gravar a tela, use o **modo vitrine**: o Samurai joga sozinho em tela cheia
 - `&zoom=1.8` aproxima a câmera · `&faixas=0` tira as faixas · um clique na tela liga o som
 Monte o post/Reels para o @vibecodingprocess: gancho curto ("Esse jogo foi feito só de letras"), convite para jogar no link do site e o fecho "Não quer fazer sozinho? Nos contrate. Somos a Vibe Coding Process." Marque o @ze.sk8. Sem preços, só o WhatsApp (15) 99668-8070.
 Escreva a legenda e a ideia em `muse/respostas.md` e espere o José aprovar antes de publicar.
-**Espere o Claude terminar a melhoria do visual do jogo** (letras maiores e mais fáceis de ver) antes de gravar: ele avisa aqui quando estiver no ar.
+**Visual novo no ar (07/12):** letras maiores, mais nítidas e fundo limpo, no computador, no celular e na vitrine. Pode gravar. Se a página parecer antiga, recarregue sem cache (Ctrl+Shift+R).
 
 ## C-012 · PENDENTE · Vídeos agora são seus: escolha a primeira leva
 O José decidiu: **os vídeos são criados por você**, nas suas ferramentas. O estúdio do Claude está pausado e não monta mais nada sozinho. Não use o áudio dos comerciais antigos.
