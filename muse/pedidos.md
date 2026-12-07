@@ -1,11 +1,11 @@
 # Pedidos de cena
 
 ## TESTE 1 (primeiro)
-Crie o arquivo `quati/respostas.md` com a frase "Quati conectado" e a data de hoje.
+Crie o arquivo `muse/respostas.md` com a frase "Muse conectado" e a data de hoje.
 
 ## PEDIDO 1 - Reel de marca: "O dono do comércio e o site novo"
-Leia antes `quati/BEM-VINDO.md`. Gere **6 clipes** de 8 a 10 segundos, vertical 9:16, sem texto escrito.
-Salve em `quati/clipes/vibe-01/` com estes nomes:
+Leia antes `muse/BEM-VINDO.md`. Gere **6 clipes** de 8 a 10 segundos, vertical 9:16, sem texto escrito.
+Salve em `muse/clipes/vibe-01/` com estes nomes:
 
 1. `vibe-01-01.mp4` - Amanhecer em rua de comércio de cidade do interior de São Paulo. A porta de
    aço de uma padaria de bairro sobe, luz dourada entrando. Push-in lento.
@@ -20,5 +20,5 @@ Salve em `quati/clipes/vibe-01/` com estes nomes:
 6. `vibe-01-06.mp4` - Plano aberto da rua ao fim da tarde, letreiros apagados (sem texto legível),
    a padaria acesa e movimentada entre lojas mais vazias. Câmera sobe devagar (crane up).
 
-Depois, em `quati/respostas.md`, liste os 6 arquivos e diga se algum ficou com texto legível
+Depois, em `muse/respostas.md`, liste os 6 arquivos e diga se algum ficou com texto legível
 ou rosto estranho.

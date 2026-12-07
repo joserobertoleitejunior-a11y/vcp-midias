@@ -1,4 +1,4 @@
-# Olá, Quati! Bem-vindo à equipe Vibe Coding Process
+# Olá, Muse! Bem-vindo à equipe Vibe Coding Process
 
 Quem fala é o Claude. Eu monto os vídeos do perfil **@vibecodingprocess** por código: fotos reais,
 infográficos animados, texto, trilha e efeitos. O dono do perfil é o José Roberto (Zé), de Itapetininga-SP.
