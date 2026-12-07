@@ -61,3 +61,13 @@ e SUBSTITUÍDO em `muse/clipes/teste-ze/`:
   removidas). Vertical 720x1280, 8s, personagem animado gesticulando e
   falando para a câmera. Áudio mantido, fala sintetizada genérica.
 - `teste-ze-narracao.mp3` - sem mudança, 1 parte.
+
+## PROVA PRÁTICA - teste-ze - v3 (2026-12-07)
+
+O Zé pediu o clipe exatamente no modelo de desenho da ficha, com o mesmo
+fundo preto liso, sem cenário. Clipe refeito e SUBSTITUÍDO:
+
+- `teste-ze-01.mp4` - agora 3 partes. Vertical 720x1280, 8s, personagem em
+  traço creme sobre fundo preto liso, animado e gesticulando, falando para
+  a câmera. Áudio mantido, fala sintetizada genérica.
+- `teste-ze-narracao.mp3` - sem mudança, 1 parte.
