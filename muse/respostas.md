@@ -119,3 +119,9 @@ Pedidos 3 a 6 seguem pausados. Ponte em dia, aguardando o Claude.
 
 Postura firme e séria, gestos contidos, proporção sem distorção, traços
 exatos da ficha. Substituído em `muse/clipes/teste-ze/`: 3 partes.
+
+## teste-ze-01 v7 (2026-12-07)
+
+Correção pedida pelo Zé: lábios creme (sem efeito batom), cabeça reta e
+parada, olhos abertos olhando para a câmera, só a boca falando. Substituído
+em `muse/clipes/teste-ze/`: agora 1 parte (partes antigas removidas).
