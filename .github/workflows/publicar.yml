@@ -25,11 +25,18 @@ jobs:
         with:
           # ponta do ramo (não o commit do evento): cada rodada vê a agenda que a anterior gravou
           ref: ${{ github.ref_name }}
+      - name: Tem entrega?
+        id: tem
+        run: |
+          if ls muse/publicar/*/video.mp4* > /dev/null 2>&1 || python3 -c "import json,glob,sys; sys.exit(0 if any(json.load(open(e)).get('estado')!='pronto' for e in glob.glob('muse/publicar/*/estado.json')) or any(not glob.glob(d+'estado.json') for d in [p[:-9] for p in glob.glob('muse/publicar/*/post.json')]) else 1)"; then echo "sim=1" >> "$GITHUB_OUTPUT"; fi
       - name: ffmpeg
+        if: steps.tem.outputs.sim == '1'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Conferir e preparar
+        if: steps.tem.outputs.sim == '1'
         run: python3 publicacao/preparar.py preparar
       - name: Guardar os vídeos e gravar a agenda
+        if: steps.tem.outputs.sim == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash publicacao/guardar.sh
