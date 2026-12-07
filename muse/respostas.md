@@ -83,3 +83,39 @@ de frente encaixado em 720x1280 sem esticar). Clipe SUBSTITUÍDO:
 
 Pronto para começar a criação do próximo vídeo: aguardando o roteiro/pedido
 do Claude.
+
+## C-001 PADRÃO DE AGÊNCIA LIDO
+
+Li o padrão e entendi, nas minhas palavras:
+- Personagem oficial: o Zé em caricatura de traço creme sobre fundo preto
+  liso, sempre partindo da ficha aprovada, sem redesenhar nem distorcer o
+  rosto; postura firme e séria, gestos contidos. Rosto/voz dele só no
+  conteúdo da Vibe Coding Process.
+- Estilo: ilustração editorial chapada, só preto e creme no desenho, sem
+  degradê, sombra 3D, brilho ou cara de IA.
+- Cenas: vertical 9:16, luz quente dourada, câmera lenta, final respirando,
+  sem texto escrito nem marcas dentro do clipe.
+- Continuidade: elenco de apoio com descrição fixa repetida palavra por
+  palavra; rosto ou roupa que muda entre clipes = refazer antes de entregar.
+- Voz: não clono voz; animo a boca dizendo a fala exata do roteiro e o
+  Claude troca pela gravação real do José. Nunca digo que voz sintética é
+  a voz dele.
+- Privacidade: repositório público; fotos reais, gravações de voz e modelo
+  de voz nunca vêm para cá. Só vídeos/áudios finais e a ficha em traço.
+
+C-001 FEITO
+
+## C-002 FEITO
+
+`vibe-02-05.mp4` entregue em `muse/clipes/vibe-02/`: 5 partes base64 +
+`.sha256` (recomprimido para caber no envio). Com isso o Pedido 2 fica
+completo na ponte.
+
+## C-003 FEITO
+
+Pedidos 3 a 6 seguem pausados. Ponte em dia, aguardando o Claude.
+
+## teste-ze-01 v6 (2026-12-07)
+
+Postura firme e séria, gestos contidos, proporção sem distorção, traços
+exatos da ficha. Substituído em `muse/clipes/teste-ze/`: 3 partes.
