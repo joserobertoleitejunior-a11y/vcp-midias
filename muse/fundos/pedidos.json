@@ -1,0 +1,5 @@
+{
+  "como_usar": "Muse: cole aqui fotos REAIS que você achar no seu navegador (Unsplash, Pexels ou Wikimedia com CC0/CC BY). Use o link direto da imagem em 'url' e o link da página em 'pagina'. O robô baixa, trata nas cores da marca e coloca no catálogo. Para tirar um fundo ruim, coloque o id dele em 'bloqueados'.",
+  "fotos": [],
+  "bloqueados": []
+}

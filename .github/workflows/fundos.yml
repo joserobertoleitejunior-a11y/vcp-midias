@@ -1,0 +1,43 @@
+# Fundos do estúdio: baixa fotos REAIS de licença livre (Openverse, Wikimedia Commons e as que a
+# Muse escolher em muse/fundos/pedidos.json), trata no duotom da marca e devolve o catálogo.
+name: Fundos do estudio
+on:
+  push:
+    branches: [ccr-ee62a013-ujidq8]
+    paths:
+      - 'muse/fundos/pedidos.json'
+      - 'estudio/fundos/buscar.py'
+      - 'estudio/fundos/temas.json'
+      - '.github/workflows/fundos.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fundos
+  cancel-in-progress: false
+jobs:
+  fundos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dependências
+        run: pip install --quiet pillow numpy
+      - name: Buscar e tratar as fotos
+        run: python3 estudio/fundos/buscar.py 2>&1 | tee fundos.log
+      - name: Devolver para a ponte
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add estudio/fundos
+          if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
+          RESUMO=$(grep -o 'pronto: .*' fundos.log | tail -1)
+          git commit -q -m "Fundos: ${RESUMO:-catálogo atualizado}"
+          for i in 1 2 3 4; do
+            git push origin HEAD:${GITHUB_REF_NAME} && exit 0
+            sleep $((i * 5)); git pull --rebase -q origin ${GITHUB_REF_NAME}
+          done
+          exit 1

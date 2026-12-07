@@ -5,3 +5,4 @@ muse/clipes/**/*.m4a
 estudio/.trabalho/
 /saida/
 node_modules/
+__pycache__/

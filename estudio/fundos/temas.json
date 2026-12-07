@@ -1,0 +1,22 @@
+{
+  "como_funciona": "Cada tema busca fotos reais de licença livre até completar a quantidade. Prefira lugares e objetos (sem rosto em destaque): o fundo vai em vídeo de propaganda.",
+  "temas": [
+    { "tema": "pista", "quantidade": 5, "buscas": ["empty skatepark", "skatepark concrete", "skate park ramp"] },
+    { "tema": "bowl", "quantidade": 3, "buscas": ["concrete skate bowl", "skateboard bowl pool"] },
+    { "tema": "shape", "quantidade": 4, "buscas": ["skateboard deck", "skateboard on the ground", "skateboard close up"] },
+    { "tema": "rodas", "quantidade": 3, "buscas": ["skateboard wheels", "skateboard truck wheels"] },
+    { "tema": "manobra", "quantidade": 5, "buscas": ["skateboarder trick", "skateboarding ollie", "skateboarder silhouette"] },
+    { "tema": "rua", "quantidade": 4, "buscas": ["street stairs handrail", "urban street night", "city street skateboarding"] },
+    { "tema": "vitrine", "quantidade": 4, "buscas": ["storefront at night", "small shop front", "shop window"] },
+    { "tema": "loja", "quantidade": 3, "buscas": ["small shop interior", "grocery store shelves", "hardware store interior"] },
+    { "tema": "feira", "quantidade": 3, "buscas": ["street market stall", "farmers market vegetables"] },
+    { "tema": "padaria", "quantidade": 2, "buscas": ["bakery bread display", "fresh bread bakery"] },
+    { "tema": "cafe", "quantidade": 2, "buscas": ["coffee shop counter", "espresso machine cafe"] },
+    { "tema": "barbearia", "quantidade": 2, "buscas": ["barbershop", "barber tools"] },
+    { "tema": "celular", "quantidade": 4, "buscas": ["smartphone in hand", "phone screen hand", "mobile phone desk"] },
+    { "tema": "computador", "quantidade": 4, "buscas": ["laptop keyboard dark", "computer code screen", "desk laptop night"] },
+    { "tema": "camera", "quantidade": 3, "buscas": ["camera lens", "video camera", "filming camera"] },
+    { "tema": "estudio", "quantidade": 3, "buscas": ["microphone studio", "film set lights", "studio lighting"] },
+    { "tema": "textura", "quantidade": 4, "buscas": ["concrete wall texture", "asphalt texture", "brick wall"] }
+  ]
+}
