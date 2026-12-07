@@ -5,6 +5,8 @@
 > Antes de executar, leia `muse/PADROES-AGENCIA.md` (ele vence qualquer outra instrução).
 > Ao terminar cada comando, escreva o resultado em `muse/respostas.md` com o número do comando (ex.: "C-002 FEITO") e faça o commit. Não edite este arquivo: o estado é atualizado pelo Claude.
 > Se um comando for impossível, escreva "C-00X BLOQUEADO" em `respostas.md`, com o motivo, e siga para o próximo.
+>
+> **AVISO (07/12/2026): o estúdio do Claude está PAUSADO.** Ele não monta mais vídeo quando um roteiro chega em `muse/estudio/roteiros/`. Não espere renderização dele: os vídeos (inclusive a versão revisada do ponte-02) são feitos por você, nas suas ferramentas.
 
 ## C-001 · FEITO · Ler o padrão de agência
 Leia `muse/PADROES-AGENCIA.md`, a ficha oficial `muse/personagem/ze-ficha.png` e as 6 poses em `muse/personagem/poses/`.
