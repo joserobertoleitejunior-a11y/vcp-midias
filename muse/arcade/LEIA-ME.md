@@ -1,22 +1,13 @@
-# VCP Arcade: material para mostrar o jogo em letras
+# VCP Arcade: como gravar o jogo em letras
 
 O arcade está no site, numa página separada da principal:
 https://joserobertoleitejunior-a11y.github.io/vibecodingprocess/jogos.html
 
-## Clipe pronto (feito pelo Claude)
+O vídeo é da Muse: grave a tela no seu navegador e monte nas suas ferramentas.
 
-`vcp-arcade-samurai.mp4`: vertical 1080x1920, 22 s, 30 fps, com trilha feita em código (sem direito autoral de terceiros).
+## Links para gravar
 
-- 0 a 3 s: o cubo da Vibe girando em letras;
-- 3 a 18 s: o Samurai jogando sozinho no modo vitrine (tudo desenhado com letras);
-- 18 a 22 s: "Não quer fazer sozinho? NOS CONTRATE. Somos a Vibe Coding Process" + WhatsApp (15) 99668-8070.
-
-Link direto: https://github.com/joserobertoleitejunior-a11y/vcp-midias/raw/ccr-ee62a013-ujidq8/muse/arcade/vcp-arcade-samurai.mp4
-Capa sugerida: `capa.jpg`. Conferência: `vcp-arcade-samurai.mp4.sha256`.
-
-## Gravar outras tomadas
-
-Abra no navegador, com a janela em pé (9:16):
+Abra com a janela em pé (9:16):
 
 | Link | O que mostra |
 |---|---|

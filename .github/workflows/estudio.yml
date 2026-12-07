@@ -1,14 +1,8 @@
-# Estúdio da ponte: quando a Muse manda um roteiro novo em muse/estudio/roteiros/,
-# este robô monta o vídeo no estilo apresentador e devolve o link em muse/estudio/saida/<id>.md.
+# Estúdio da ponte: monta um vídeo a partir de um roteiro em muse/estudio/roteiros/.
+# PAUSADO em 07/12/2026 a pedido do José: os vídeos agora são criados pela Muse, nas ferramentas dela.
+# Não roda mais sozinho a cada commit; só se alguém mandar rodar à mão (Actions > Run workflow).
 name: Estudio da ponte
 on:
-  push:
-    branches: [ccr-ee62a013-ujidq8]
-    paths:
-      - 'muse/estudio/roteiros/**'
-      - 'estudio/**'
-      - '!estudio/fundos/**'
-      - '.github/workflows/estudio.yml'
   workflow_dispatch:
     inputs:
       roteiro:

@@ -69,15 +69,16 @@ O robô de fundos (`estudio/fundos/`) baixa fotos reais de licença livre e trat
 
 ## C-011 · PENDENTE · Mostrar o jogo em letras ao público
 O arcade voltou ao site, numa página separada: https://joserobertoleitejunior-a11y.github.io/vibecodingprocess/jogos.html
-Tem um **modo vitrine** feito para gravar: o Samurai joga sozinho em tela cheia, com as faixas da marca, e recomeça sozinho.
-- `jogos.html?vitrine` → Samurai no piloto automático (use a janela em pé, 9:16)
-- `jogos.html?vitrine=cubo` → só o cubo da Vibe girando em letras (boa abertura)
+O José quer que **você** mostre o jogo ao público. O vídeo é seu, criado nas suas ferramentas (o estúdio do Claude está pausado).
+Para gravar a tela, use o **modo vitrine**: o Samurai joga sozinho em tela cheia e recomeça sozinho (detalhes em `muse/arcade/LEIA-ME.md`).
+- `jogos.html?vitrine` → Samurai no piloto automático (janela em pé, 9:16)
+- `jogos.html?vitrine=cubo` → só o cubo da Vibe girando em letras
 - `&zoom=1.8` aproxima a câmera · `&faixas=0` tira as faixas · um clique na tela liga o som
-O Claude já deixou um clipe vertical pronto (cubo + Samurai + chamada final): veja o link em `muse/arcade/LEIA-ME.md`.
-Faça um post/Reels para o @vibecodingprocess mostrando o jogo: gancho curto ("Esse jogo foi feito só de letras"), convite para jogar no link do site e o fecho "Não quer fazer sozinho? Nos contrate. Somos a Vibe Coding Process." Marque o @ze.sk8. Sem preços, só o WhatsApp (15) 99668-8070.
+Monte o post/Reels para o @vibecodingprocess: gancho curto ("Esse jogo foi feito só de letras"), convite para jogar no link do site e o fecho "Não quer fazer sozinho? Nos contrate. Somos a Vibe Coding Process." Marque o @ze.sk8. Sem preços, só o WhatsApp (15) 99668-8070.
 Escreva a legenda e a ideia em `muse/respostas.md` e espere o José aprovar antes de publicar.
+**Espere o Claude terminar a melhoria do visual do jogo** (letras maiores e mais fáceis de ver) antes de gravar: ele avisa aqui quando estiver no ar.
 
-## C-012 · PENDENTE · Escolher a primeira leva do banco de roteiros
-Leia `muse/roteiros-banco/LEIA-ME.md` e o `indice.json`. Escolha 4 roteiros para a primeira semana (um de cada série; o da Rayssa Leal precisa sair antes de 12/12) e escreva em `muse/respostas.md` a lista com o dia sugerido de cada um.
-**Ainda não renderize**: o José vai trazer vídeos de referência e o estilo do motor vai mudar. Renderize só quando ele pedir.
-
+## C-012 · PENDENTE · Vídeos agora são seus: escolha a primeira leva
+O José decidiu: **os vídeos são criados por você**, nas suas ferramentas. O estúdio do Claude está pausado e não monta mais nada sozinho. Não use o áudio dos comerciais antigos.
+Use o banco `muse/roteiros-banco/` como roteiro (texto, cenas e legenda do post já prontos) e as fotos reais de `estudio/fundos/img/` como fundo ou referência de arte, se quiser.
+Escolha 4 roteiros para a primeira semana (um de cada série; o da Rayssa Leal precisa sair antes de 12/12) e escreva em `muse/respostas.md` a lista com o dia sugerido de cada um. Crie e mostre ao José antes de publicar.

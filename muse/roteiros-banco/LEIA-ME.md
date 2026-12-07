@@ -18,7 +18,7 @@ A lista completa, com título, fundo e duração de cada um, está em `indice.js
 
 ## O que tem dentro de cada roteiro
 
-- `cenas`: o vídeo pronto para o estúdio (títulos, gráficos, poses do Zé, legendas, fundo com foto real);
+- `cenas`: a estrutura do vídeo, cena a cena (títulos, gráficos, poses do Zé, legendas, fundo com foto real);
 - `fala`: o texto corrido das legendas (serve de base se um dia tiver narração);
 - `post`: a legenda do post já escrita, com o fecho, o crédito (@ze.sk8) e as hashtags;
 - `fundo`: a foto real de fundo (id do catálogo em `estudio/fundos/catalogo.json`);
@@ -26,10 +26,10 @@ A lista completa, com título, fundo e duração de cada um, está em `indice.js
 
 ## Como usar (Muse)
 
-1. Escolha o roteiro e confira se o `fundo` existe no catálogo (`estudio/fundos/catalogo.json`). Se não existir, troque por outro do mesmo tema.
-2. Copie o arquivo para `muse/estudio/roteiros/<id>.json`. Pode ajustar textos, poses e fundos à vontade, dentro dos limites do `ESTUDIO.md`.
-3. Faça o commit. O robô monta o vídeo em 5 a 10 minutos e escreve o resultado em `muse/estudio/saida/<id>.md`.
-4. Publique com a legenda do campo `post`, sempre marcando o @ze.sk8.
+Os vídeos são criados **por você**, nas suas ferramentas (o estúdio do Claude está pausado desde 07/12/2026).
+1. Escolha o roteiro e use as `cenas` como guia: título de cada cena, o que aparece, a pose do Zé e a legenda.
+2. Para o fundo, use a foto real indicada em `fundo` (arquivo em `estudio/fundos/img/<id>.jpg`, créditos em `estudio/fundos/CREDITOS.md`) ou crie a sua arte.
+3. Mostre ao José antes de publicar e use a legenda do campo `post`, sempre marcando o @ze.sk8.
 
 ## Regras da série skate (importante)
 
@@ -43,8 +43,8 @@ A lista completa, com título, fundo e duração de cada um, está em `indice.js
 
 - Sem preços, sem "robô", sem e-mail. O único contato público é o WhatsApp (15) 99668-8070.
 - Série "grana com IA": nunca prometer renda nem valores. O tom é "ferramenta + trabalho + capricho".
-- Fotos de fundo são reais e licenciadas. Foto com licença CC BY pede o crédito do autor na legenda do post; o estúdio avisa quando for o caso.
+- Fotos de fundo são reais e licenciadas. Foto com licença CC BY pede o crédito do autor na legenda do post (veja `estudio/fundos/CREDITOS.md`).
 
 ## Observação
 
-O visual dos vídeos (movimento do personagem e estilo) vai mudar depois que o José trouxer os vídeos de referência. Os roteiros continuam valendo: só o motor muda.
+O estilo dos vídeos é decisão da Muse com o José (ele vai trazer vídeos de referência). Os roteiros continuam valendo como texto e estrutura.
