@@ -1,1 +1,24 @@
-{"itens": []}
+{
+  "itens": [
+    {
+      "id": "conteudo-01-3-videos-hoje",
+      "data": "2026-12-08T10:07:00-03:00",
+      "video": "https://github.com/joserobertoleitejunior-a11y/vcp-midias/releases/download/pub-conteudo-01-3-videos-hoje/conteudo-01-3-videos-hoje.mp4",
+      "legenda": "Três vídeos fáceis para gravar hoje: bastidor, produto na mão e cliente feliz (com autorização).\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro do Claude, vídeo da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#marketingdigital #comerciolocal #instagramparanegocios #itapetininga #vibecodingprocess",
+      "tipo": "REEL",
+      "capa_segundos": 1.5,
+      "serie": "conteudo",
+      "quadros": "muse/publicar/conteudo-01-3-videos-hoje/quadros.jpg"
+    },
+    {
+      "id": "muse-01-como-pedir",
+      "data": "2026-12-09T10:07:00-03:00",
+      "video": "https://github.com/joserobertoleitejunior-a11y/vcp-midias/releases/download/pub-muse-01-como-pedir/muse-01-como-pedir.mp4",
+      "legenda": "Para pedir à Muse: objetivo, público, formato e um exemplo. Quanto mais claro o pedido, melhor o resultado.\n\nSe você não quiser fazer nada disso, nos contrate. Somos a Vibe Coding Process.\n\nFeito com IA pela Vibe Coding Process: roteiro do Claude, vídeo da Muse. Direção: @ze.sk8\n\nSites, apps e conteúdo com IA para o comércio de Itapetininga e região.\nWhatsApp: (15) 99668-8070\n\n#ia #inteligenciaartificial #muse #criacaodeconteudo #vibecodingprocess",
+      "tipo": "REEL",
+      "capa_segundos": 1.5,
+      "serie": "muse",
+      "quadros": "muse/publicar/muse-01-como-pedir/quadros.jpg"
+    }
+  ]
+}
