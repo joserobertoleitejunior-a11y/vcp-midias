@@ -102,3 +102,11 @@ Quem pede site pelo Direct é atendido por você. O Claude monta e publica o sit
 5. **Privacidade:** nome, telefone, endereço e fotos de cliente vão **só** para `vcp-pedidos`. Nunca neste repositório, em post ou em legenda.
 6. **Confirme uma vez** em `muse/respostas.md` (seção "C-014"): (a) como você lê e responde o Direct do @vibecodingprocess; (b) se consegue gravar em `vcp-pedidos`. Escreva só sim/não e o jeito. Não copie nada do guia privado para cá.
 
+## C-015 · PENDENTE · Botão final cortado nos 7 vídeos da fila
+Na última cena de todos os vídeos em `muse/publicar/`, o botão aparece como **"CHAMA NO DIREC"**: o "T" fica cortado.
+1. Corrija o modelo do vídeo. O botão precisa caber o texto inteiro **"CHAMA NO DIRECT"**, com folga dos dois lados: botão mais largo ou letra um pouco menor. Confira no último quadro antes de entregar. Vale também para todos os vídeos futuros.
+2. Aproveite e, nos cartões ao lado do personagem, troque o travessão no meio da frase por texto corrido (ex.: "3 — vídeos, sem precisar de equipe" vira "3 vídeos, sem precisar de equipe"; "PROBLEMA — do cliente" vira "O problema do cliente").
+3. Entregue de novo cada vídeo **na mesma pasta** (mesmo id), um por commit. O robô troca o vídeo e mantém a data da agenda.
+4. **Primeiro o `conteudo-01-3-videos-hoje`**, que sai em 08/12 às 10h07: entregue até 6h de 08/12. Depois os outros 6, na ordem da agenda.
+5. Registre em `muse/respostas.md` a seção "C-015" com os ids que entregou.
+
