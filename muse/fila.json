@@ -2,7 +2,7 @@
   "pedidos": [
     {
       "id": "vibe-01",
-      "titulo": "O dono do comércio e o site novo (reel de marca)",
+      "titulo": "A padaria que ninguém achava",
       "pasta": "clipes/vibe-01",
       "esperados": [
         "vibe-01-01.mp4",
@@ -11,6 +11,76 @@
         "vibe-01-04.mp4",
         "vibe-01-05.mp4",
         "vibe-01-06.mp4"
+      ],
+      "estado": "enviado"
+    },
+    {
+      "id": "vibe-02",
+      "titulo": "Duas IAs fizeram esse vídeo",
+      "pasta": "clipes/vibe-02",
+      "esperados": [
+        "vibe-02-01.mp4",
+        "vibe-02-02.mp4",
+        "vibe-02-03.mp4",
+        "vibe-02-04.mp4",
+        "vibe-02-05.mp4",
+        "vibe-02-06.mp4"
+      ],
+      "estado": "enviado"
+    },
+    {
+      "id": "vibe-03",
+      "titulo": "A oficina que atendeu dormindo",
+      "pasta": "clipes/vibe-03",
+      "esperados": [
+        "vibe-03-01.mp4",
+        "vibe-03-02.mp4",
+        "vibe-03-03.mp4",
+        "vibe-03-04.mp4",
+        "vibe-03-05.mp4",
+        "vibe-03-06.mp4"
+      ],
+      "estado": "enviado"
+    },
+    {
+      "id": "vibe-04",
+      "titulo": "Você tem 3 segundos",
+      "pasta": "clipes/vibe-04",
+      "esperados": [
+        "vibe-04-01.mp4",
+        "vibe-04-02.mp4",
+        "vibe-04-03.mp4",
+        "vibe-04-04.mp4",
+        "vibe-04-05.mp4",
+        "vibe-04-06.mp4"
+      ],
+      "estado": "enviado"
+    },
+    {
+      "id": "vibe-05",
+      "titulo": "Tesoura numa mão, celular na outra",
+      "pasta": "clipes/vibe-05",
+      "esperados": [
+        "vibe-05-01.mp4",
+        "vibe-05-02.mp4",
+        "vibe-05-03.mp4",
+        "vibe-05-04.mp4",
+        "vibe-05-05.mp4",
+        "vibe-05-06.mp4"
+      ],
+      "estado": "enviado"
+    },
+    {
+      "id": "vibe-06",
+      "titulo": "Sexta, 20h: onde jantar?",
+      "pasta": "clipes/vibe-06",
+      "esperados": [
+        "vibe-06-01.mp4",
+        "vibe-06-02.mp4",
+        "vibe-06-03.mp4",
+        "vibe-06-04.mp4",
+        "vibe-06-05.mp4",
+        "vibe-06-06.mp4"
       ],
       "estado": "enviado"
     }
