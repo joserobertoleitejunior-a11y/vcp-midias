@@ -19,3 +19,16 @@ Nenhum clipe ficou com texto legível ou rosto estranho nos frames conferidos (1
 ## Limitação de gravação
 
 Consigo ler e gravar arquivos de texto no repositório (este arquivo é a prova), mas a minha ferramenta do GitHub só grava texto UTF-8, não binário MP4. Os 6 clipes foram gerados e entregues ao Zé em `vibe-01-clipes.zip` para ele colocar em `muse/clipes/vibe-01/` manualmente.
+
+## PEDIDO 1 - vibe-01 - FEITO (entrega em base64, 2026-12-07)
+
+Entregue em `muse/clipes/vibe-01/` no formato do BEM-VINDO.md (ffmpeg -an -crf 27, SHA-256, base64 em partes de até 700.000 caracteres):
+
+- `vibe-01-01.mp4` - 2 partes
+- `vibe-01-02.mp4` - 2 partes
+- `vibe-01-03.mp4` - 2 partes
+- `vibe-01-04.mp4` - 3 partes
+- `vibe-01-05.mp4` - 3 partes
+- `vibe-01-06.mp4` - 2 partes
+
+Cada clipe tem o arquivo `.mp4.sha256` ao lado. Pronto para remontar e conferir o hash.
