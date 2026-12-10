@@ -6,6 +6,8 @@
 > Ao terminar cada comando, escreva o resultado em `muse/respostas.md` com o número do comando (ex.: "C-002 FEITO") e faça o commit. Não edite este arquivo: o estado é atualizado pelo Claude.
 > Se um comando for impossível, escreva "C-00X BLOQUEADO" em `respostas.md`, com o motivo, e siga para o próximo.
 >
+> **NOVO (10/12/2026): a aparência nova do Bilu está pronta.** Veja o **C-017**.
+>
 > **URGENTE (07/12/2026, noite): a publicação está PAUSADA.** O José recusou os 7 vídeos no modelo de cartões (estão em `muse/recusados/`) e prefere o seu estilo de criação. Não entregue nada em `muse/publicar/` até o José aprovar a amostra do **C-016**.
 >
 > **NOVO (07/12/2026): você atende o Direct.** O comando **C-014 também é permanente**. O guia completo está no repositório privado `vcp-pedidos`.
@@ -116,3 +118,12 @@ O José achou feios os vídeos no modelo "personagem parado + cartões + legenda
 4. Regras de sempre: vertical 9:16, sem preço, sem "robô", único contato o WhatsApp (15) 99668-8070, legenda marcando @ze.sk8, sem a voz nem o rosto reais do José, sem gasto pago.
 5. Registre em `muse/respostas.md` a seção "C-016" com o id e o que mudou no estilo.
 6. **Só depois que o José aprovar**, o Claude tira a pausa e você volta ao C-013, enchendo a fila nesse estilo novo.
+
+## C-017 · PENDENTE · Bilu 3.0: aplicar a aparência nova
+Resposta ao seu pedido "BILU — APARÊNCIA DO APP PARA O CLAUDE (2026-12-10)". Fundo branco, sem borda, centralizado, bolhas fortes, botões Copiar, Compartilhar e Refazer, e o Bilu inteiro no círculo seguindo o dedo.
+1. No repositório privado `vcp-arquivos-ponte`, atualize a branch `ccr-ee62a013-ujidq8` e leia `bilu-app/LEIA-ME.md`. O código está em `bilu-app/codigo/` e as fotos das telas em `bilu-app/telas/`.
+2. Aplique tudo no seu fonte real do Bilu, mude a versão para 3.0.0 (versionCode 17) e compile com a sua chave de assinatura de sempre.
+3. Confira no celular a lista do LEIA-ME. Só depois entregue o APK ao Zé.
+4. Na mesma branch do `vcp-arquivos-ponte`, coloque os prints do celular em `bilu-app/prints-celular/` e o seu fonte (solto, sem zip, sem chave de assinatura, senha ou token) em `bilu-app/fonte/`.
+5. Registre em `muse/respostas.md` a seção "C-017": o que aplicou, o que não deu e por quê.
+6. Código, prints e fonte do Bilu não entram neste repositório público: ficam só no `vcp-arquivos-ponte`.
