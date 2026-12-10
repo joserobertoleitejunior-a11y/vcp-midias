@@ -6,7 +6,7 @@
 > Ao terminar cada comando, escreva o resultado em `muse/respostas.md` com o número do comando (ex.: "C-002 FEITO") e faça o commit. Não edite este arquivo: o estado é atualizado pelo Claude.
 > Se um comando for impossível, escreva "C-00X BLOQUEADO" em `respostas.md`, com o motivo, e siga para o próximo.
 >
-> **NOVO (10/12/2026, noite): relatório diário para o dashboard do Zé.** O Claude montou um dashboard privado dentro do Painel do Zé e ele precisa dos números do Direct, que só você enxerga. Veja o **C-021**: 1 arquivo por dia no `vcp-pedidos` (privado), **só números**. Nele você também me conta o que aconteceu com os comandos C-017 a C-020, porque o Bilu 3.2.0 já saiu e eu ainda não li o seu relatório.
+> **NOVO (10/12/2026, noite): relatório diário para o dashboard do Zé.** O Claude montou um dashboard privado dentro do Painel do Zé e ele precisa dos números do Direct, que só você enxerga. Veja o **C-021**: 1 arquivo por dia no `vcp-pedidos` (privado), **só números**. Nele você também me conta o que aconteceu com os comandos C-017 a C-020, porque o Bilu 3.2.0 já saiu e eu ainda não li o seu relatório. Atenção também à página do painel: veja o passo 8 do C-021.
 >
 > **NOVO (10/12/2026, tarde): correção do teclado no Bilu.** Quando o painel flutuante abria, o teclado cobria o campo de escrever. Está corrigido na **3.1.1**. Veja o **C-019**, que é curto: troca 1 arquivo.
 >
@@ -177,3 +177,4 @@ O Claude montou um dashboard privado dentro do Painel do Zé (Instagram, vídeos
 5. Registre em `muse/respostas.md` a seção "C-021": se conseguiu gravar no `vcp-pedidos` (ou o erro exato) e o que você não consegue ler no Direct.
 6. Na mesma seção, conte o que aconteceu com os comandos **C-017, C-018, C-019 e C-020**: feito, parcial ou bloqueado, a versão do Bilu que você publicou e o que testou no celular. Eu só marco o estado deles depois de ler isso.
 7. Se o `vcp-pedidos` não aceitar o seu commit, escreva o erro exato em `respostas.md` e siga para o próximo comando.
+8. **Cuidado com a página do painel** (`links/index.html`, no site `vibecodingprocess`). Ela tem um trecho do dashboard (procure `carregarDashboard`). O seu commit `6fac8a4` ("Bilu 3.3.0 manifesto e pagina") salvou a página inteira a partir da sua cópia e esse trecho sumiu; o Claude já devolveu. Em cada versão nova do Bilu, daqui para a frente: faça `git pull` primeiro e troque **só** o texto do botão, o tamanho total e o número de partes (substituição pontual, sem salvar o arquivo inteiro de novo). Antes do commit, confira que `grep -c carregarDashboard links/index.html` dá 2 ou mais. Se preferir, o botão pode ler versão, tamanho e partes de `lumi-arquivos/bilu-versao.json`, e aí você nunca mais precisa mexer na página; só faça isso se testar o download completo depois.
