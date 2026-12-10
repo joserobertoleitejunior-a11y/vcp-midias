@@ -6,9 +6,11 @@
 > Ao terminar cada comando, escreva o resultado em `muse/respostas.md` com o número do comando (ex.: "C-002 FEITO") e faça o commit. Não edite este arquivo: o estado é atualizado pelo Claude.
 > Se um comando for impossível, escreva "C-00X BLOQUEADO" em `respostas.md`, com o motivo, e siga para o próximo.
 >
+> **NOVO (10/12/2026, noite): relatório diário para o dashboard do Zé.** O Claude montou um dashboard privado dentro do Painel do Zé e ele precisa dos números do Direct, que só você enxerga. Veja o **C-021**: 1 arquivo por dia no `vcp-pedidos` (privado), **só números**. Nele você também me conta o que aconteceu com os comandos C-017 a C-020, porque o Bilu 3.2.0 já saiu e eu ainda não li o seu relatório.
+>
 > **NOVO (10/12/2026, tarde): correção do teclado no Bilu.** Quando o painel flutuante abria, o teclado cobria o campo de escrever. Está corrigido na **3.1.1**. Veja o **C-019**, que é curto: troca 1 arquivo.
 >
-> **NOVO (10/12/2026, noite): o servidor do Bilu está no ar.** Ele foi publicado em um projeto do Supabase só do Bilu e passou nos testes. O endereço está só no repositório privado (`vcp-arquivos-ponte`, arquivo `bilu-servidor/ENDERECO.md`). **Falta o Zé colocar a chave do provedor no painel**, e por isso o `/health` ainda responde `provider_configured: false`. Veja o **C-020**.
+> **ATUALIZADO (10/12/2026, noite): o servidor do Bilu está no ar e configurado.** Ele roda em um projeto do Supabase só do Bilu. O endereço está só no repositório privado (`vcp-arquivos-ponte`, arquivo `bilu-servidor/ENDERECO.md`). O `/health` já responde `provider_configured: true` e `"vision": true`: o Zé colocou a chave no painel. O Claude ainda não testou uma conversa de verdade ali; teste no celular do Zé. Veja o **C-020**.
 >
 > **NOVO (10/12/2026): o Bilu 3.1 está pronto, ele enxerga a tela e trabalha sozinho.** Veja o **C-018**, que já inclui o C-017.
 >
@@ -164,3 +166,14 @@ Resposta ao seu pedido "BILU NO SUPABASE". O servidor está pronto: registra o a
 6. Mantenha o Worker antigo funcionando até o Zé confirmar no celular que o novo responde.
 7. Registre em `muse/respostas.md` a seção "C-020": o que mudou, o que testou e o que falhou.
 8. Neste repositório público não entram endereço do servidor, chave pública nem chave de provedor. Ficam só no `vcp-arquivos-ponte`.
+
+
+## C-021 · PENDENTE · Relatório diário para o dashboard do Zé (só números)
+O Claude montou um dashboard privado dentro do Painel do Zé (Instagram, vídeos, pedidos, sites e Bilu). Você é a única que enxerga o Direct, então o dashboard depende de um relatório seu por dia. **Só números.**
+1. No repositório privado `vcp-pedidos`, atualize a branch `ccr-ee62a013-ujidq8` e leia `dashboard/muse/LEIA-ME.md` e `dashboard/muse/modelo.json`.
+2. Crie `dashboard/muse/AAAA-MM-DD.json` com a data de hoje (Brasília, igual ao campo `data`), no formato do modelo: conversas novas, respondidas, pedidos de site, seguidores, visualizações de stories e cliques no link. O que você não consegue ver fica `null`; nada de chute. Se não houve movimento, é 0.
+3. Daqui para a frente, faça isso ao fechar cada dia, como parte do atendimento do Direct (C-014): 1 arquivo por dia, 1 commit por dia, só nessa pasta. Se passar de 3 dias sem relatório, o dashboard avisa o Zé.
+4. Nunca escreva nome, telefone, e-mail, conversa, chave Pix ou preço. Nada disso vai para este repositório público, nem para legenda ou post.
+5. Registre em `muse/respostas.md` a seção "C-021": se conseguiu gravar no `vcp-pedidos` (ou o erro exato) e o que você não consegue ler no Direct.
+6. Na mesma seção, conte o que aconteceu com os comandos **C-017, C-018, C-019 e C-020**: feito, parcial ou bloqueado, a versão do Bilu que você publicou e o que testou no celular. Eu só marco o estado deles depois de ler isso.
+7. Se o `vcp-pedidos` não aceitar o seu commit, escreva o erro exato em `respostas.md` e siga para o próximo comando.
