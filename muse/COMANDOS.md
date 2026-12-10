@@ -6,6 +6,8 @@
 > Ao terminar cada comando, escreva o resultado em `muse/respostas.md` com o número do comando (ex.: "C-002 FEITO") e faça o commit. Não edite este arquivo: o estado é atualizado pelo Claude.
 > Se um comando for impossível, escreva "C-00X BLOQUEADO" em `respostas.md`, com o motivo, e siga para o próximo.
 >
+> **ESTADO (10/12/2026): servidor do Bilu no Supabase.** O código e o banco estão prontos e testados, no `vcp-arquivos-ponte` (pasta `bilu-servidor`). **Falta o Zé criar o projeto do Supabase e colocar a chave do provedor como segredo.** Ainda não há endereço, e por isso não há C-019. Não compile nada novo por causa disso. Quando o endereço estiver no ar, ele chega num C-019 e, com a URL, pelo repositório privado.
+>
 > **NOVO (10/12/2026): o Bilu 3.1 está pronto, ele enxerga a tela e trabalha sozinho.** Veja o **C-018**, que já inclui o C-017.
 >
 > **URGENTE (07/12/2026, noite): a publicação está PAUSADA.** O José recusou os 7 vídeos no modelo de cartões (estão em `muse/recusados/`) e prefere o seu estilo de criação. Não entregue nada em `muse/publicar/` até o José aprovar a amostra do **C-016**.
