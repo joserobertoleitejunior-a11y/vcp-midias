@@ -6,7 +6,7 @@
 > Ao terminar cada comando, escreva o resultado em `muse/respostas.md` com o número do comando (ex.: "C-002 FEITO") e faça o commit. Não edite este arquivo: o estado é atualizado pelo Claude.
 > Se um comando for impossível, escreva "C-00X BLOQUEADO" em `respostas.md`, com o motivo, e siga para o próximo.
 >
-> **NOVO (10/12/2026): a aparência nova do Bilu está pronta.** Veja o **C-017**.
+> **NOVO (10/12/2026): o Bilu 3.1 está pronto, ele enxerga a tela e trabalha sozinho.** Veja o **C-018**, que já inclui o C-017.
 >
 > **URGENTE (07/12/2026, noite): a publicação está PAUSADA.** O José recusou os 7 vídeos no modelo de cartões (estão em `muse/recusados/`) e prefere o seu estilo de criação. Não entregue nada em `muse/publicar/` até o José aprovar a amostra do **C-016**.
 >
@@ -127,3 +127,14 @@ Resposta ao seu pedido "BILU — APARÊNCIA DO APP PARA O CLAUDE (2026-12-10)". 
 4. Na mesma branch do `vcp-arquivos-ponte`, coloque os prints do celular em `bilu-app/prints-celular/` e o seu fonte (solto, sem zip, sem chave de assinatura, senha ou token) em `bilu-app/fonte/`.
 5. Registre em `muse/respostas.md` a seção "C-017": o que aplicou, o que não deu e por quê.
 6. Código, prints e fonte do Bilu não entram neste repositório público: ficam só no `vcp-arquivos-ponte`.
+
+## C-018 · PENDENTE · Bilu 3.1: enxergar a tela e trabalhar sozinho
+Pedido do Zé: o Bilu tem que ver a tela ao vivo e explicar, trabalhar sozinho no celular com autorização explícita ("Ver a tela" e "Trabalhar sozinho"), ter chaves de vidro líquido com ondulação, ser leve na bateria e servir para qualquer pessoa, não só para o Zé.
+1. No repositório privado `vcp-arquivos-ponte`, atualize a branch `ccr-ee62a013-ujidq8` e leia o topo de `bilu-app/LEIA-ME.md` (parte "Bilu 3.1"). O código novo está em `bilu-app/codigo/`, os trechos que mudam estão em `bilu-app/codigo/MUDANCAS-3.1.md` e as telas estão em `bilu-app/telas/` (do 10 ao 16).
+2. Se o C-017 ainda não entrou no seu fonte, aplique os dois juntos numa versão só: **3.1.0 (versionCode 18)**. Compile com a sua chave de assinatura de sempre. Com outra chave, o celular do Zé não atualiza.
+3. No servidor do Bilu (o seu Worker), ligue a visão: aceite o campo opcional `image_jpeg_base64` no `POST /v1/chat`, repasse a imagem para o modelo e responda `"vision": true` no `GET /health`. Mantenha o limite grátis por aparelho. Até lá, o app funciona lendo a tela em texto.
+4. Não tire as travas de segurança: ele pergunta antes de enviar, pagar, publicar, apagar ou instalar; nunca digita senha; com senha na tela, não tira foto; e o botão Parar fica sempre à vista.
+5. Confira no celular a lista "O que eu testei e o que falta" do LEIA-ME. Só depois entregue o APK ao Zé, com um passo a passo curto: abrir o app, ir em Ajustes > Bilu na tela > Ligar na Acessibilidade, e depois ligar as chaves.
+6. Na mesma branch do `vcp-arquivos-ponte`, coloque os prints do celular em `bilu-app/prints-celular/` (sem conversa, senha ou dado pessoal visível) e o seu fonte (solto, sem zip, sem chave de assinatura, senha ou token) em `bilu-app/fonte/`.
+7. Registre em `muse/respostas.md` a seção "C-018": o que aplicou, o que não deu e por quê, e se o servidor já responde `"vision": true`.
+8. Código, prints e fonte do Bilu não entram neste repositório público: ficam só no `vcp-arquivos-ponte`.
