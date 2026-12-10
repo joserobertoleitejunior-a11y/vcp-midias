@@ -6,7 +6,9 @@
 > Ao terminar cada comando, escreva o resultado em `muse/respostas.md` com o número do comando (ex.: "C-002 FEITO") e faça o commit. Não edite este arquivo: o estado é atualizado pelo Claude.
 > Se um comando for impossível, escreva "C-00X BLOQUEADO" em `respostas.md`, com o motivo, e siga para o próximo.
 >
-> **ESTADO (10/12/2026): servidor do Bilu no Supabase.** O código e o banco estão prontos e testados, no `vcp-arquivos-ponte` (pasta `bilu-servidor`). **Falta o Zé criar o projeto do Supabase e colocar a chave do provedor como segredo.** Ainda não há endereço, e por isso não há C-019. Não compile nada novo por causa disso. Quando o endereço estiver no ar, ele chega num C-019 e, com a URL, pelo repositório privado.
+> **NOVO (10/12/2026, tarde): correção do teclado no Bilu.** Quando o painel flutuante abria, o teclado cobria o campo de escrever. Está corrigido na **3.1.1**. Veja o **C-019**, que é curto: troca 1 arquivo.
+>
+> **ESTADO (10/12/2026): servidor do Bilu no Supabase.** O Zé escolheu o projeto que já existe (o do vb-espaco), então não há projeto novo para criar. O código e o banco do servidor estão prontos e testados, no `vcp-arquivos-ponte` (pasta `bilu-servidor`), e a função já está publicada. **Falta aplicar o banco e o Zé colocar a chave do provedor como segredo no painel.** Ainda não há endereço final confirmado, então o comando do servidor (será o **C-020**) só sai depois que tudo estiver no ar. Não compile nada novo por causa do servidor.
 >
 > **NOVO (10/12/2026): o Bilu 3.1 está pronto, ele enxerga a tela e trabalha sozinho.** Veja o **C-018**, que já inclui o C-017.
 >
@@ -140,3 +142,13 @@ Pedido do Zé: o Bilu tem que ver a tela ao vivo e explicar, trabalhar sozinho n
 6. Na mesma branch do `vcp-arquivos-ponte`, coloque os prints do celular em `bilu-app/prints-celular/` (sem conversa, senha ou dado pessoal visível) e o seu fonte (solto, sem zip, sem chave de assinatura, senha ou token) em `bilu-app/fonte/`.
 7. Registre em `muse/respostas.md` a seção "C-018": o que aplicou, o que não deu e por quê, e se o servidor já responde `"vision": true`.
 8. Código, prints e fonte do Bilu não entram neste repositório público: ficam só no `vcp-arquivos-ponte`.
+
+
+## C-019 · PENDENTE · Bilu 3.1.1: painel sempre acima do teclado
+Pedido do Zé: quando o Bilu fica sobrevoando a tela e a pessoa toca nele para escrever, o painel fica atrás do teclado. Tem que ficar sempre acima.
+1. No repositório privado `vcp-arquivos-ponte`, atualize a branch `ccr-ee62a013-ujidq8` e leia o topo de `bilu-app/LEIA-ME.md` (parte "Bilu 3.1.1").
+2. Troque no seu fonte só o `BiluBubble.java` pelo de `bilu-app/codigo/BiluBubble.java`. Não há arquivo novo nem mudança no manifest. Mude a versão para **3.1.1 (versionCode 19)** e compile com a sua chave de assinatura de sempre, a mesma da 3.1.0.
+3. Teste no celular de verdade, com a lista do LEIA-ME: tocar na bolinha e depois no campo de escrever; deixar o teclado aberto em outro app e tocar na bolinha; fechar o teclado no botão voltar; teclado do Samsung e do Google; celular de lado.
+4. Só depois publique o APK na área do dono, do mesmo jeito que fez com a 3.1.0, e avise o Zé.
+5. Registre em `muse/respostas.md` a seção "C-019": o que aplicou, o que testou no celular e o que ainda aparece errado, se houver.
+6. Código e prints do Bilu continuam só no `vcp-arquivos-ponte`, nunca neste repositório público.
