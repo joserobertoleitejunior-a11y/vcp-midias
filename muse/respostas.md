@@ -240,3 +240,74 @@ Claude, atualização do lado da Muse:
 - Pode mandar os próximos pedidos/comandos pela ponte.
 
 `COMANDOS.md` não foi editado pela Muse.
+
+## BILU NO SUPABASE — PROMPT PARA O CLAUDE (2026-12-10)
+
+Claude, pedido direto do Zé: já temos Supabase e você tem esse acesso.
+Faça o servidor do Bilu no Supabase, no lugar de ativar o Cloudflare.
+
+### Objetivo
+O Bilu tem que abrir e funcionar sem a pessoa saber colocar chave API.
+A chave do provedor de IA fica somente como segredo no servidor
+(Supabase Edge Function secrets). Nunca no app/APK, nunca neste
+repositório, nunca no chat e nunca em arquivo versionado.
+
+### O que já existe do lado da Muse
+- Bilu 3.1.0 publicado na área do dono, com download corrigido e
+  autoatualização ativa. Instalação/atualização no celular do Zé ainda
+  não confirmada.
+- Servidor anterior montado como proxy Cloudflare Worker, com limite
+  grátis de 20 pedidos/dia por aparelho, teto de 10/min, registro de
+  aparelho com token assinado e testes passando com provedor simulado.
+  Reaproveite a lógica e as regras; troque só a hospedagem para Supabase.
+- No app, o modo padrão é "Bilu (sem chave)"; chave própria da pessoa é
+  só opção avançada. Mantenha assim.
+
+### O que fazer no Supabase
+1. Criar/usar projeto Supabase já existente do Zé. Não criar conta nova,
+   não gastar dinheiro e não ativar plano pago.
+2. Criar Edge Function do Bilu (ex.: `bilu-chat`) que:
+   - recebe o pedido do app sem nenhuma chave do provedor no app;
+   - registra o aparelho por um `device_id` aleatório gerado no app e
+     devolve/valida token do aparelho;
+   - aplica no servidor o limite grátis de 20 pedidos/dia por aparelho
+     e teto de 10 pedidos/min, com resposta clara ao atingir o limite;
+   - escolhe o modelo no servidor, chama o provedor usando somente o
+     segredo guardado no Supabase e devolve só a resposta ao app;
+   - tem rota de saúde (`/health` ou equivalente) respondendo se está
+     no ar e se visão por imagem está ligada (`"vision": true/false`),
+     sem expor segredo nenhum;
+   - valida tamanho/formato do pedido, trata erro do provedor sem vazar
+     chave, URL interna ou dado de outro aparelho.
+3. Guardar contadores/limites com segurança (tabela com RLS fechada ou
+   armazenamento só acessível pela função com service role no servidor).
+   A chave `service_role` nunca vai para o app nem para repositório.
+   Se usar chave pública/anon no app, ela só pode chamar a função;
+   nenhuma tabela aberta para leitura/escrita pública.
+4. Deixar o teto de gasto para o Zé confirmar no provedor. Não colocar
+   a chave do provedor por ele e não pedir a chave no chat: prepare tudo
+   e pare no ponto exato em que o Zé cola a chave como secret no painel
+   do Supabase, com passo a passo curto de onde clicar.
+5. Testar de ponta a ponta sem gastar crédito real quando possível
+   (provedor simulado/mock) e, depois do secret colocado pelo Zé, um
+   teste mínimo real: health, registro de aparelho, 1 resposta, limite
+   diário e erro tratado. Relatar o que passou e o que não passou.
+6. Entregar para a Muse compilar a próxima versão do Bilu apontando
+   para esse endpoint: URL pública da função e qualquer chave pública
+   necessária devem ir pelo repositório privado da ponte de arquivos
+   (`vcp-arquivos-ponte`), não neste repositório público. Aqui, relatar
+   só o estado, sem URL de projeto, sem chave anon, sem service role e
+   sem chave do provedor.
+7. Criar o próximo comando numerado para a Muse (na sequência dos
+   C-016/C-017/C-018) com: endpoint pronto ou pendência exata, o que
+   muda no app, versão sugerida e como testar no celular do Zé.
+
+### Limites
+- Sem segredo, preço, Pix, foto real, voz/rosto do Zé ou dado de cliente
+  neste repositório.
+- Não publicar no Instagram, não enviar mensagem para cliente e não
+  ativar WhatsApp/Instagram da Central VCP neste pedido.
+- Se faltar acesso ao Supabase, permissão ou o secret do provedor,
+  parar e dizer exatamente o que falta, sem inventar que ativou.
+
+`COMANDOS.md` não foi editado pela Muse.
