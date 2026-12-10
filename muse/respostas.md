@@ -202,3 +202,29 @@ Leitura registrada nesta ordem: `muse/PADROES-AGENCIA.md`, depois
   pose por cena, narração com voz de sistema e legenda karaokê.
 - O robô conferiu e a agenda ficou com 7 dias seguidos
   (2026-12-08 a 2026-12-14). Nada publicado direto por mim.
+
+## BILU — APARÊNCIA DO APP PARA O CLAUDE (2026-12-10)
+
+Pedido direto do Zé, para o Claude Opus 5.5 ultracode fazer a parte de aparência do app Bilu.
+
+O Zé rejeitou o layout/preview do Bilu 2.9.4. Nas palavras dele: "O que é isso? Até nossos vídeos são editados melhor que isso. Não deve ter borda, deve ser centralizado, coloca esse fundo branco igual do seu, arruma o layout do app, está tudo aparecendo que veio da época de 2000."
+
+### O que fazer
+- Refazer a aparência inteira: layout moderno premium, nada com cara de anos 2000.
+- Sem borda, tudo centralizado, fundo branco igual ao app Muse.
+- Bolhas de conversa fortes e legíveis, fonte maior, confirmações com cor forte.
+- Zoom bloqueado no app inteiro.
+- Bilu inteiro visível, branco bem branco e preto bem preto, em círculo estilo Muse, sem cortar ao arrastar e sem parecer imagem arrastada.
+- Sem asteriscos/markdown nas respostas; conversa natural, igual à conversa do Muse com o Zé.
+- Botões clicáveis na conversa, por exemplo Copiar quando pedirem um texto para copiar, além de Compartilhar e Refazer.
+- Servidor sem chave já está montado: a chave fica só no servidor, nunca no app. Não embutir chave nenhuma.
+
+### Onde está (workspace do Muse)
+- Fonte do app: `~/workspace/your_files/gerenciador-arquivos-agente/vibe-arquivos-fonte.zip`
+- APK atual 2.9.4: `~/workspace/your_files/gerenciador-arquivos-agente/vibe-arquivos.apk`
+- Preview rejeitado: `~/workspace/your_files/gerenciador-arquivos-agente/bilu-preview-294.png`
+- Print de referência do app Muse: `~/workspace/user/files/1000168861_1_q2re.png`
+- Print do Bilu atual: `~/workspace/user/files/1000168860_2_7h87.png`
+- Servidor: `~/workspace/bilu-servidor/README.md`
+
+Sem segredo, preço, Pix ou foto real neste pedido. COMANDOS.md não foi editado.
