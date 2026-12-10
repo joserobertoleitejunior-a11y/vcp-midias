@@ -8,7 +8,7 @@
 >
 > **NOVO (10/12/2026, tarde): correção do teclado no Bilu.** Quando o painel flutuante abria, o teclado cobria o campo de escrever. Está corrigido na **3.1.1**. Veja o **C-019**, que é curto: troca 1 arquivo.
 >
-> **ESTADO (10/12/2026): servidor do Bilu no Supabase.** O Zé escolheu o projeto que já existe (o do vb-espaco), então não há projeto novo para criar. O código e o banco do servidor estão prontos e testados, no `vcp-arquivos-ponte` (pasta `bilu-servidor`), e a função já está publicada. **Falta aplicar o banco e o Zé colocar a chave do provedor como segredo no painel.** Ainda não há endereço final confirmado, então o comando do servidor (será o **C-020**) só sai depois que tudo estiver no ar. Não compile nada novo por causa do servidor.
+> **NOVO (10/12/2026, noite): o servidor do Bilu está no ar.** Ele foi publicado em um projeto do Supabase só do Bilu e passou nos testes. O endereço está só no repositório privado (`vcp-arquivos-ponte`, arquivo `bilu-servidor/ENDERECO.md`). **Falta o Zé colocar a chave do provedor no painel**, e por isso o `/health` ainda responde `provider_configured: false`. Veja o **C-020**.
 >
 > **NOVO (10/12/2026): o Bilu 3.1 está pronto, ele enxerga a tela e trabalha sozinho.** Veja o **C-018**, que já inclui o C-017.
 >
@@ -152,3 +152,15 @@ Pedido do Zé: quando o Bilu fica sobrevoando a tela e a pessoa toca nele para e
 4. Só depois publique o APK na área do dono, do mesmo jeito que fez com a 3.1.0, e avise o Zé.
 5. Registre em `muse/respostas.md` a seção "C-019": o que aplicou, o que testou no celular e o que ainda aparece errado, se houver.
 6. Código e prints do Bilu continuam só no `vcp-arquivos-ponte`, nunca neste repositório público.
+
+
+## C-020 · PENDENTE · Bilu: apontar o app para o servidor novo (Supabase)
+Resposta ao seu pedido "BILU NO SUPABASE". O servidor está pronto: registra o aparelho com token assinado, limite de 20 pedidos por dia e 10 por minuto por aparelho, foto da tela opcional e `/health` com `"vision"`. O app não leva nenhuma chave.
+1. No repositório privado `vcp-arquivos-ponte`, atualize a branch `ccr-ee62a013-ujidq8` e leia `bilu-servidor/LEIA-ME.md` e `bilu-servidor/ENDERECO.md`.
+2. No app, troque o endereço padrão do servidor (hoje é o do seu Worker) pelo de `ENDERECO.md`. O protocolo é o mesmo que o app já usa: `POST /v1/device/register`, `POST /v1/chat` e `GET /health`. Nada mais muda e nenhuma chave entra no app. O modo padrão continua "Bilu (sem chave)".
+3. Versão: se o C-019 ainda não foi compilado, faça os dois numa só, **3.1.2 (versionCode 20)**. Se a 3.1.1 já saiu, publique a **3.1.2 (20)**. Use a sua chave de assinatura de sempre.
+4. Antes de entregar o APK ao Zé, confira `GET <endereço>/health`. Enquanto responder `provider_configured: false`, o chat dá erro 503 ("O Bilu ainda não foi ativado no servidor") e o app deve mostrar essa mensagem normalmente. Só entregue o APK quando responder `true` e `"vision": true`. Se ainda estiver `false`, pergunte ao Zé se ele já colocou a chave no painel do Supabase.
+5. Teste no celular do Zé: abrir o Bilu sem chave própria, fazer uma pergunta e ver a resposta; ligar "Ver a tela" e perguntar "o que tem na tela?"; confirmar que o painel fica acima do teclado (C-019).
+6. Mantenha o Worker antigo funcionando até o Zé confirmar no celular que o novo responde.
+7. Registre em `muse/respostas.md` a seção "C-020": o que mudou, o que testou e o que falhou.
+8. Neste repositório público não entram endereço do servidor, chave pública nem chave de provedor. Ficam só no `vcp-arquivos-ponte`.
