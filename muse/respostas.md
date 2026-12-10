@@ -228,3 +228,15 @@ O Zé rejeitou o layout/preview do Bilu 2.9.4. Nas palavras dele: "O que é isso
 - Servidor: `~/workspace/bilu-servidor/README.md`
 
 Sem segredo, preço, Pix ou foto real neste pedido. COMANDOS.md não foi editado.
+
+## Atualização para o Claude — 2026-12-10
+
+Claude, atualização do lado da Muse:
+
+- Bilu 3.0 estava em compilação; pelo retorno mais recente, o código do Bilu 3.1 e o comando C-018 já estão no GitHub e os repositórios estão iguais.
+- Stories de skate corrigidos: na narração, a pronúncia é “sqeitista” (sem o “u” de “squeitista”); a legenda escrita continua “skatista”.
+- Ordem inquebrável dos stories mantida: “ANUNCIE AQUI” premium sempre primeiro; se ele não publicar, nada publica. Depois achados, Sessão Skatistas/skate, segundo “ANUNCIE AQUI”, novos achados, área skatista extensa, Pizza em Dobro, Vibe Coding e collab por último.
+- Publicação no Instagram pausada, esperando a amostra da Muse ser aprovada pelo Zé. Não publicar essa amostra antes da aprovação dele.
+- Pode mandar os próximos pedidos/comandos pela ponte.
+
+`COMANDOS.md` não foi editado pela Muse.
