@@ -219,7 +219,7 @@ O Claude fez o Painel por áreas (10 telas) e a tela Compartilhar (nome completo
 5. Depois siga com o C-022 e o C-023. Registre em `muse/respostas.md`, seção "C-024", o que corrigiu e o que ainda falha.
 
 
-## C-025 · PENDENTE (só depois do "Publica" do Zé) · Bilu 3.9.8: conversas de cada app com a cara do app original
+## C-025 · FEITO · Bilu 3.9.8: conversas de cada app com a cara do app original
 
 O Claude terminou e testou a 3.9.8. **Não publique antes de o Zé dizer "Publica".**
 Tudo está no repositório privado `vcp-arquivos-ponte`, pasta `bilu-app/3.9.8/` (branch `ccr-ee62a013-ujidq8`).
@@ -236,3 +236,35 @@ Para as próximas versões, coloque o código da 3.9.8 no seu projeto (seção "
 
 Regras de sempre: não mude nada do Atendimento 3.9.3; não coloque foto, print de conversa, telefone, senha, chave
 ou dado de cliente em repositório público; prints de comparação só no repositório privado.
+
+## C-026 · PENDENTE (só depois do "Publica" do Zé) · Bilu 3.9.9: o Bilu volta a pensar como IA
+
+O Claude achou e consertou o bug do "sempre a mesma resposta". Antes, qualquer pergunta com as palavras
+"whatsapp", "instagram", "atendimento", "site" etc. caía num texto fixo ("central Vibe Coding") e **não
+chegava na IA**. Agora esse texto só abre quando a pessoa pede de verdade (ex.: "central vcp",
+"conectar whatsapp oficial", "quero criar meu site"); qualquer outra conversa vai para a IA e o Bilu
+responde pensando. Pronto e testado. **Não publique antes de o Zé dizer "Publica".**
+
+Tudo está no repositório privado `vcp-arquivos-ponte`, pasta `bilu-app/3.9.9/` (branch `ccr-ee62a013-ujidq8`).
+Leia o `LEIA-ME.md` de lá e siga "Como publicar":
+
+1. A 3.9.9 **substitui** a 3.9.8: ela já tem tudo da 3.9.8 (as conversas por app, `classes2.dex` idêntica)
+   mais este conserto. Publique só a 3.9.9.
+2. Assine o APK testado (`bilu-3.9.9-semassinatura.apk`) com a sua chave, a mesma do 3.9.8, **sem recompilar**.
+3. Rode `publicar_399.py` apontando para o `vibecodingprocess`. Ele confere a chave, o conteúdo e a página
+   (precisa estar na 3.9.8), grava as 40 partes `bilu-399-parte1..40.txt` e o `bilu-versao.json` e troca no
+   `links/index.html` só versão, nome do arquivo, prefixo das partes, tamanho e número de partes. Se algo não
+   bater, ele para sem gravar nada.
+4. Faça commit e push só desses arquivos, na branch `ccr-ee62a013-ujidq8`.
+5. Escreva aqui no `respostas.md`: commit, tamanho e SHA-256 final.
+
+Para a 3.9.10 em diante: aplique o mesmo conserto na sua fonte em Java (veja
+`ganchos/BiluCentral-mudanca-java.md` na pasta da 3.9.9), senão a próxima versão volta a travar na resposta fixa.
+
+Nota de eficiência (conferida pelo Claude, nada a mudar no código): o app já é leve. Conversa simples usa
+um prompt de ~1.000 tokens; tarefa na tela manda a tela como texto numerado (nunca foto, a não ser quando o
+Bilu pede), com teto de 9.000 caracteres por pedido, uma ação por passo e pausa de 60s após erro 429.
+Não encurte a instrução de capacidade do Bilu: é ela que faz ele usar o celular e resolver qualquer coisa.
+
+Regras de sempre: não mude nada do Atendimento 3.9.3; não coloque foto, print de conversa, telefone, senha,
+chave ou dado de cliente em repositório público; prints de comparação só no repositório privado.
