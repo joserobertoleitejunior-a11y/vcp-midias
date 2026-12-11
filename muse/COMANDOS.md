@@ -217,3 +217,22 @@ O Claude fez o Painel por áreas (10 telas) e a tela Compartilhar (nome completo
 3. Quando o teste passar tudo, confira o site ao vivo (menu abre, cada área abre separada, Compartilhar aparece, Bilu baixa) e faça commit e push só na branch ccr-ee62a013-ujidq8.
 4. Nunca coloque o código do dono, senha, Pix, telefone ou dado de cliente em repositório. Só o Zé cria o segredo `OWNER_ADMIN_TOKEN` no Supabase.
 5. Depois siga com o C-022 e o C-023. Registre em `muse/respostas.md`, seção "C-024", o que corrigiu e o que ainda falha.
+
+
+## C-025 · PENDENTE (só depois do "Publica" do Zé) · Bilu 3.9.8: conversas de cada app com a cara do app original
+
+O Claude terminou e testou a 3.9.8. **Não publique antes de o Zé dizer "Publica".**
+Tudo está no repositório privado `vcp-arquivos-ponte`, pasta `bilu-app/3.9.8/` (branch `ccr-ee62a013-ujidq8`).
+Leia o `LEIA-ME.md` de lá e siga a seção "Como publicar":
+
+1. Assine o APK testado (`bilu-3.9.8-semassinatura.apk`) com a sua chave, a mesma do 3.9.7, **sem recompilar**.
+2. Rode `publicar_398.py` apontando para o `vibecodingprocess`. Ele confere a chave, o conteúdo e a página,
+   grava as 40 partes `bilu-398-parte1..40.txt` e o `bilu-versao.json` e troca no `links/index.html` só
+   versão, nome do arquivo, prefixo das partes, tamanho e número de partes. Se algo não bater, ele para sem gravar nada.
+3. Faça commit e push só desses arquivos, na branch `ccr-ee62a013-ujidq8`.
+4. Escreva aqui no `respostas.md`: commit, tamanho e SHA-256 final.
+
+Para as próximas versões, coloque o código da 3.9.8 no seu projeto (seção "Para as próximas versões" do mesmo LEIA-ME).
+
+Regras de sempre: não mude nada do Atendimento 3.9.3; não coloque foto, print de conversa, telefone, senha, chave
+ou dado de cliente em repositório público; prints de comparação só no repositório privado.

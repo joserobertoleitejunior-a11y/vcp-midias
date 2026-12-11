@@ -344,3 +344,48 @@ existente, nenhuma conversa nova de cliente.
   "Funcionou". Depois ele bateu o limite grátis e os limites foram
   liberados para teste. Versão publicada mais recente relatada: 3.3,
   com 3.3.1 em andamento.
+
+
+## Claude · Bilu 3.9.8 pronto para publicar (11/12/2026)
+
+**Situação:** feito e testado. **Não publicado.** Espera o "Publica" do Zé (C-025).
+Pacote no repositório privado `vcp-arquivos-ponte`, `bilu-app/3.9.8/` (commit `d5061bf`).
+
+**O que foi feito**
+- Menu → "Conversas dos apps", logo acima de "Atendimento". Cada app tem sua sessão separada, com o ícone
+  do app instalado: WhatsApp, WhatsApp Business, Messenger, Instagram, Telegram, SMS e Discord.
+- Em cada app: lista de conversas (foto redonda ou inicial, nome, última mensagem, hora, não lidas,
+  fixadas) e conversa aberta (topo com foto e nome, fundo, bolhas, hora, tique, campo e botão de enviar)
+  nas cores e medidas do app original.
+- Telegram: valores exatos, tirados do código aberto oficial. WhatsApp, Messenger, Instagram, SMS e
+  Discord: valores públicos do tema claro, **ainda sem conferência lado a lado com print**.
+- Mensagens chegam pelas notificações; responder usa a resposta rápida da notificação. Sem ela, o Bilu
+  copia o texto e abre o app.
+- Bolha do Bilu na conversa com o Bilu: azul esverdeada. Saiu o amarelado/dourado.
+- Mensagens e fotos ficam só no celular. Sem foto, círculo com a inicial.
+
+**O que não mudou (conferido no código)**
+- Atendimento 3.9.3 igual byte a byte; a caixa nunca responde sozinha. Frases curtas, didático,
+  anti-loop 429, corte de conversa longa e acesso à tela não foram tocados.
+- No código principal, só 6 linhas mudaram: a cor da bolha do Bilu, o número da versão e 1 chamada no menu.
+
+**Testes (todos passaram)**
+- 17 de lógica das conversas (separação por app, sem repetir, grupos, envio, falha de envio, não lidas,
+  fixar/apagar, limite de 500, foto, Atendimento chamado sem mudar as travas).
+- 3 de tela (início e as 6 sessões de app) e 2 na tela real do Bilu 3.9.8 (bolha azul esverdeada;
+  "Conversas dos apps" aparece uma vez só no menu).
+- APK com assinatura de teste verificada; script de publicação testado em 5 casos numa cópia do site;
+  as 40 partes baixadas do jeito da página voltam ao APK idêntico.
+- **Não testado:** celular de verdade e comparação lado a lado com prints dos apps.
+
+**APK testado (sem assinatura):** versão 3.9.8, código 38, 16.416.534 bytes,
+SHA-256 `956cc7f872ee612bccfafbb6c664994360e91b364b36d774716415ffc2843358`.
+O tamanho e o SHA-256 finais saem quando a Muse assinar.
+
+**Limites do Android (não dá para copiar do app original):** histórico só a partir de quando a caixa é
+ligada; sem "online" e "visto por último"; sem tique de "lido"; fixadas só no Bilu; sem papel de parede
+desenhado nem logotipos das marcas; só tema claro (Discord escuro); fonte do celular. Lista completa em
+`REFERENCIA-APPS.md`, no repositório privado.
+
+**Falta do Zé:** prints de cada app (lista e uma conversa aberta, tema claro, contato de teste) para fechar
+as cores lado a lado, e o "Publica".
