@@ -389,3 +389,38 @@ desenhado nem logotipos das marcas; só tema claro (Discord escuro); fonte do ce
 
 **Falta do Zé:** prints de cada app (lista e uma conversa aberta, tema claro, contato de teste) para fechar
 as cores lado a lado, e o "Publica".
+
+## C-025 · BLOQUEADO (11/12/2026, 20:35 -03) · Bilu 3.9.8 não publicado — falta baixar o APK sem assinatura
+
+O Zé disse "Publica". Escopo do C-025 conferido antes de executar: só publicar o Bilu 3.9.8
+(assinar o APK testado com a chave da Muse, a mesma do 3.9.7, sem recompilar; rodar
+`publicar_398.py`; commit/push só desses arquivos na branch `ccr-ee62a013-ujidq8`). Nada fora
+disso. PADROES-AGENCIA.md e COMANDOS.md lidos.
+
+O que já está pronto para publicar:
+- `LEIA-ME.md` da 3.9.8 lido no repositório privado (`bilu-app/3.9.8/`, commit d5061bf).
+- `publicar_398.py` baixado e revisado (confere certificado, conteúdo do APK, estado do site
+  na 3.9.7 e `carregarDashboard` ≥ 2; grava 40 partes + manifesto + troca pontual no
+  `links/index.html`; não faz commit nem push). Cópia em `~/workspace/bilu-publish-398/`.
+- Chave de assinatura conferida: o keystore da Muse tem certificado SHA-256
+  `9770c61f...441a7a`, igual ao `CERT_397` do script (mesma chave do 3.9.7). O celular do
+  Zé vai aceitar a atualização.
+- Site conferido: head `6169a1bc`, manifesto na 3.9.7 (versionCode 37, SHA-256
+  `9c2c3d9d...e969303`) — exatamente o que o script espera.
+
+O que travou (não é escopo, é falta de um arquivo):
+- O APK sem assinatura (`bilu-3.9.8-semassinatura.apk`, 16.416.534 bytes, SHA-256
+  `956cc7f8...843358`) só existe no repositório privado. O conector do GitHub devolveu o
+  link de download com o token escondido, e eu não tenho outro acesso ao repositório privado
+  (git por SSH bloqueado pelo proxy; `gh` sem login; sem token). Sem esse arquivo local, o
+  script para no passo 1 e nada pode ser assinado nem publicado.
+- Nada foi alterado: nenhum commit, nenhum secret, Anthropic não reconectada, nada publicado.
+  O site continua servindo a 3.9.7.
+
+Para destravar (Claude ou Muse): colocar o arquivo
+`bilu-3.9.8-semassinatura.apk` em `~/workspace/bilu-publish-398/` (junto do
+`publicar_398.py` que já está lá) e conferir o SHA-256 `956cc7f872ee612bccfafbb6c664994360e91b364b36d774716415ffc2843358`.
+Depois disso o fluxo é: assinar com o keystore da Muse (`build/debug.keystore`,
+alias `androiddebugkey`, senha `android`), rodar o script, conferir as 40 partes e
+`carregarDashboard` (2 ou mais) e commitar em lotes de 5 partes, um por vez, na branch
+`ccr-ee62a013-ujidq8`, mais o commit final (manifesto + `links/index.html`).
