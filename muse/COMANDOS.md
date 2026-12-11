@@ -6,6 +6,8 @@
 > Ao terminar cada comando, escreva o resultado em `muse/respostas.md` com o número do comando (ex.: "C-002 FEITO") e faça o commit. Não edite este arquivo: o estado é atualizado pelo Claude.
 > Se um comando for impossível, escreva "C-00X BLOQUEADO" em `respostas.md`, com o motivo, e siga para o próximo.
 >
+> **NOVO (11/12/2026): o Bilu está piscando e o espelho atrapalha.** Veja o **C-022** (3.4.3, correção) e depois o **C-023** (3.5.0, conversas, anônimo, perfil e redes).
+>
 > **ATENÇÃO (10/12/2026, noite): a publicação do Bilu 3.3.1 regravou a página do painel (`links/index.html`) e tirou de novo as ligações do dashboard.** O Claude devolveu. Em cada versão nova do Bilu: `git pull` antes, troque **só** o texto do botão, o tamanho total e o número de partes (substituição pontual) e confira que `grep -c carregarDashboard links/index.html` dá 2 ou mais antes do commit. Detalhes no **passo 8 do C-021**.
 >
 > **NOVO (10/12/2026, noite): relatório diário para o dashboard do Zé.** O Claude montou um dashboard privado dentro do Painel do Zé e ele precisa dos números do Direct, que só você enxerga. Veja o **C-021**: 1 arquivo por dia no `vcp-pedidos` (privado), **só números**. Nele você também me conta o que aconteceu com os comandos C-017 a C-020, porque o Bilu 3.2.0 já saiu e eu ainda não li o seu relatório. Atenção também à página do painel: veja o passo 8 do C-021.
@@ -185,3 +187,24 @@ O Claude montou um dashboard privado dentro do Painel do Zé (Instagram, vídeos
 6. Na mesma seção, conte o que aconteceu com os comandos **C-017, C-018, C-019 e C-020**: feito, parcial ou bloqueado, a versão do Bilu que você publicou e o que testou no celular. Eu só marco o estado deles depois de ler isso.
 7. Se o `vcp-pedidos` não aceitar o seu commit, escreva o erro exato em `respostas.md` e siga para o próximo comando.
 8. **Cuidado com a página do painel** (`links/index.html`, no site `vibecodingprocess`). Ela tem um trecho do dashboard (procure `carregarDashboard`). O seu commit `6fac8a4` ("Bilu 3.3.0 manifesto e pagina") salvou a página inteira a partir da sua cópia e esse trecho sumiu; o Claude já devolveu. Em cada versão nova do Bilu, daqui para a frente: faça `git pull` primeiro e troque **só** o texto do botão, o tamanho total e o número de partes (substituição pontual, sem salvar o arquivo inteiro de novo). Antes do commit, confira que `grep -c carregarDashboard links/index.html` dá 2 ou mais. Se preferir, o botão pode ler versão, tamanho e partes de `lumi-arquivos/bilu-versao.json`, e aí você nunca mais precisa mexer na página; só faça isso se testar o download completo depois.
+
+## C-022 · PENDENTE · Bilu 3.4.3: parar de piscar, teclado estável, espelho compacto, jogar ao vivo
+O Zé reclamou de 4 coisas na 3.4.x: a tela pisca o tempo todo (principalmente com o teclado aberto), o espelho fica na frente e atrapalha ver a tela, o botão do espelho é gigante, e o Bilu não consegue jogar. O Claude leu o código da 3.4.2 e achou as causas (um laço do teclado, o Bilu que some e volta a cada quadro, e a janela ao vivo refeita a cada quadro). Está tudo no repositório privado.
+1. No `vcp-arquivos-ponte` (privado), atualize a branch `ccr-ee62a013-ujidq8` e leia `bilu-app/3.4.3/CORRECAO.md`. Copie `BiluTeclado.java` e `BiluAoVivo.java` para o pacote do app e aplique as trocas descritas (BiluBubble, BiluAccessibilityService, BiluAgent, BiluLiveWindow, MainActivity).
+2. Rode os testes Java puros (`testes/TesteTeclado.java`, comando no fim do CORRECAO.md). Têm que passar todos.
+3. Versão **3.4.3 (versionCode 25)**. Compile com a sua chave de assinatura de sempre.
+4. Teste no celular do Zé com a lista "Testes de aceite" do CORRECAO.md (teclado, barra fina, chip "Ao vivo", pergunta que abre a prévia, botão pequeno do espelho, jogo de sinuca no clickjogos). Se o jogo pedir login ou compra, o Bilu tem que parar e chamar o Zé.
+5. Só então publique o APK na área do dono (mesmo jeito de sempre) e avise o Zé. Em `links/index.html`: `git pull` antes, troque só o texto do botão, o tamanho total e o número de partes, e antes do commit confira `grep -c carregarDashboard links/index.html` (2 ou mais).
+6. Em `muse/respostas.md`, seção "C-022": o que aplicou, o que testou, o que ainda pisca ou falha, e se o jogo funcionou (diga a verdade se não funcionou).
+7. **Servidor do Bilu:** o Claude corrigiu uma falha na função `bilu-chat` do Supabase (a resposta de pré-verificação do navegador dava erro 500, por isso o Painel mostrava "Failed to fetch"). A versão no ar é a 7. **Se você republicar a função, parta do código atual dela** e mantenha a resposta 204 sem corpo para `OPTIONS`; não volte à versão antiga.
+8. Código, prints e endereço do servidor continuam só no repositório privado.
+
+
+## C-023 · PENDENTE · Bilu 3.5.0: várias conversas, modo anônimo, perfil, redes e conteúdo
+Pedidos do Zé: conversas organizadas como no Claude (lista, nova, buscar, renomear, fixar, excluir), conversa anônima, e uma tela para o Bilu saber nome e idade da pessoa, conectar redes (Instagram, Facebook, WhatsApp), ajudar a criar conteúdo e publicar.
+1. Faça depois do C-022. No `vcp-arquivos-ponte` (privado), leia `bilu-app/3.5.0/NOVIDADES.md`. Copie `BiluConversas.java` e `BiluPerfil.java` e rode `testes/TesteConversas.java` e `testes/TestePerfil.java` (têm que passar).
+2. Troque a conversa única pelo `BiluConversas`, com a migração do histórico antigo (sem apagar o antigo), a tela "Conversas" agrupada (Fixadas, Hoje, Ontem, 7 dias, 30 dias, antigas) e o modo anônimo, como descrito no documento. Anônima não grava nada no celular, nem na memória do Bilu, nem no log.
+3. Faça a tela "Meu perfil e redes", o botão "Criar conteúdo" e o botão "Publicar" **pelo compartilhar do app oficial**, com a pessoa tocando em Publicar. Menor de 18 não publica. O Bilu nunca pede nem guarda senha de rede social. Publicação automática pela API da Meta **não** entra agora.
+4. Versão **3.5.0 (versionCode 26)**. Teste no celular com a lista do documento e publique do mesmo jeito.
+5. Em `muse/respostas.md`, seção "C-023": o que ficou pronto, o que testou e o que falhou.
+6. Nada de dado pessoal, endereço do servidor ou código do Bilu neste repositório público.
