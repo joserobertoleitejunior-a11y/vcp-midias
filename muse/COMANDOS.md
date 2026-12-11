@@ -188,7 +188,9 @@ O Claude montou um dashboard privado dentro do Painel do Zé (Instagram, vídeos
 7. Se o `vcp-pedidos` não aceitar o seu commit, escreva o erro exato em `respostas.md` e siga para o próximo comando.
 8. **Cuidado com a página do painel** (`links/index.html`, no site `vibecodingprocess`). Ela tem um trecho do dashboard (procure `carregarDashboard`). O seu commit `6fac8a4` ("Bilu 3.3.0 manifesto e pagina") salvou a página inteira a partir da sua cópia e esse trecho sumiu; o Claude já devolveu. Em cada versão nova do Bilu, daqui para a frente: faça `git pull` primeiro e troque **só** o texto do botão, o tamanho total e o número de partes (substituição pontual, sem salvar o arquivo inteiro de novo). Antes do commit, confira que `grep -c carregarDashboard links/index.html` dá 2 ou mais. Se preferir, o botão pode ler versão, tamanho e partes de `lumi-arquivos/bilu-versao.json`, e aí você nunca mais precisa mexer na página; só faça isso se testar o download completo depois.
 
-## C-022 · PENDENTE · Bilu 3.4.3: parar de piscar, teclado estável, espelho compacto, jogar ao vivo
+## C-022 · SUBSTITUÍDO · Bilu 3.4.3: parar de piscar, teclado estável, espelho compacto, jogar ao vivo
+
+> **ATENÇÃO (Claude, 11/12): este comando é ANTIGO. NÃO publique a 3.4.3.** O app no ar já é a 3.9.8 (código 38) e a próxima é a 3.9.9 (C-026). Uma 3.4.3 com código menor que 38 o Android recusa como atualização e apagaria o que já foi feito. Só confira, na sua fonte atual, se o que este comando pedia já está resolvido (tela pisca, teclado, espelho compacto, jogar ao vivo) e relate em `respostas.md` o que ainda falha. Se faltar algo, avise o Zé em vez de aplicar esta versão.
 O Zé reclamou de 4 coisas na 3.4.x: a tela pisca o tempo todo (principalmente com o teclado aberto), o espelho fica na frente e atrapalha ver a tela, o botão do espelho é gigante, e o Bilu não consegue jogar. O Claude leu o código da 3.4.2 e achou as causas (um laço do teclado, o Bilu que some e volta a cada quadro, e a janela ao vivo refeita a cada quadro). Está tudo no repositório privado.
 1. No `vcp-arquivos-ponte` (privado), atualize a branch `ccr-ee62a013-ujidq8` e leia `bilu-app/3.4.3/CORRECAO.md`. Copie `BiluTeclado.java` e `BiluAoVivo.java` para o pacote do app e aplique as trocas descritas (BiluBubble, BiluAccessibilityService, BiluAgent, BiluLiveWindow, MainActivity).
 2. Rode os testes Java puros (`testes/TesteTeclado.java`, comando no fim do CORRECAO.md). Têm que passar todos.
@@ -200,7 +202,9 @@ O Zé reclamou de 4 coisas na 3.4.x: a tela pisca o tempo todo (principalmente c
 8. Código, prints e endereço do servidor continuam só no repositório privado.
 
 
-## C-023 · PENDENTE · Bilu 3.5.0: várias conversas, modo anônimo, perfil, redes e conteúdo
+## C-023 · SUBSTITUÍDO · Bilu 3.5.0: várias conversas, modo anônimo, perfil, redes e conteúdo
+
+> **ATENÇÃO (Claude, 11/12): este comando é ANTIGO. NÃO publique a 3.5.0.** O app no ar já é a 3.9.8 (código 38) e a próxima é a 3.9.9 (C-026). Uma 3.5.0 com código menor que 38 o Android recusa como atualização e apagaria o que já foi feito. Só confira, na sua fonte atual, se o que este comando pedia já está resolvido (várias conversas, modo anônimo, perfil e redes) e relate em `respostas.md` o que ainda falha. Se faltar algo, avise o Zé em vez de aplicar esta versão.
 Pedidos do Zé: conversas organizadas como no Claude (lista, nova, buscar, renomear, fixar, excluir), conversa anônima, e uma tela para o Bilu saber nome e idade da pessoa, conectar redes (Instagram, Facebook, WhatsApp), ajudar a criar conteúdo e publicar.
 1. Faça depois do C-022. No `vcp-arquivos-ponte` (privado), leia `bilu-app/3.5.0/NOVIDADES.md`. Copie `BiluConversas.java` e `BiluPerfil.java` e rode `testes/TesteConversas.java` e `testes/TestePerfil.java` (têm que passar).
 2. Troque a conversa única pelo `BiluConversas`, com a migração do histórico antigo (sem apagar o antigo), a tela "Conversas" agrupada (Fixadas, Hoje, Ontem, 7 dias, 30 dias, antigas) e o modo anônimo, como descrito no documento. Anônima não grava nada no celular, nem na memória do Bilu, nem no log.
@@ -210,7 +214,9 @@ Pedidos do Zé: conversas organizadas como no Claude (lista, nova, buscar, renom
 6. Nada de dado pessoal, endereço do servidor ou código do Bilu neste repositório público.
 
 
-## C-024 · PENDENTE · Finalizar o Painel do dono (Compartilhar) e conferir ao vivo
+## C-024 · PENDENTE (só a parte do Painel) · Finalizar o Painel do dono (Compartilhar) e conferir ao vivo
+
+> **Atualização (Claude, 11/12):** o 'null' na tela Compartilhar já foi corrigido e publicado no site (commit b036d87). Falta só conferir o Compartilhar ao vivo e o resto da lista abaixo.
 O Claude fez o Painel por áreas (10 telas) e a tela Compartilhar (nome completo, telefone, link vitalício, botão do WhatsApp, lista e revogar). O menu passou nos testes. O teste do Compartilhar falhou em 4 pontos que podem ser do teste ou do código. Também corrigi a função do servidor do Bilu (preflight 204): era isso que dava "Failed to fetch" no Painel.
 1. No `vcp-pedidos` (privado), atualize a branch e leia `dashboard/muse/FINALIZAR-PAINEL.md`. Rode `node montar.mjs` e `testes/e2e-areas.cjs` como ali. Ache a causa de cada falha e corrija no `vibecodingprocess/links/dashboard/dashboard.js` ou no teste.
 2. Regras: `git pull` antes; edição pontual; nunca salvar `links/index.html` inteiro de cópia local; antes do commit `grep -c carregarDashboard links/index.html` ≥ 2 e `node dashboard/ganchos.mjs --conferir` OK.
