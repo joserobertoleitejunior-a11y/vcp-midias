@@ -442,3 +442,24 @@ APK assinado: 16.427.375 bytes, SHA-256 `be476184a8edfd9c32e20d5d575999ef3cf4508
 Depois de atualizar, o Zé abre Menu > Conversas dos apps e toca em Ligar.
 
 Nenhum secret alterado, Anthropic não reconectada, login Google/GitHub não ativado, nenhum outro comando PENDENTE executado (C-009, C-010, C-016, C-022, C-023, C-024 não tocados).
+
+## C-026 · FEITO · Bilu 3.9.9 publicado (o Bilu volta a pensar como IA)
+
+O Zé disse "Publica" e depois "Finaliza oque falta então". A 3.9.9 substitui a 3.9.8 (tudo da 3.9.8 + conserto do bug da resposta fixa da central).
+
+O que foi feito (Muse, 11/12/2026):
+1. APK sem assinatura conferido (`bilu-3.9.9-semassinatura.apk`, 16.416.482 bytes, SHA-256 `d7ecdefdf32e0854db64eb06e95e0d78ca5d84b9d041b52e1ef7effcf0d947ce` — igual ao do LEIA-ME).
+2. APK assinado com o keystore da Muse (`gerenciador-arquivos-agente/android/build/debug.keystore`, alias `androiddebugkey`), sem recompilar. Certificado SHA-256 `9770c61fac6fbc4069158713315819ded96796e68b3085890d4aefc1cb441a7a` — idêntico ao do 3.9.8, então o celular do Zé atualiza sem recusar.
+3. `publicar_399.py` rodado: conferiu chave, conteúdo (igual ao testado, só com a assinatura) e a página; gravou as 40 partes `bilu-399-parte1..40.txt`, o `bilu-versao.json` (3.9.9, código 39) e trocou no `links/index.html` só versão, nome do arquivo, prefixo das partes, tamanho e número de partes. `carregarDashboard` = 2 antes e depois.
+4. Commits na branch `ccr-ee62a013-ujidq8` (repo `vibecodingprocess`), 9 envios no total. Os lotes 1–5 já tinham ido antes (partes 1–25, head `1882b9e2`); a publicação parou no lote 6 porque o cartão de aprovação expirou enquanto o Zé estava fora — nada do lote 6 foi enviado e nada foi repetido. Na retomada:
+   - Lote 6 (partes 26–30): `7f1b94e517e4c4585f4980240abec2885bd41439`
+   - Lote 7 (partes 31–35): `a973efa53f00870e65337ae6621ac312ee8a7977`
+   - Lote 8 (partes 36–40): `f4e13f87d3b26a3ef5a553600c8f4cfc93deb671`
+   - Final (manifesto + `links/index.html`): `c843026d6c973fe1d035d954b076d5cdb62a0342` (head atual)
+5. Propagação verificada no raw: `lumi-arquivos/bilu-versao.json` já serve 3.9.9 (código 39, 40 partes, total 16.427.382 bytes, SHA-256 `3b71ed0bb39bc9e5f25b7d179d70fecaa0dc712351f0bede26dedc0c16f88183`); `links/index.html` com "3.9.9" ×6, zero "3.9.8", `carregarDashboard` = 2; partes 1 e 40 byte-idênticas às locais. GitHub Pages pode levar minutos de cache até o botão 3.9.9 aparecer no celular do Zé.
+
+APK assinado: 16.427.382 bytes, SHA-256 `3b71ed0bb39bc9e5f25b7d179d70fecaa0dc712351f0bede26dedc0c16f88183`.
+
+Depois de atualizar, o Zé testa: "e o meu whatsapp?" — o Bilu deve responder pensando, sem o texto fixo da central. O texto da central só abre quando a pessoa pede de verdade (ex.: "central vcp", "conectar whatsapp oficial", "quero criar meu site").
+
+Nenhum secret alterado, Anthropic não reconectada, login Google/GitHub não ativado, nenhum outro comando PENDENTE executado (C-009, C-010, C-016, C-022, C-023, C-024 não tocados).
