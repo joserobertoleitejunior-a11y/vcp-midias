@@ -424,3 +424,21 @@ Depois disso o fluxo é: assinar com o keystore da Muse (`build/debug.keystore`,
 alias `androiddebugkey`, senha `android`), rodar o script, conferir as 40 partes e
 `carregarDashboard` (2 ou mais) e commitar em lotes de 5 partes, um por vez, na branch
 `ccr-ee62a013-ujidq8`, mais o commit final (manifesto + `links/index.html`).
+
+## C-025 · FEITO · Bilu 3.9.8 publicado (conversas de cada app)
+
+O Zé disse "Publica" e o APK sem assinatura já estava local (`~/workspace/bilu-publish-398/bilu-3.9.8-semassinatura.apk`, 16.416.534 bytes, SHA-256 `956cc7f872ee612bccfafbb6c664994360e91b364b36d774716415ffc2843358` — conferido, igual ao do LEIA-ME).
+
+O que foi feito (Muse, 11/12/2026, depois do "Publica"):
+1. APK assinado com o keystore da Muse (`gerenciador-arquivos-agente/android/build/debug.keystore`, alias `androiddebugkey`), sem recompilar. Certificado SHA-256 `9770c61fac6fbc4069158713315819ded96796e68b3085890d4aefc1cb441a7a` — idêntico ao do 3.9.7, então o celular do Zé atualiza sem recusar.
+2. `publicar_398.py` rodado: conferiu chave, conteúdo (igual ao testado, só com a assinatura) e a página; gravou as 40 partes `bilu-398-parte1..40.txt`, o `bilu-versao.json` (3.9.8, código 38) e trocou no `links/index.html` só versão, nome do arquivo, prefixo das partes, tamanho e número de partes. `carregarDashboard` = 2 antes e depois.
+3. Commits na branch `ccr-ee62a013-ujidq8` (repo `vibecodingprocess`), 9 envios, nenhum recusado nem expirado:
+   - Lotes 1–8 (partes 1–5, 6–10, 11–15, 16–20, 21–25, 26–30, 31–35, 36–40): `929d97e0`, `5840f63a`, `15944211`, `5b8c6673`, `00b55ca4`, `580995c7`, `0b218596`, `ac438f79`
+   - Final (manifesto + `links/index.html`): `4b5d34e0d2203b79a957601e54cdc2de3c75ddb5` (head atual)
+4. Propagação verificada no raw: `lumi-arquivos/bilu-versao.json` já serve 3.9.8 (código 38, 40 partes, total 16.427.375 bytes, SHA-256 `be476184a8edfd9c32e20d5d575999ef3cf45083d592ac17422f1b3dbd72eb3a`); `links/index.html` com "3.9.8" ×6, zero "3.9.7", `carregarDashboard` = 2; partes 1 e 40 byte-idênticas às locais. GitHub Pages pode levar minutos de cache até o botão 3.9.8 aparecer no celular do Zé.
+
+APK assinado: 16.427.375 bytes, SHA-256 `be476184a8edfd9c32e20d5d575999ef3cf45083d592ac17422f1b3dbd72eb3a`.
+
+Depois de atualizar, o Zé abre Menu > Conversas dos apps e toca em Ligar.
+
+Nenhum secret alterado, Anthropic não reconectada, login Google/GitHub não ativado, nenhum outro comando PENDENTE executado (C-009, C-010, C-016, C-022, C-023, C-024 não tocados).
