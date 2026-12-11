@@ -208,3 +208,12 @@ Pedidos do Zé: conversas organizadas como no Claude (lista, nova, buscar, renom
 4. Versão **3.5.0 (versionCode 26)**. Teste no celular com a lista do documento e publique do mesmo jeito.
 5. Em `muse/respostas.md`, seção "C-023": o que ficou pronto, o que testou e o que falhou.
 6. Nada de dado pessoal, endereço do servidor ou código do Bilu neste repositório público.
+
+
+## C-024 · PENDENTE · Finalizar o Painel do dono (Compartilhar) e conferir ao vivo
+O Claude fez o Painel por áreas (10 telas) e a tela Compartilhar (nome completo, telefone, link vitalício, botão do WhatsApp, lista e revogar). O menu passou nos testes. O teste do Compartilhar falhou em 4 pontos que podem ser do teste ou do código. Também corrigi a função do servidor do Bilu (preflight 204): era isso que dava "Failed to fetch" no Painel.
+1. No `vcp-pedidos` (privado), atualize a branch e leia `dashboard/muse/FINALIZAR-PAINEL.md`. Rode `node montar.mjs` e `testes/e2e-areas.cjs` como ali. Ache a causa de cada falha e corrija no `vibecodingprocess/links/dashboard/dashboard.js` ou no teste.
+2. Regras: `git pull` antes; edição pontual; nunca salvar `links/index.html` inteiro de cópia local; antes do commit `grep -c carregarDashboard links/index.html` ≥ 2 e `node dashboard/ganchos.mjs --conferir` OK.
+3. Quando o teste passar tudo, confira o site ao vivo (menu abre, cada área abre separada, Compartilhar aparece, Bilu baixa) e faça commit e push só na branch ccr-ee62a013-ujidq8.
+4. Nunca coloque o código do dono, senha, Pix, telefone ou dado de cliente em repositório. Só o Zé cria o segredo `OWNER_ADMIN_TOKEN` no Supabase.
+5. Depois siga com o C-022 e o C-023. Registre em `muse/respostas.md`, seção "C-024", o que corrigiu e o que ainda falha.
