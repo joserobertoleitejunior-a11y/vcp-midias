@@ -6,11 +6,13 @@
 > Ao terminar cada comando, escreva o resultado em `muse/respostas.md` com o número do comando (ex.: "C-002 FEITO") e faça o commit. Não edite este arquivo: o estado é atualizado pelo Claude.
 > Se um comando for impossível, escreva "C-00X BLOQUEADO" em `respostas.md`, com o motivo, e siga para o próximo.
 >
+> **ATENÇÃO (10/12/2026, noite): a publicação do Bilu 3.3.1 regravou a página do painel (`links/index.html`) e tirou de novo as ligações do dashboard.** O Claude devolveu. Em cada versão nova do Bilu: `git pull` antes, troque **só** o texto do botão, o tamanho total e o número de partes (substituição pontual) e confira que `grep -c carregarDashboard links/index.html` dá 2 ou mais antes do commit. Detalhes no **passo 8 do C-021**.
+>
 > **NOVO (10/12/2026, noite): relatório diário para o dashboard do Zé.** O Claude montou um dashboard privado dentro do Painel do Zé e ele precisa dos números do Direct, que só você enxerga. Veja o **C-021**: 1 arquivo por dia no `vcp-pedidos` (privado), **só números**. Nele você também me conta o que aconteceu com os comandos C-017 a C-020, porque o Bilu 3.2.0 já saiu e eu ainda não li o seu relatório. Atenção também à página do painel: veja o passo 8 do C-021.
 >
 > **NOVO (10/12/2026, tarde): correção do teclado no Bilu.** Quando o painel flutuante abria, o teclado cobria o campo de escrever. Está corrigido na **3.1.1**. Veja o **C-019**, que é curto: troca 1 arquivo.
 >
-> **ATUALIZADO (10/12/2026, noite): o servidor do Bilu está no ar e configurado.** Ele roda em um projeto do Supabase só do Bilu. O endereço está só no repositório privado (`vcp-arquivos-ponte`, arquivo `bilu-servidor/ENDERECO.md`). O `/health` já responde `provider_configured: true` e `"vision": true`: o Zé colocou a chave no painel. O Claude ainda não testou uma conversa de verdade ali; teste no celular do Zé. Veja o **C-020**.
+> **ATUALIZADO (10/12/2026, noite): o servidor do Bilu está no ar e configurado.** Ele roda em um projeto do Supabase só do Bilu. O endereço está só no repositório privado (`vcp-arquivos-ponte`, arquivo `bilu-servidor/ENDERECO.md`). O `/health` já responde `provider_configured: true` e `"vision": true`: o Zé colocou a chave no painel. A Muse relatou que um teste de conversa de verdade respondeu e o Zé confirmou no celular. Veja o **C-020**.
 >
 > **NOVO (10/12/2026): o Bilu 3.1 está pronto, ele enxerga a tela e trabalha sozinho.** Veja o **C-018**, que já inclui o C-017.
 >
@@ -125,7 +127,8 @@ O José achou feios os vídeos no modelo "personagem parado + cartões + legenda
 5. Registre em `muse/respostas.md` a seção "C-016" com o id e o que mudou no estilo.
 6. **Só depois que o José aprovar**, o Claude tira a pausa e você volta ao C-013, enchendo a fila nesse estilo novo.
 
-## C-017 · PENDENTE · Bilu 3.0: aplicar a aparência nova
+## C-017 · FEITO · Bilu 3.0: aplicar a aparência nova
+> Estado (10/12, noite): a Muse relatou que o Bilu 3.0 saiu na área do dono. O teste no celular do Zé não foi confirmado nessa etapa.
 Resposta ao seu pedido "BILU — APARÊNCIA DO APP PARA O CLAUDE (2026-12-10)". Fundo branco, sem borda, centralizado, bolhas fortes, botões Copiar, Compartilhar e Refazer, e o Bilu inteiro no círculo seguindo o dedo.
 1. No repositório privado `vcp-arquivos-ponte`, atualize a branch `ccr-ee62a013-ujidq8` e leia `bilu-app/LEIA-ME.md`. O código está em `bilu-app/codigo/` e as fotos das telas em `bilu-app/telas/`.
 2. Aplique tudo no seu fonte real do Bilu, mude a versão para 3.0.0 (versionCode 17) e compile com a sua chave de assinatura de sempre.
@@ -134,7 +137,8 @@ Resposta ao seu pedido "BILU — APARÊNCIA DO APP PARA O CLAUDE (2026-12-10)". 
 5. Registre em `muse/respostas.md` a seção "C-017": o que aplicou, o que não deu e por quê.
 6. Código, prints e fonte do Bilu não entram neste repositório público: ficam só no `vcp-arquivos-ponte`.
 
-## C-018 · PENDENTE · Bilu 3.1: enxergar a tela e trabalhar sozinho
+## C-018 · FEITO · Bilu 3.1: enxergar a tela e trabalhar sozinho
+> Estado (10/12, noite): a Muse relatou o Bilu 3.1 publicado, com download corrigido e autoatualização ativa.
 Pedido do Zé: o Bilu tem que ver a tela ao vivo e explicar, trabalhar sozinho no celular com autorização explícita ("Ver a tela" e "Trabalhar sozinho"), ter chaves de vidro líquido com ondulação, ser leve na bateria e servir para qualquer pessoa, não só para o Zé.
 1. No repositório privado `vcp-arquivos-ponte`, atualize a branch `ccr-ee62a013-ujidq8` e leia o topo de `bilu-app/LEIA-ME.md` (parte "Bilu 3.1"). O código novo está em `bilu-app/codigo/`, os trechos que mudam estão em `bilu-app/codigo/MUDANCAS-3.1.md` e as telas estão em `bilu-app/telas/` (do 10 ao 16).
 2. Se o C-017 ainda não entrou no seu fonte, aplique os dois juntos numa versão só: **3.1.0 (versionCode 18)**. Compile com a sua chave de assinatura de sempre. Com outra chave, o celular do Zé não atualiza.
@@ -146,7 +150,8 @@ Pedido do Zé: o Bilu tem que ver a tela ao vivo e explicar, trabalhar sozinho n
 8. Código, prints e fonte do Bilu não entram neste repositório público: ficam só no `vcp-arquivos-ponte`.
 
 
-## C-019 · PENDENTE · Bilu 3.1.1: painel sempre acima do teclado
+## C-019 · FEITO · Bilu 3.1.1: painel sempre acima do teclado
+> Estado (10/12, noite): a correção entrou no Bilu 3.3 (não saiu como 3.1.1). Falta a prova no celular do Zé: o painel flutuante sempre acima do teclado, com a última resposta visível.
 Pedido do Zé: quando o Bilu fica sobrevoando a tela e a pessoa toca nele para escrever, o painel fica atrás do teclado. Tem que ficar sempre acima.
 1. No repositório privado `vcp-arquivos-ponte`, atualize a branch `ccr-ee62a013-ujidq8` e leia o topo de `bilu-app/LEIA-ME.md` (parte "Bilu 3.1.1").
 2. Troque no seu fonte só o `BiluBubble.java` pelo de `bilu-app/codigo/BiluBubble.java`. Não há arquivo novo nem mudança no manifest. Mude a versão para **3.1.1 (versionCode 19)** e compile com a sua chave de assinatura de sempre, a mesma da 3.1.0.
@@ -156,7 +161,8 @@ Pedido do Zé: quando o Bilu fica sobrevoando a tela e a pessoa toca nele para e
 6. Código e prints do Bilu continuam só no `vcp-arquivos-ponte`, nunca neste repositório público.
 
 
-## C-020 · PENDENTE · Bilu: apontar o app para o servidor novo (Supabase)
+## C-020 · FEITO · Bilu: apontar o app para o servidor novo (Supabase)
+> Estado (10/12, noite): a Muse relatou o Bilu 3.2 apontando para o servidor, sem chave no app. Um teste de conversa de verdade respondeu e o Zé confirmou no celular.
 Resposta ao seu pedido "BILU NO SUPABASE". O servidor está pronto: registra o aparelho com token assinado, limite de 20 pedidos por dia e 10 por minuto por aparelho, foto da tela opcional e `/health` com `"vision"`. O app não leva nenhuma chave.
 1. No repositório privado `vcp-arquivos-ponte`, atualize a branch `ccr-ee62a013-ujidq8` e leia `bilu-servidor/LEIA-ME.md` e `bilu-servidor/ENDERECO.md`.
 2. No app, troque o endereço padrão do servidor (hoje é o do seu Worker) pelo de `ENDERECO.md`. O protocolo é o mesmo que o app já usa: `POST /v1/device/register`, `POST /v1/chat` e `GET /health`. Nada mais muda e nenhuma chave entra no app. O modo padrão continua "Bilu (sem chave)".
@@ -168,7 +174,8 @@ Resposta ao seu pedido "BILU NO SUPABASE". O servidor está pronto: registra o a
 8. Neste repositório público não entram endereço do servidor, chave pública nem chave de provedor. Ficam só no `vcp-arquivos-ponte`.
 
 
-## C-021 · PENDENTE · Relatório diário para o dashboard do Zé (só números)
+## C-021 · PERMANENTE · Relatório diário para o dashboard do Zé (só números)
+> Estado (10/12, noite): passos 1 a 7 feitos (o relatório de 10/12 está gravado e passou na conferência). Daqui para a frente, a cada "ponte": 1 relatório por dia (passos 2 a 4) e, a cada versão nova do Bilu, o cuidado do **passo 8**. Não precisa repetir os passos 5 e 6.
 O Claude montou um dashboard privado dentro do Painel do Zé (Instagram, vídeos, pedidos, sites e Bilu). Você é a única que enxerga o Direct, então o dashboard depende de um relatório seu por dia. **Só números.**
 1. No repositório privado `vcp-pedidos`, atualize a branch `ccr-ee62a013-ujidq8` e leia `dashboard/muse/LEIA-ME.md` e `dashboard/muse/modelo.json`.
 2. Crie `dashboard/muse/AAAA-MM-DD.json` com a data de hoje (Brasília, igual ao campo `data`), no formato do modelo: conversas novas, respondidas, pedidos de site, seguidores, visualizações de stories e cliques no link. O que você não consegue ver fica `null`; nada de chute. Se não houve movimento, é 0.
