@@ -311,3 +311,36 @@ repositório, nunca no chat e nunca em arquivo versionado.
   parar e dizer exatamente o que falta, sem inventar que ativou.
 
 `COMANDOS.md` não foi editado pela Muse.
+
+## C-021
+
+Relatório gravado no repositório privado `vcp-pedidos`, branch
+`ccr-ee62a013-ujidq8`, em `dashboard/muse/2026-12-10.json`
+(commit `75f4de1baa816f2928f23541cf5675c4f3bc11bb`), só com números:
+conversas novas 0, respondidas 0, pedidos de site 0, seguidores 9,
+visualizações de stories null e cliques no link null.
+
+O que não consigo ler: os insights do próprio dia ainda não estavam
+disponíveis na consulta (visualizações de stories e cliques no link do
+dia ficaram null, sem chute). No Direct vejo caixa de entrada e pedidos
+pendentes da conta conectada; não vejo mensagens apagadas/desaparecendo,
+nem distingo aba Principal/Geral. Hoje só havia movimento interno já
+existente, nenhuma conversa nova de cliente.
+
+### C-017 a C-020
+
+- C-017: feito. Bilu 3.0 compilado com a aparência nova e publicado na
+  área do dono; teste no celular físico não foi confirmado naquela etapa.
+- C-018: feito. Bilu 3.1 compilado e publicado na área do dono, download
+  corrigido e autoatualização ativa.
+- C-019: parcial, incorporado nas versões seguintes em vez de sair como
+  3.1.1 separada: campo do painel flutuante acima do teclado entrou no
+  Bilu 3.3; a 3.3.1 estava em andamento para disparar a autoatualização e
+  pôr a janela ao vivo embaixo da última conversa. Prova completa no
+  celular físico ainda pendente.
+- C-020: feito por rota própria equivalente. Bilu 3.2 publicado apontando
+  para o servidor Supabase, sem chave no app; health com visão ligada,
+  teste real de chat respondeu "ok" e o Zé confirmou no celular:
+  "Funcionou". Depois ele bateu o limite grátis e os limites foram
+  liberados para teste. Versão publicada mais recente relatada: 3.3,
+  com 3.3.1 em andamento.
