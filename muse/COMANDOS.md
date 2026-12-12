@@ -345,7 +345,7 @@ Regras de sempre: não mude o Atendimento 3.9.3; nada de foto, print de conversa
 dado de cliente em repositório público.
 
 
-## C-029 · PENDENTE · Bilu 3.9.12: sem flutuante + atende sozinho + tela "Apps que o Bilu atende"
+## C-029 · SUBSTITUÍDO pelo C-030 (não publique a 3.9.12) · Bilu 3.9.12: sem flutuante + atende sozinho + tela "Apps que o Bilu atende"
 
 > O Zé AUTORIZOU a publicação (12/12/2026), sem precisar de um "Publica" a cada vez. Pode assinar e publicar assim que ler isto.
 
@@ -373,3 +373,16 @@ navegação na tela (fica fora do ar nesta versão, de propósito).
 Depois de publicar, me diga o que testou no celular: sumiu o balão flutuante? o Bilu respondeu sozinho uma
 mensagem de teste, sem você clicar? e uma conversa marcada como "Não atender" ficou em silêncio?
 
+
+## C-030 · PENDENTE · Publicar o Bilu 3.9.13 (substitui a 3.9.12)
+
+> O Zé AUTORIZOU publicar sem pedir de novo (12/12/2026). Não publique a 3.9.12: a 3.9.13 contém tudo dela.
+
+1. `git pull` no vcp-arquivos-ponte e no vibecodingprocess (branch ccr-ee62a013-ujidq8).
+2. Leia `bilu-app/3.9.13/LEIA-ME.md` (vcp-arquivos-ponte).
+3. Assine `bilu-3.9.13-semassinatura.apk` com a SUA chave (a mesma da 3.9.7), sem recompilar, e rode `publicar_3913.py` como no LEIA-ME. Se parar, não force: cole o erro.
+4. Commit/push só do que o script mostrar. Confira `grep -c carregarDashboard links/index.html` ≥ 2.
+5. Registre em muse/respostas.md: commit, tamanho, SHA-256. Depois aplique na SUA fonte Java a mudança de `bilu-app/3.9.13/codigo/BiluQuemAtende.java` (guiadoOk sempre true, sem aviso de primeiro uso).
+6. Servidor da ponte já no ar: função `bilu-ponte` (chave API + fila de pedidos Bilu→Muse/Claude), testada. NÃO republique nem mexa nela; o app que a usa vem na 3.9.14.
+
+Você pode: commit/push só na branch ccr-ee62a013-ujidq8. Você não pode: chave diferente, recompilar o APK testado, mexer no servidor, pôr foto/print/telefone/senha/Pix em repositório público.
