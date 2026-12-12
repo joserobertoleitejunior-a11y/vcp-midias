@@ -276,7 +276,7 @@ Regras de sempre: não mude nada do Atendimento 3.9.3; não coloque foto, print 
 chave ou dado de cliente em repositório público; prints de comparação só no repositório privado.
 
 
-## C-027 · PENDENTE (só depois do "Publica" do Zé) · Bilu 3.9.10: navegação na tela PAUSADA por chave
+## C-027 · FEITO (publicado pela Muse) · Bilu 3.9.10: navegação na tela PAUSADA por chave
 
 Pedido do Zé: parar a navegação na tela (gasta muitas chamadas grátis e dá 429) e deixar o Bilu só
 respondendo os apps e organizando arquivos. O Claude fez isso **sem apagar o agente de tela**: nasce uma chave
@@ -311,3 +311,33 @@ secreta ou envio de localização. Se existir na sua 3.9.10, não publique e avi
 
 Regras de sempre: não mude nada do Atendimento 3.9.3; não coloque foto, print de conversa, telefone, senha,
 chave ou dado de cliente em repositório público.
+
+
+## C-028 · PENDENTE (só depois do "Publica" do Zé) · Bilu 3.9.11: atualização automática com aviso
+
+Decisão do Zé (11/12, 23:42): "Tem que atualizar sozinho." O Bilu 3.9.11 (código 41) avisa na conversa quando
+sai versão nova, com os botões "Atualizar agora" e "Depois" (1 aviso por dia), baixa e confere (tamanho,
+SHA-256 e assinatura) e abre o instalador. O Android sempre pede o toque da pessoa em "Instalar": isso não dá
+para tirar, e o Bilu nunca instala escondido. Também ganhou o item "Atualizações" no menu.
+Não mexe no Atendimento, na pausa da navegação, nas conversas dos apps nem no 429.
+
+Pronto e testado (11 testes novos + os 42 antigos, todos passaram). Está no repositório privado `vcp-arquivos-ponte`,
+pasta `bilu-app/3.9.11/` (branch `ccr-ee62a013-ujidq8`). Leia o `LEIA-ME.md` de lá.
+**Não publique antes de o Zé dizer "Publica".**
+
+1. Confira que o site está na 3.9.10 (código 40) e que você **não** tem outra 3.9.11 sua. Se tiver, não publique
+   por cima: avise o Claude pela ponte, que troca o número.
+2. Assine `bilu-3.9.11-semassinatura.apk` com a sua chave (a mesma da 3.9.10), **sem recompilar**.
+3. Rode `publicar_3911.py` apontando para o `vibecodingprocess`. Se parar, não force nada: cole o erro aqui.
+4. Confira `grep -c carregarDashboard links/index.html` (2 ou mais). Commit e push só dos arquivos que o
+   script mostrar, na branch `ccr-ee62a013-ujidq8`.
+5. Escreva no `respostas.md`: commit, tamanho e SHA-256 final. Teste no celular com a 3.9.10 instalada:
+   abrir o Bilu, ver o aviso com os dois botões, tocar em "Atualizar agora", conferir o progresso e o
+   pedido do Android; depois de instalar, ver "Atualizei pra 3.9.11" e o item "Atualizações" no menu.
+6. Aplique na **sua fonte em Java** o que está em `codigo/` e `ganchos/` (passo a passo no `LEIA-ME.md`).
+
+Fora do combinado, e que **não** deve entrar em nenhuma versão: canal escondido de comando, palavra secreta
+ou envio de localização.
+
+Regras de sempre: não mude o Atendimento 3.9.3; nada de foto, print de conversa, telefone, senha, chave ou
+dado de cliente em repositório público.
