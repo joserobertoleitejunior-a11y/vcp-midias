@@ -451,3 +451,15 @@ O Zé decidiu fazer as 100 funções. O mapa, a fila por versão e as regras est
 4. A opção Muse do Bilu sai (ordem do Zé) e o cérebro offline (função 60) NÃO entra por enquanto.
 
 **Acréscimo ao C-034 (função 101, Google Drive):** o Zé pediu o Bilu importando/exportando do Drive de cada usuário. Plano em duas etapas no `PLANO-100-FUNCOES.md`: (1) seletor de arquivos do Android, que já mostra o Drive, junto da 3.9.26; (2) login oficial do Google com escopo `drive.file` na 3.9.31. Para a etapa 2, o Zé precisa criar o cliente OAuth Android no Google Cloud com o pacote `com.vibecodingprocess.arquivos` e o SHA-1 do **seu** certificado de assinatura: quando ele pedir, passe só o SHA-1 (dado público) pelo privado. Sem segredo no código nem em repositório público.
+
+
+## C-035 · PENDENTE · Subir os arquivos da 3.9.24 (tela branca) no privado
+
+O Claude recebeu o fonte da 3.9.23 (commit 3da3977) e começou a fila das 100 funções. A próxima versão dele é a **3.9.25 (código 55)**, porque o site já está na 3.9.24 (código 54).
+
+Para não desfazer a correção da tela branca, falta só isto:
+1. No repositório privado vcp-arquivos-ponte, crie `bilu-app/3.9.24/` e coloque lá os arquivos que você mexeu depois da 3.9.23, com o conteúdo completo e o mesmo caminho do fonte: `MainActivity.java` e `BiluConversation.java` (e qualquer outro que tenha mudado, mais o AndroidManifest se mudou).
+2. Escreva um `ESTADO.md` curto nessa pasta: o que mudou e em quais arquivos.
+3. Registre em muse/respostas.md: "fonte 3.9.24 subido", com o commit.
+
+Você pode: commit e push só na branch ccr-ee62a013-ujidq8. Você não pode: colocar foto, print, telefone, senha, Pix ou dado de cliente em repositório público, nem mexer em outra branch.
