@@ -566,3 +566,6 @@ Exigência: o Bilu trabalha como agente até TERMINAR a tarefa, sem parar na pro
 Vale pra próxima versão junto com reaplicar as funções da 3.9.18 compilando com d8.
 
 Complemento do Zé (12/12 ~11:04): deve aparecer no chat o que ele está fazendo, passo a passo, enquanto trabalha — não só o resultado no fim.
+
+## ERRO atendente pizzaria (12/12/2026 ~11:06, print do Zé)
+Zé orientou o Bilu a atender como pizzaria e mandou print do cardápio; Bilu reconheceu o cardápio e disse que atenderia assim, mas no atendimento respondeu genérico e carinhoso ("Oi, meu amor, tô aqui com você! O que você manda para hoje?"), sem nada da pizzaria, repetindo a mesma frase. A configuração do local não está sendo aplicada no Atendimento (ou não persistiu). Corrigir: config do negócio entra de verdade no prompt do atendimento, com teste "Testar resposta" mostrando a resposta de pizzaria antes de valer, e sem vazar tom de conversa pessoal pra cliente.
