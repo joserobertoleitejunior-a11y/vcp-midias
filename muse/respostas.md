@@ -522,3 +522,12 @@ Publicação autorizada pelo Zé (12/12/2026, registrada no C-029 e confirmada p
 - Teste no celular pendente com o Zé: sumiu o balão? respondeu sozinho sem clique? conversa "Não atender" ficou em silêncio?
 - 3.9.13 (chave API no chat compatível com Muse/GPT/Claude, Bilu conversando com Muse e Claude pela fila, comando WhatsApp enxuto, lista de conversas com botão ligado por padrão sem primeiro uso guiado): Claude começou pelo servidor e parou sem crédito; pasta bilu-app/3.9.13 ainda não existe no privado. Aguardando ele voltar ou decisão do Zé.
 - Nenhum outro comando PENDENTE executado.
+
+## Bilu-ponte no servidor (12/12/2026 ~01:52 -03, a pedido do Zé)
+
+Zé pediu pra Muse finalizar sem esperar o Claude o que desse pelo servidor. Achado: as tabelas bilu_api_keys/bilu_muse_pedidos e uma função bilu-ponte já existiam (criadas pelo Claude ~1h antes, schema em português: escopo/criada_em/expira_em/revogada/ultimo_uso; alvo/estado='esperando'/arquivos/criado_em/respondido_em).
+
+O que a Muse fez: escreveu a bilu-ponte adaptada EXATAMENTE a esse schema (não criou tabela nova, não alterou schema), testes 54/54, deploy por cima da função existente (544 linhas, Verify JWT desligado). Rotas: GET /health; POST /v1/bridge/key (aparelho, chave bilu_+43 mostrada uma vez, só hash, 30d, máx 5 ativas); GET /v1/bridge/keys (id público = prefixo 12 do hash); POST /v1/bridge/revoke; GET /v1/ponte/status (chave API ou dono); POST /v1/muse/pedido (alvo muse/claude/bilu, arquivos opcional); GET /v1/muse/pedidos (?estado=esperando padrão, pendente=sinônimo); POST /v1/muse/resposta; POST /v1/muse/cancelar. Auth de aparelho = mesmo token v1 HMAC da bilu-chat. Testado ao vivo: health ok, chave inválida 401, sem auth 401, bilu-chat intacta.
+Código-fonte: repo vibecodingprocess, bilu-ponte-index.ts (commit 40131046) e local bilu-servidor/supabase/functions/bilu-ponte/.
+
+Falta no app (3.9.13): chat entender "cria chave api" e chamar /v1/bridge/key mostrando uma vez com copiar; tela de chaves; botão "Pedir pra Muse" + tela de pedidos; lista de conversas com botão ligado sem primeiro uso guiado; tempo humano ("respondendo..." + mínimo 1s); tela "Como o Bilu responde" editável; comandos diretos sem navegar (despertador, YouTube, WhatsApp conversa, ligação, SMS, mapa, calendário). Backup de todas as entregas feito pela Muse (73 arquivos) + pedido do Zé: subir fonte completa + ESTADO.md em toda versão.
