@@ -463,3 +463,17 @@ APK assinado: 16.427.382 bytes, SHA-256 `3b71ed0bb39bc9e5f25b7d179d70fecaa0dc712
 Depois de atualizar, o Zé testa: "e o meu whatsapp?" — o Bilu deve responder pensando, sem o texto fixo da central. O texto da central só abre quando a pessoa pede de verdade (ex.: "central vcp", "conectar whatsapp oficial", "quero criar meu site").
 
 Nenhum secret alterado, Anthropic não reconectada, login Google/GitHub não ativado, nenhum outro comando PENDENTE executado (C-009, C-010, C-016, C-022, C-023, C-024 não tocados).
+
+## C-027 · FEITO · Bilu 3.9.10 publicado (navegação na tela pausada por chave)
+
+O Zé disse "Pública ponte" em 2026-12-11 23:36 (-03). Publicado o Bilu 3.9.10 (versionCode 40), sem recompilar, assinado com a mesma chave da 3.9.9 (certificado 9770c61f…441a7a).
+
+- APK sem assinatura conferido: 16.417.514 bytes, SHA-256 `153361b1ce8a68c76a537c031dd64b9055f59128482b6486547924009a9edfac` (igual ao SHA_TESTADO do publicar_3910.py).
+- APK assinado: 16.427.380 bytes, SHA-256 `490da897c8b6074c6cabb0e055ec0c0df37da8b6cf1cc6c7be5d1d9298909510`.
+- `publicar_3910.py` rodou OK (certificado igual ao da 3.9.7, página estava na 3.9.9, `carregarDashboard` = 2).
+- 9 envios aprovados sem recusa (lotes de 5 partes + manifesto/página), head `ca3b1071408ba7800c907965bb02ac7a9c29f365`, repo `vibecodingprocess`, branch `ccr-ee62a013-ujidq8`.
+- Propagação verificada no raw: manifesto 3.9.10/código 40/40 partes/total 16427380/SHA igual; `links/index.html` com "3.9.10" ×6, zero "3.9.9", `carregarDashboard` = 2; partes 1 e 40 byte-idênticas. GitHub Pages pode levar minutos de cache no celular.
+- Servidor (autorizado pelo Zé): cérebro em cache não responde mais no chat do `bilu-chat` (atendimento e organização vão direto pro Gemini), limite por minuto do dono liberado (30/min, teto diário mantido), Anthropic não reconectada, nenhum dado de cliente guardado. Deploy cirúrgico sobre a função viva (CORS preservado), 41/41 testes, /health ok.
+- Versão offline + senha remota: não entrou (o Claude sinalizou no C-027); fica pra decisão do Zé, sem misturar com esta 3.9.10.
+- Teste no celular pendente com o Zé: chave desligada, pedir "abre o WhatsApp" não deve mexer na tela nem abrir Acessibilidade; Atendimento e arquivos funcionando.
+- Nenhum outro comando PENDENTE executado (C-009, C-010, C-016, C-022, C-023, C-024 não tocados).
