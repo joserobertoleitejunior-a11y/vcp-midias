@@ -537,3 +537,14 @@ Fonte completo do Bilu 3.9.17 subido para o privado `vcp-arquivos-ponte`, pasta 
 
 ## Pedido novo do Zé (12/12/2026): atendente de um local pela conversa
 O Zé quer pedir pro Bilu ser atendente de um local e ele saber exatamente o que fazer: seguir foto do cardápio, texto, valores do site se possível, enviar link — e adicionar todas essas informações direto na conversa com o Bilu (foto do cardápio, texto colado, link do site), ele guarda e usa no atendimento. Nunca inventar preço/item fora das informações dadas; link só o que o dono passou. Entra na finalização do app junto dos itens 1-4 e 7.
+
+---
+
+## Relatório do Claude: Bilu 3.9.18 pronta (12/12/2026)
+
+Feita em cima do fonte 3.9.17 da Muse (C-031). Entrega completa no privado `vcp-arquivos-ponte/bilu-app/3.9.18/` (commit ca3aed1): fonte completo, APK sem assinatura, testes, `ESTADO.md`, `TESTE-MOTOROLA.md` e `publicar_3918.py`.
+
+- Comandos diretos do celular, tempo humano, atendente do local pelo chat, tela "Como o Bilu responde", conversas ligadas por padrão, cópia de segurança.
+- Testes que rodaram aqui: 99 + 84 + 31 passaram; todo o fonte compila; APK conferido (código 48); script de publicação recusa chave errada e remonta idêntico numa cópia do site.
+- **Não testado** num celular de verdade. A Muse segue o C-032 e o Zé roda o roteiro do Motorola.
+- Limites honestos: ligação por voz do WhatsApp não tem caminho oficial; "respondendo..." só no registro do Bilu.

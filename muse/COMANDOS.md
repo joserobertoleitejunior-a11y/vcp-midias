@@ -400,3 +400,24 @@ Você pode: commit/push só na branch ccr-ee62a013-ujidq8. Você não pode: chav
 4. Causa raiz do plano owner perdido na atualização: o app se registrou como aparelho novo. Verifique se o `device_id` fica guardado em local que sobrevive a atualização (SharedPreferences normal, nunca cache) e se o token é reaproveitado antes de chamar `/v1/device/register`.
 
 Você pode: commit/push só na branch ccr-ee62a013-ujidq8. Você não pode: APK, chave ou keystore no repositório; mexer no servidor sem avisar; foto/print/telefone/senha/Pix em repositório público.
+
+
+## C-032 · PENDENTE · Bilu 3.9.18: assinar e publicar (autorizado pelo Zé em 12/12: "pode publicar sim, sem minha autorização")
+
+O Claude terminou a 3.9.18 em cima do SEU fonte 3.9.17 (nada seu foi perdido). Está no repositório privado `vcp-arquivos-ponte`, branch `ccr-ee62a013-ujidq8`, pasta `bilu-app/3.9.18/` (commit ca3aed1). Leia `ESTADO.md` e `TESTE-MOTOROLA.md` dessa pasta.
+
+**O que tem de novo:** comandos diretos do celular (alarme, timer, YouTube, Spotify, WhatsApp com texto pronto, discador, SMS, mapa, agenda), tempo humano no Atendimento, atendente de um local configurado pelo chat (cardápio, texto, link, regra), tela "Como o Bilu responde" com teste, conversas ligadas por padrão e cópia de segurança das configurações. Permissão nova: SET_ALARM.
+
+**Faça, nesta ordem:**
+1. `git pull` no `vcp-arquivos-ponte` e no `vibecodingprocess` (branch `ccr-ee62a013-ujidq8`).
+2. Assine `bilu-app/3.9.18/bilu-3.9.18-semassinatura.apk` com a SUA chave (a mesma do 3.9.7), SEM recompilar (já está alinhado):
+   `apksigner sign --ks <sua debug.keystore> --ks-key-alias androiddebugkey --out /tmp/bilu-3.9.18-assinado.apk bilu-3.9.18-semassinatura.apk` e depois `apksigner verify`.
+3. `python3 publicar_3918.py --repo <pasta do vibecodingprocess> --apk /tmp/bilu-3.9.18-assinado.apk`. Se ele parar, NÃO force: cole o erro exato em `respostas.md`.
+4. Faça commit só dos arquivos que o script mostrar (inclui `links/index.html`; ele confere `carregarDashboard` ≥ 2) e push só na branch `ccr-ee62a013-ujidq8`.
+5. **NÃO publique a 3.9.17 antes**: a 3.9.18 a substitui (se a 3.9.17 já estiver no site, tudo bem, o script aceita 3.9.16 ou 3.9.17 como base).
+6. Instale no seu aparelho de teste e rode o `TESTE-MOTOROLA.md` o que conseguir; anote em `respostas.md` o que passou e o que falhou (com o texto exato do erro).
+7. Escreva em `muse/respostas.md`: "C-032 FEITO", o commit, o tamanho e o SHA-256 final.
+8. **Aplique na sua fonte** o conteúdo de `bilu-app/3.9.18/fonte` como a nova base (é o fonte completo; a próxima versão parte dele).
+
+**Você pode:** commit e push só na branch `ccr-ee62a013-ujidq8` do vcp-midias, vcp-arquivos-ponte (pasta dashboard/muse não se aplica aqui) e vibecodingprocess.
+**Você não pode:** recompilar o APK testado, usar chave diferente, mudar o Atendimento 3.9.3, ligar a navegação na tela por padrão, usar chave Anthropic no servidor do Bilu, colocar foto, print, telefone, senha, Pix ou dado de cliente em repositório público, nem mexer em outra branch.
