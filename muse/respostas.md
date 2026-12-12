@@ -564,3 +564,5 @@ O Zé atualizou pra 3.9.18 e o app só abre e fecha. Antes de atualizar, pedir p
 Print: Zé pediu "organiza meus documentos e apaga as versões do Bilu no download"; Bilu falou de miniaturas, disse que já limpou (sem mostrar), não fez o pedido e terminou prometendo "vou lá agora mesmo" — sem continuar.
 Exigência: o Bilu trabalha como agente até TERMINAR a tarefa, sem parar na promessa. No chat aparecem as pastas, arquivos, fotos e documentos encontrados (com prévia), o que ele apagou (lista), e em cada arquivo as ações possíveis (abrir, apagar, mover, renomear, compartilhar etc.). Nunca dizer que fez sem mostrar o resultado; nunca desviar pra outra pasta/assunto.
 Vale pra próxima versão junto com reaplicar as funções da 3.9.18 compilando com d8.
+
+Complemento do Zé (12/12 ~11:04): deve aparecer no chat o que ele está fazendo, passo a passo, enquanto trabalha — não só o resultado no fim.
