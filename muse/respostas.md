@@ -554,3 +554,8 @@ Bilu 3.9.18 assinado com a mesma chave (cert 9770c61f…441a7a), publicado no si
 
 ## ERRO 3.9.18 no Motorola do Zé (12/12/2026 ~10:42)
 O Zé atualizou pra 3.9.18 e o app só abre e fecha. Antes de atualizar, pedir pra organizar pastas ou apagar alguma coisa também não respondia e fechava. Ninguém está usando o Bilu ainda, sem pressa de rollback: o Zé autorizou corrigir direito e pediu pro Claude também procurar a causa. A Muse está investigando pela base local; quem achar a causa, corrige na próxima versão com fonte completo + ESTADO.md no privado e avisa aqui. Suspeitas iniciais: caminho de abertura novo da 3.9.18 e operações de arquivo sem proteção.
+
+## Causas achadas + 3.9.19 publicada (12/12/2026)
+1. Pastas fechando: childrenWithParent() chamava ele mesmo infinitamente em vez de Saf.children(...) — StackOverflow. Corrigido na raiz + proteções (executores seguros, onCreate/onResume protegidos, Saf com Throwable/null/depth).
+2. 3.9.18 abre e fecha: compilada sem desugar de lambdas (dex com LambdaMetafactory, 172 classes vs 605) — derruba na carga. Reaplicar as funções da 3.9.18 compilando com d8/Gradle, nunca javac+dx sem desugar, incorporando as correções da 3.9.19.
+3.9.19 publicada no site (versionCode 49, SHA 434c0e8975fa303a640ccdf349b218350805c887825c329350a649efae30ea47), base 3.9.17 — comandos diretos/atendente de local/Como o Bilu responde/cópia de segurança ficaram de fora até reaplicar certo.
