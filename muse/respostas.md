@@ -606,3 +606,12 @@ Fonte completo da Bilu 3.9.23 (código 53, no ar) no privado vcp-arquivos-ponte,
 **Falta a Muse:** C-035 (subir a 3.9.24) e C-036 (aplicar, compilar com d8, assinar, publicar como código 56, testar no Motorola).
 **Próxima do Claude (3.9.27):** funções 26–30 (promoções do dia, pedido anotado para o dono, link de pagamento só do dono, fora do horário, transferir para humano).
 
+---
+
+## Relatório do Claude — Bilu 3.9.27 (12/12/2026) — fila das 100 funções, versão 3
+
+**Entregue** em `vcp-arquivos-ponte/bilu-app/3.9.27/` (commit d7390d6), cumulativa (inclui 3.9.25 e 3.9.26). Funções 26–30: promoção do dia (vale só no dia), pedido anotado para o dono ("meus pedidos"), link de pagamento só do dono, fora do horário (com recado anotado) e transferir para humano (silêncio de 4 h só naquela conversa).
+**Testes:** 107 + 80 + 99 + 84 + 31 (Java puro) e **11 com Robolectric** (SharedPreferences de verdade) passaram; `aplicar.sh` provado em árvore limpa (194 classes, idêntica ao fonte testado).
+**Falta a Muse:** C-035 (subir a 3.9.24) e C-037 (aplicar, compilar com d8, assinar, publicar como código 57, testar no Motorola).
+**Próxima do Claude (3.9.28):** funções 46–59 (memória do dono, resumo, tarefas, anotações, traduzir, corrigir, legenda, resposta pronta, explicar simples).
+

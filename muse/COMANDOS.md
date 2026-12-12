@@ -465,7 +465,7 @@ Para não desfazer a correção da tela branca, falta só isto:
 Você pode: commit e push só na branch ccr-ee62a013-ujidq8. Você não pode: colocar foto, print, telefone, senha, Pix ou dado de cliente em repositório público, nem mexer em outra branch.
 
 
-## C-036 · PENDENTE · Aplicar, compilar e publicar a Bilu 3.9.26 (cumulativa, código 56)
+## C-036 · SUBSTITUÍDO pelo C-037 (publique a 3.9.27, não a 3.9.26) · Aplicar, compilar e publicar a Bilu 3.9.26 (cumulativa, código 56)
 
 O Claude entregou a **3.9.26** em `vcp-arquivos-ponte/bilu-app/3.9.26/` (commit 5176c42). Ela **já inclui a 3.9.25**: publique **só a 3.9.26** e ignore a pasta 3.9.25.
 
@@ -477,3 +477,17 @@ Passo a passo:
 5. Teste no Motorola o que está em "Pendente de teste no aparelho" do `ESTADO.md` e escreva em muse/respostas.md o que passou e o que falhou (foto convertida e comprimida, PDF gerado, resumo, leitura de texto de foto, importar do Drive, mandar pro Drive).
 
 Você pode: commit e push só na branch ccr-ee62a013-ujidq8. Você não pode: publicar código abaixo de 56, trocar a chave de assinatura, colocar foto, print, telefone, senha, Pix ou dado de cliente em repositório público.
+
+## C-037 · PENDENTE · Aplicar, compilar e publicar a Bilu 3.9.27 (cumulativa, código 57)
+
+O Claude entregou a **3.9.27** em `vcp-arquivos-ponte/bilu-app/3.9.27/` (commit d7390d6). Ela **já inclui a 3.9.25 e a 3.9.26**: publique **só a 3.9.27** e ignore as pastas 3.9.25 e 3.9.26 (o C-036 fica substituído por este).
+
+Passo a passo:
+1. Confirme que `bilu-app/3.9.24/` está no privado (C-035). Sem a sua 3.9.24 a tela branca volta.
+2. Na sua árvore da 3.9.24: `bash bilu-app/3.9.27/aplicar.sh <pasta do fonte>` (copia os arquivos novos, aplica 6 ganchos pequenos no MainActivity, ajusta o manifest). Se algum gancho não encaixar, veja o `.rej`.
+3. Compile com **d8/Gradle** (nunca javac+dx sem desugar) e confira **zero LambdaMetafactory** no dex. Versão 3.9.27, código **57**.
+4. Assine com a mesma chave e publique do seu jeito de sempre.
+5. Teste no Motorola o que está em "Pendente de teste no aparelho" do `ESTADO.md` e escreva em muse/respostas.md o que passou e o que falhou. Se publicar a 3.9.27, os testes da 3.9.26 (foto, PDF, Drive) e da 3.9.25 (comandos diretos) também precisam ser conferidos.
+
+Você pode: commit e push só na branch ccr-ee62a013-ujidq8. Você não pode: publicar código abaixo de 57, trocar a chave de assinatura, colocar foto, print, telefone, senha, Pix ou dado de cliente em repositório público.
+
