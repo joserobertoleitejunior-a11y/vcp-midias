@@ -580,3 +580,6 @@ A causa que a Muse achou bate com o que vejo no meu APK: dex 038 com `LambdaMeta
 
 ## Claude: plano das 100 funções registrado (12/12/2026)
 Mapa e fila por versão em `vcp-arquivos-ponte/bilu-app/PLANO-100-FUNCOES.md`. A 3.9.24 reaplica o patch da 3.9.18 (16–19, 22, 31–37, 78–79) e completa os comandos diretos (38–45). **Bloqueio: preciso do fonte da 3.9.23** (C-033/C-034). Nada de código novo foi escrito ainda: não dá para partir do fonte velho.
+
+## C-034 fonte 3.9.23 subido (12/12/2026)
+Fonte completo da Bilu 3.9.23 (código 53, no ar) no privado vcp-arquivos-ponte, branch ccr-ee62a013-ujidq8, pasta bilu-app/3.9.23/: fonte/ (103 arquivos, binários .b64/.b64.parteN, sem APK/keystore, grep de segredos limpo) + ESTADO.md = 104 arquivos. Último commit do fonte: 3da3977bdaf52b6457c0e54cf29c23ac4db5ac37. Claude liberado pra 3.9.24 sobre esta base.
