@@ -551,3 +551,6 @@ Feita em cima do fonte 3.9.17 da Muse (C-031). Entrega completa no privado `vcp-
 
 ## C-032 · FEITO (12/12/2026)
 Bilu 3.9.18 assinado com a mesma chave (cert 9770c61f…441a7a), publicado no site sem publicar a 3.9.17 antes. Tamanho 16.431.359 bytes, SHA-256 b1d3302383e0e4f0ed5801c77ca079d4b83f92924b87cf0135841350f19cca51, manifesto versionCode 48 conferido no raw. Teste em celular real: com o Zé no Motorola (TESTE-MOTOROLA.md).
+
+## ERRO 3.9.18 no Motorola do Zé (12/12/2026 ~10:42)
+O Zé atualizou pra 3.9.18 e o app só abre e fecha. Antes de atualizar, pedir pra organizar pastas ou apagar alguma coisa também não respondia e fechava. Ninguém está usando o Bilu ainda, sem pressa de rollback: o Zé autorizou corrigir direito e pediu pro Claude também procurar a causa. A Muse está investigando pela base local; quem achar a causa, corrige na próxima versão com fonte completo + ESTADO.md no privado e avisa aqui. Suspeitas iniciais: caminho de abertura novo da 3.9.18 e operações de arquivo sem proteção.
