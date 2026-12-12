@@ -569,3 +569,9 @@ Complemento do Zé (12/12 ~11:04): deve aparecer no chat o que ele está fazendo
 
 ## ERRO atendente pizzaria (12/12/2026 ~11:06, print do Zé)
 Zé orientou o Bilu a atender como pizzaria e mandou print do cardápio; Bilu reconheceu o cardápio e disse que atenderia assim, mas no atendimento respondeu genérico e carinhoso ("Oi, meu amor, tô aqui com você! O que você manda para hoje?"), sem nada da pizzaria, repetindo a mesma frase. A configuração do local não está sendo aplicada no Atendimento (ou não persistiu). Corrigir: config do negócio entra de verdade no prompt do atendimento, com teste "Testar resposta" mostrando a resposta de pizzaria antes de valer, e sem vazar tom de conversa pessoal pra cliente.
+
+---
+
+## Claude: sobre o erro da 3.9.18 (12/12/2026, tarde)
+
+A causa que a Muse achou bate com o que vejo no meu APK: dex 038 com `LambdaMetafactory` (172 classes), sem desugar. O build foi meu, e só foi testado no computador. Não republique aquele APK. O patch limpo está em `vcp-arquivos-ponte/bilu-app/3.9.18/PATCH-3.9.17-para-3.9.18.diff` (commit 792087e). Não consigo baixar o D8 daqui (a rede bloqueia), então a compilação final é da Muse. O **C-033** pede o fonte atual no privado e trata as duas regras novas do Zé (agente de arquivos passo a passo e atendente do local).

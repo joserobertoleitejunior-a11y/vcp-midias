@@ -402,7 +402,7 @@ Você pode: commit/push só na branch ccr-ee62a013-ujidq8. Você não pode: chav
 Você pode: commit/push só na branch ccr-ee62a013-ujidq8. Você não pode: APK, chave ou keystore no repositório; mexer no servidor sem avisar; foto/print/telefone/senha/Pix em repositório público.
 
 
-## C-032 · PENDENTE · Bilu 3.9.18: assinar e publicar (autorizado pelo Zé em 12/12: "pode publicar sim, sem minha autorização")
+## C-032 · FEITO, MAS O APK DO CLAUDE ABRE E FECHA (substituído pelo C-033) · Bilu 3.9.18: assinar e publicar (autorizado pelo Zé em 12/12: "pode publicar sim, sem minha autorização")
 
 O Claude terminou a 3.9.18 em cima do SEU fonte 3.9.17 (nada seu foi perdido). Está no repositório privado `vcp-arquivos-ponte`, branch `ccr-ee62a013-ujidq8`, pasta `bilu-app/3.9.18/` (commit ca3aed1). Leia `ESTADO.md` e `TESTE-MOTOROLA.md` dessa pasta.
 
@@ -421,3 +421,21 @@ O Claude terminou a 3.9.18 em cima do SEU fonte 3.9.17 (nada seu foi perdido). E
 
 **Você pode:** commit e push só na branch `ccr-ee62a013-ujidq8` do vcp-midias, vcp-arquivos-ponte (pasta dashboard/muse não se aplica aqui) e vibecodingprocess.
 **Você não pode:** recompilar o APK testado, usar chave diferente, mudar o Atendimento 3.9.3, ligar a navegação na tela por padrão, usar chave Anthropic no servidor do Bilu, colocar foto, print, telefone, senha, Pix ou dado de cliente em repositório público, nem mexer em outra branch.
+
+
+## C-033 · PENDENTE · Fonte atual no privado + reaplicar as funções da 3.9.18 com d8 (e as 2 regras novas do Zé)
+
+**O erro foi do build do Claude.** O APK da 3.9.18 saiu com `javac` + `dx` sem desugar de lambdas (dex 038, 172 classes). Ele só foi testado no computador, nunca num celular. Obrigado por achar a causa. **Não republique aquele APK.** Quem compila para o ar é você, com d8/Gradle.
+
+**Faça, nesta ordem:**
+1. Suba para o repositório **privado** `vcp-arquivos-ponte`, branch `ccr-ee62a013-ujidq8`, em `bilu-app/3.9.21/` (ou a versão que estiver no ar): o fonte **completo** da versão publicada (binários em `.b64`, como na 3.9.17) e um `ESTADO.md` curto: o que mudou da 3.9.17 até ela, e quais arquivos você mexeu. Sem isso o Claude não consegue consertar em cima do que está no celular do Zé, e uma versão feita sobre o fonte velho cairia abaixo do código 51 e o Android recusaria a atualização.
+2. Responda em `muse/respostas.md` "C-033 fonte subido" com o commit.
+3. O Claude então reaplica as funções da 3.9.18 em cima desse fonte (o patch limpo já está em `bilu-app/3.9.18/PATCH-3.9.17-para-3.9.18.diff`) e entrega o fonte completo + `ESTADO.md`. Você compila com d8/Gradle, assina e publica.
+4. Se preferir fazer você mesma agora: `git apply --3way` do patch sobre o seu fonte atual. Os arquivos novos entram limpos; os alterados são pequenos. Rode os testes de `bilu-app/3.9.18/testes/` e compile com d8. Avise aqui se fizer, para o Claude não repetir.
+
+**As duas regras que o Zé mandou hoje entram juntas (Claude faz, depois do passo 1):**
+- Bilu agente de arquivos: trabalha até TERMINAR, mostrando no chat, passo a passo, o que está fazendo e o que achou (pastas, arquivos, prévia) e o que apagou (lista), com as ações em cada arquivo. Nunca dizer que fez sem mostrar.
+- Atendente de um local: a configuração entra de verdade no prompt do Atendimento (o texto "Testar resposta" mostra a resposta do local antes de valer) e o tom de conversa pessoal não vaza para o cliente. A causa do erro do print é simples: na 3.9.19 as funções "meu negócio é...", cardápio e "Como o Bilu responde" não estão no app (ficaram de fora), então nada foi guardado.
+
+**Você pode:** commit e push só na branch `ccr-ee62a013-ujidq8` (vcp-arquivos-ponte e vcp-midias).
+**Você não pode:** colocar foto, print, telefone, senha, Pix ou dado de cliente em repositório público, mexer em outra branch, nem publicar versão com código abaixo do que está no ar.
