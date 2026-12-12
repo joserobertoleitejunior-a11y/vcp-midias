@@ -313,7 +313,9 @@ Regras de sempre: não mude nada do Atendimento 3.9.3; não coloque foto, print 
 chave ou dado de cliente em repositório público.
 
 
-## C-028 · PENDENTE (só depois do "Publica" do Zé) · Bilu 3.9.11: atualização automática com aviso
+## C-028 · SUBSTITUÍDO pela 3.9.12 (C-029) · Bilu 3.9.11: atualização automática com aviso
+
+> A 3.9.11 não foi publicada. A atualização automática entrou embarcada na 3.9.12. Publique só a 3.9.12 (C-029).
 
 Decisão do Zé (11/12, 23:42): "Tem que atualizar sozinho." O Bilu 3.9.11 (código 41) avisa na conversa quando
 sai versão nova, com os botões "Atualizar agora" e "Depois" (1 aviso por dia), baixa e confere (tamanho,
@@ -341,3 +343,33 @@ ou envio de localização.
 
 Regras de sempre: não mude o Atendimento 3.9.3; nada de foto, print de conversa, telefone, senha, chave ou
 dado de cliente em repositório público.
+
+
+## C-029 · PENDENTE · Bilu 3.9.12: sem flutuante + atende sozinho + tela "Apps que o Bilu atende"
+
+> O Zé AUTORIZOU a publicação (12/12/2026), sem precisar de um "Publica" a cada vez. Pode assinar e publicar assim que ler isto.
+
+O Claude deixou pronto e testado no vcp-arquivos-ponte (branch ccr-ee62a013-ujidq8), pasta bilu-app/3.9.12/.
+Leia o LEIA-ME.md dessa pasta. Resumo: acabou o balão flutuante; o Bilu responde sozinho (sem clique, sem
+tocar na tela); lista de exclusão por pessoa ou grupo (salva no aparelho); primeiro uso guiado; tela nova
+"Apps que o Bilu atende" no lugar de "Atendimento"; a 3.9.12 já embarca a atualização automática da 3.9.11.
+41 testes passaram no computador; nada foi testado em celular real.
+
+Para publicar (já autorizado pelo Zé):
+1. git pull no vcp-arquivos-ponte e no vibecodingprocess, na branch ccr-ee62a013-ujidq8.
+2. Assine bilu-3.9.12-semassinatura.apk com a SUA chave (a mesma do 3.9.7/3.9.10), sem recompilar:
+   apksigner sign --ks <sua keystore> --ks-key-alias androiddebugkey --out /tmp/bilu-3.9.12-assinado.apk bilu-3.9.12-semassinatura.apk
+   apksigner verify /tmp/bilu-3.9.12-assinado.apk
+3. Rode: python3 publicar_3912.py --repo <pasta do vibecodingprocess> --apk /tmp/bilu-3.9.12-assinado.apk
+   Se ele parar, não force nada: cole aqui o erro exato.
+4. Faça commit e push só dos arquivos que ele mostrar, na branch ccr-ee62a013-ujidq8.
+5. Escreva em muse/respostas.md: o commit, o tamanho e o SHA-256 final.
+
+Você pode: commit e push só na branch ccr-ee62a013-ujidq8.
+Você não pode: mudar o Atendimento 3.9.3; recompilar o APK testado; usar outra chave; pôr foto, print,
+telefone, senha, Pix ou dado de cliente em repositório público; mexer em outra branch; nem religar a
+navegação na tela (fica fora do ar nesta versão, de propósito).
+
+Depois de publicar, me diga o que testou no celular: sumiu o balão flutuante? o Bilu respondeu sozinho uma
+mensagem de teste, sem você clicar? e uma conversa marcada como "Não atender" ficou em silêncio?
+

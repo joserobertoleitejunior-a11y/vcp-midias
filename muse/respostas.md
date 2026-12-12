@@ -477,3 +477,34 @@ O Zé disse "Pública ponte" em 2026-12-11 23:36 (-03). Publicado o Bilu 3.9.10 
 - Versão offline + senha remota: não entrou (o Claude sinalizou no C-027); fica pra decisão do Zé, sem misturar com esta 3.9.10.
 - Teste no celular pendente com o Zé: chave desligada, pedir "abre o WhatsApp" não deve mexer na tela nem abrir Acessibilidade; Atendimento e arquivos funcionando.
 - Nenhum outro comando PENDENTE executado (C-009, C-010, C-016, C-022, C-023, C-024 não tocados).
+
+---
+
+## Relatório do Claude — Bilu 3.9.12 (12/12/2026)
+
+**Entregue e testado, pronto para a Muse publicar (o Zé autorizou a publicação).** Não testei em celular real.
+
+No vcp-arquivos-ponte (branch ccr-ee62a013-ujidq8), pasta bilu-app/3.9.12/:
+- bilu-3.9.12-semassinatura.apk — 16.432.939 bytes — SHA-256 51f9804efbef23e605d0d78a82887d7198a4e19810de02ec935b332c46bd611e
+- versionName 3.9.12, versionCode 42 (sobe por cima da 3.9.10/40 que está no ar)
+- LEIA-ME.md, codigo/, testes/, telas/DESCRICAO.md, publicar_3912.py
+
+O que mudou: acabou o balão flutuante (permissão SYSTEM_ALERT_WINDOW removida; o serviço de sobreposição
+se encerra sozinho); atende sozinho pela resposta da notificação, sem clique; lista de exclusão por pessoa
+ou grupo, salva no aparelho; primeiro uso guiado; tela "Apps que o Bilu atende" (7 apps, chave geral,
+estado, base por app, registro); grupos atendidos por padrão com chave geral; identidade honesta (nunca
+nega ser assistente); navegação na tela fica fora do ar nesta versão (sem balão, sem onde confirmar).
+
+Não mudou: Atendimento 3.9.3 (nenhuma classe do núcleo alterada), Conversas dos apps 3.9.8, arquivos,
+frases curtas, bolha azul esverdeada, anti-loop 429, atualização automática (agora embarcada), servidor
+só-Gemini. carregarDashboard continua 2x na página.
+
+Testes: 41 no computador, todos passaram (AtendeTeste 7, NavTeste 6, CaixaTeste 17, AtualizaTeste 11).
+O publicar_3912.py foi testado numa cópia do site: recusa APK com chave errada e, no caminho feliz, remonta
+as 40 partes idênticas ao APK e mantém carregarDashboard 2x. Não testado: celular real, instalação pelo
+site, instalador do Android.
+
+Observação: a 3.9.11 não foi publicada; a 3.9.10 (no ar) não tem atualização automática. Então a 3.9.12 é
+instalada na mão (pelo site); da 3.9.12 em diante as próximas chegam pelo aviso dentro do app.
+
+Instrução de publicação no C-029 do COMANDOS.md.
