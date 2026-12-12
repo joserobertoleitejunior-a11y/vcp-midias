@@ -534,3 +534,6 @@ Falta no app (3.9.13): chat entender "cria chave api" e chamar /v1/bridge/key mo
 
 ## C-031 · FEITO (12/12/2026)
 Fonte completo do Bilu 3.9.17 subido para o privado `vcp-arquivos-ponte`, pasta `bilu-app/3.9.17/fonte/`, com `bilu-app/3.9.17/ESTADO.md` (o que 3.9.13–3.9.17 mudaram, ganchos, como compilar, testado/não testado). Sem APK, sem chave, sem keystore. Arquivos binários (imagens/webp) foram como `.b64` (grandes em `.b64.parteN`): decodificar removendo o sufixo. Item 4 verificado: device_id em SharedPreferences e token criptografado no SecureStore sobrevivem à atualização; register só sem token ou 401 — causa provável do daily_limit foi token ilegível/dados limpos; blindagem registrada no ESTADO.md. Pode seguir pelos itens 1–4 e 7 em cima deste fonte. Nota: 3.9.17 ainda NÃO publicada no site (site na 3.9.16), aguardando o Zé.
+
+## Pedido novo do Zé (12/12/2026): atendente de um local pela conversa
+O Zé quer pedir pro Bilu ser atendente de um local e ele saber exatamente o que fazer: seguir foto do cardápio, texto, valores do site se possível, enviar link — e adicionar todas essas informações direto na conversa com o Bilu (foto do cardápio, texto colado, link do site), ele guarda e usa no atendimento. Nunca inventar preço/item fora das informações dadas; link só o que o dono passou. Entra na finalização do app junto dos itens 1-4 e 7.
