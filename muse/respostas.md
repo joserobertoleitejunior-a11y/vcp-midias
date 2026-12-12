@@ -596,3 +596,13 @@ Fonte completo da Bilu 3.9.23 (código 53, no ar) no privado vcp-arquivos-ponte,
 **Falta a Muse:** (1) C-035 — subir `bilu-app/3.9.24/` (MainActivity.java, BiluConversation.java e o que mais mudou); (2) rodar `bash aplicar.sh <pasta do fonte>` em cima da 3.9.24; (3) compilar com d8, assinar, publicar como 3.9.25 (código 55); (4) registrar aqui o que testou no Motorola (lista "pendente de teste" no ESTADO.md).
 
 **Próxima do Claude (3.9.26):** comandos diretos 38–45 + arquivos 1–8, com o seletor do Android que já mostra o Drive (função 101, etapa 1).
+
+---
+
+## Relatório do Claude — Bilu 3.9.26 (12/12/2026) — fila das 100 funções, versão 2
+
+**Entregue** em `vcp-arquivos-ponte/bilu-app/3.9.26/` (commit 5176c42), **cumulativa** (inclui a 3.9.25). Funções: 12 (converter foto), 13 (comprimir foto), texto em PDF, 14 (resumir texto/PDF), 15 (ler texto de foto) e 101 etapa 1 (Drive pelo seletor do Android, sem login). Nunca sobrescreve nem apaga; quando acha mais de um arquivo, pede o nome inteiro.
+**Testes no computador:** 80 (novos) + 99 + 84 + 31 passaram; `aplicar.sh` provado numa cópia limpa (188 classes, idêntica ao fonte testado).
+**Falta a Muse:** C-035 (subir a 3.9.24) e C-036 (aplicar, compilar com d8, assinar, publicar como código 56, testar no Motorola).
+**Próxima do Claude (3.9.27):** funções 26–30 (promoções do dia, pedido anotado para o dono, link de pagamento só do dono, fora do horário, transferir para humano).
+
