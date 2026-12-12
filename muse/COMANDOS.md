@@ -390,6 +390,8 @@ Você pode: commit/push só na branch ccr-ee62a013-ujidq8. Você não pode: chav
 
 ## C-031 · PENDENTE · Fonte completo no privado + servidor corrigido (12/12/2026)
 
+> **Pedido novo do Zé (12/12): Bilu como atendente de um local, configurável pela conversa.** Ele manda a foto do cardápio, cola o texto ou passa o link do site na conversa com o Bilu, e o Bilu guarda, organiza e usa no Atendimento. Regras: nunca inventar preço nem item; se não souber, diz que vai confirmar; link só o que o dono passou. O Claude vai construir isso em cima da base de conhecimento e da transcrição de cardápio que já existem. Por isso, no ESTADO.md da C-031, diga em quais arquivos ficam a base de conhecimento do negócio, a transcrição de cardápio e o envio da resposta automática.
+
 > O Zé pediu ao Claude finalizar o app. O Claude NÃO tem o fonte das versões 3.9.13–3.9.17 (só a Muse tem). Sem ele não dá para construir os itens do app.
 
 1. **Servidor (já feito pelo Claude):** `bilu-chat` v23 no ar = seu arquivo com as regras de verdade + conserto da checagem prévia (204 sem corpo; o "Failed to fetch" do Compartilhar tinha voltado quando a função foi republicada). O arquivo `muse/bilu-chat-index.ts` já tem o conserto: **de agora em diante, republique SEMPRE a partir dele**, nunca de uma cópia antiga.
