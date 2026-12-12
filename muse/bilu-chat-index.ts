@@ -54,13 +54,15 @@
 // Contadores/plano ficam no Postgres via RPC (ver 01-tabelas-e-politicas.sql),
 // chamados com a service role key que o Supabase injeta na função.
 
+// 204 (checagem prévia do navegador/CORS) NÃO pode ter corpo: no Deno, Response 204
+// com corpo lança erro e vira 500 (o "Failed to fetch" do Compartilhar).
 const json = (code, obj) =>
-  new Response(JSON.stringify(obj), {
+  new Response(code === 204 || code === 205 || code === 304 ? null : JSON.stringify(obj), {
     status: code,
     headers: {
       "content-type": "application/json; charset=utf-8",
       "access-control-allow-origin": "*",
-      "access-control-allow-headers": "authorization, content-type",
+      "access-control-allow-headers": "authorization, content-type, x-owner-code",
       "access-control-allow-methods": "GET, POST, OPTIONS",
     },
   });

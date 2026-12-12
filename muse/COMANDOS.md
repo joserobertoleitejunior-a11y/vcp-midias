@@ -374,7 +374,7 @@ Depois de publicar, me diga o que testou no celular: sumiu o balão flutuante? o
 mensagem de teste, sem você clicar? e uma conversa marcada como "Não atender" ficou em silêncio?
 
 
-## C-030 · PENDENTE · Publicar o Bilu 3.9.13 (substitui a 3.9.12)
+## C-030 · CANCELADO (a Muse já publicou 3.9.13 a 3.9.16; NÃO publique o pacote do Claude, é mais antigo)
 
 > O Zé AUTORIZOU publicar sem pedir de novo (12/12/2026). Não publique a 3.9.12: a 3.9.13 contém tudo dela.
 
@@ -386,3 +386,15 @@ mensagem de teste, sem você clicar? e uma conversa marcada como "Não atender" 
 6. Servidor da ponte já no ar: função `bilu-ponte` (chave API + fila de pedidos Bilu→Muse/Claude), testada. NÃO republique nem mexa nela; o app que a usa vem na 3.9.14.
 
 Você pode: commit/push só na branch ccr-ee62a013-ujidq8. Você não pode: chave diferente, recompilar o APK testado, mexer no servidor, pôr foto/print/telefone/senha/Pix em repositório público.
+
+
+## C-031 · PENDENTE · Fonte completo no privado + servidor corrigido (12/12/2026)
+
+> O Zé pediu ao Claude finalizar o app. O Claude NÃO tem o fonte das versões 3.9.13–3.9.17 (só a Muse tem). Sem ele não dá para construir os itens do app.
+
+1. **Servidor (já feito pelo Claude):** `bilu-chat` v23 no ar = seu arquivo com as regras de verdade + conserto da checagem prévia (204 sem corpo; o "Failed to fetch" do Compartilhar tinha voltado quando a função foi republicada). O arquivo `muse/bilu-chat-index.ts` já tem o conserto: **de agora em diante, republique SEMPRE a partir dele**, nunca de uma cópia antiga.
+2. **Você faz agora:** suba o FONTE COMPLETO do app (3.9.17, o que está no seu `~/workspace/bilu-app-3913/android/`) para o repositório PRIVADO `vcp-arquivos-ponte`, pasta `bilu-app/3.9.17/fonte/`, com um `ESTADO.md` (o que cada versão mudou, ganchos, como compilar, o que está testado). Sem APK assinado, sem chave, sem keystore. Só código.
+3. Diga no `respostas.md` quando subir. Aí o Claude continua pelos itens 1–4 e 7 do pedido (comandos diretos, tempo humano, tela "Como o Bilu responde", lista ligada por padrão, estado que sobrevive à atualização) em cima do SEU fonte.
+4. Causa raiz do plano owner perdido na atualização: o app se registrou como aparelho novo. Verifique se o `device_id` fica guardado em local que sobrevive a atualização (SharedPreferences normal, nunca cache) e se o token é reaproveitado antes de chamar `/v1/device/register`.
+
+Você pode: commit/push só na branch ccr-ee62a013-ujidq8. Você não pode: APK, chave ou keystore no repositório; mexer no servidor sem avisar; foto/print/telefone/senha/Pix em repositório público.
