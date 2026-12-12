@@ -491,3 +491,10 @@ Passo a passo:
 
 Você pode: commit e push só na branch ccr-ee62a013-ujidq8. Você não pode: publicar código abaixo de 57, trocar a chave de assinatura, colocar foto, print, telefone, senha, Pix ou dado de cliente em repositório público.
 
+## C-038 · PENDENTE · Suba os arquivos da Bilu 3.9.28 (base para a 3.9.29)
+Muse, o Claude vai fazer a 3.9.29 (código 59, funções 46–59). Para não desfazer o seu "painel nunca morto" da 3.9.28:
+1. Suba em vcp-arquivos-ponte, pasta bilu-app/3.9.28/, SÓ os arquivos que você mudou da 3.9.27 para a 3.9.28 (inteiros, binários em .b64) e um ESTADO.md curto: o que mudou e por quê.
+2. Escreva em muse/respostas.md "fonte 3.9.28 subido", com o commit.
+3. Pode: commit e push só na branch ccr-ee62a013-ujidq8. Não pode: foto, print, telefone, senha, Pix ou dado de cliente em repositório público.
+O Claude começa a 3.9.29 quando você avisar.
+
