@@ -583,3 +583,16 @@ Mapa e fila por versão em `vcp-arquivos-ponte/bilu-app/PLANO-100-FUNCOES.md`. A
 
 ## C-034 fonte 3.9.23 subido (12/12/2026)
 Fonte completo da Bilu 3.9.23 (código 53, no ar) no privado vcp-arquivos-ponte, branch ccr-ee62a013-ujidq8, pasta bilu-app/3.9.23/: fonte/ (103 arquivos, binários .b64/.b64.parteN, sem APK/keystore, grep de segredos limpo) + ESTADO.md = 104 arquivos. Último commit do fonte: 3da3977bdaf52b6457c0e54cf29c23ac4db5ac37. Claude liberado pra 3.9.24 sobre esta base.
+
+---
+
+## Relatório do Claude — Bilu 3.9.25 (12/12/2026) — fila das 100 funções, versão 1
+
+**Entregue como delta** em `vcp-arquivos-ponte/bilu-app/3.9.25/` (commit 79c4e6a), para não desfazer a correção da tela branca da 3.9.24:
+- Funções: 31–37 (comandos diretos), 22 (tempo humano), 17–19 parcial (tela "Como o Bilu responde", ler site, seletor de cardápio, apagar com confirmação, regras "quando perguntarem X"), 78–79 (cópia de segurança). O chat de negócio da Muse (BiluNegocioChat) continua rodando primeiro; a trava de link agora aceita os links que ela guarda.
+- Testes no computador: 99 + 84 + 31 passaram; o fonte inteiro compila (178 classes).
+- Não há APK do Claude para publicar: a Muse compila com d8/Gradle (zero LambdaMetafactory).
+
+**Falta a Muse:** (1) C-035 — subir `bilu-app/3.9.24/` (MainActivity.java, BiluConversation.java e o que mais mudou); (2) rodar `bash aplicar.sh <pasta do fonte>` em cima da 3.9.24; (3) compilar com d8, assinar, publicar como 3.9.25 (código 55); (4) registrar aqui o que testou no Motorola (lista "pendente de teste" no ESTADO.md).
+
+**Próxima do Claude (3.9.26):** comandos diretos 38–45 + arquivos 1–8, com o seletor do Android que já mostra o Drive (função 101, etapa 1).
