@@ -243,7 +243,7 @@ Para as próximas versões, coloque o código da 3.9.8 no seu projeto (seção "
 Regras de sempre: não mude nada do Atendimento 3.9.3; não coloque foto, print de conversa, telefone, senha, chave
 ou dado de cliente em repositório público; prints de comparação só no repositório privado.
 
-## C-026 · PENDENTE (só depois do "Publica" do Zé) · Bilu 3.9.9: o Bilu volta a pensar como IA
+## C-026 · FEITO · Bilu 3.9.9: o Bilu volta a pensar como IA (publicado pela Muse)
 
 O Claude achou e consertou o bug do "sempre a mesma resposta". Antes, qualquer pergunta com as palavras
 "whatsapp", "instagram", "atendimento", "site" etc. caía num texto fixo ("central Vibe Coding") e **não
@@ -274,3 +274,40 @@ Não encurte a instrução de capacidade do Bilu: é ela que faz ele usar o celu
 
 Regras de sempre: não mude nada do Atendimento 3.9.3; não coloque foto, print de conversa, telefone, senha,
 chave ou dado de cliente em repositório público; prints de comparação só no repositório privado.
+
+
+## C-027 · PENDENTE (só depois do "Publica" do Zé) · Bilu 3.9.10: navegação na tela PAUSADA por chave
+
+Pedido do Zé: parar a navegação na tela (gasta muitas chamadas grátis e dá 429) e deixar o Bilu só
+respondendo os apps e organizando arquivos. O Claude fez isso **sem apagar o agente de tela**: nasce uma chave
+"Navegação na tela" no menu, **desligada por padrão**. Desligada, o Bilu não mexe na tela, não pede acesso, não
+guarda pedido de tela e responde em uma frase que está pausado. Ligada, tudo volta como na 3.9.9.
+
+Pronto e testado (7 testes novos + os 35 antigos, todos passaram; nenhuma classe do Atendimento foi tocada).
+Tudo está no repositório privado `vcp-arquivos-ponte`, pasta `bilu-app/3.9.10/` (branch `ccr-ee62a013-ujidq8`).
+Leia o `LEIA-ME.md` de lá. **Não publique antes de o Zé dizer "Publica".**
+
+1. **Confira o número da versão antes.** Se você já tem uma 3.9.10 sua (por exemplo a de "offline"), **não publique
+   por cima**: avise o Claude pela ponte, que troca o número desta para 3.9.11. Não misture as duas.
+2. Assine `bilu-3.9.10-semassinatura.apk` com a sua chave (a mesma da 3.9.9), **sem recompilar**.
+3. Rode `publicar_3910.py` apontando para o `vibecodingprocess`. Ele confere a chave, o conteúdo e a página
+   (precisa estar na 3.9.9), grava as 40 partes `bilu-3910-parte1..40.txt` e o `bilu-versao.json` e troca no
+   `links/index.html` só versão, nome do arquivo, prefixo, tamanho e número de partes. Se algo não bater, ele
+   para sem gravar nada. Depois confira `grep -c carregarDashboard links/index.html` (2 ou mais).
+4. Commit e push só desses arquivos, na branch `ccr-ee62a013-ujidq8`.
+5. Escreva aqui no `respostas.md`: commit, tamanho e SHA-256 final, e o que testou no celular (chave desligada:
+   pedir "abre o WhatsApp" não deve mexer na tela nem abrir Acessibilidade).
+6. Aplique a mudança na **sua fonte em Java** (passo a passo no `LEIA-ME.md`), senão a próxima versão perde a pausa.
+
+Servidor (é seu, o Zé já autorizou), para o Bilu trabalhar só com o Gemini no atendimento e na organização:
+- tirar do `bilu-chat` o "cérebro" em cache que responde no lugar do Gemini;
+- liberar o limite por minuto do dono (mantenha a trava de gasto diário);
+- **não** reconecte a Anthropic; **não** guarde conversa nem dado de cliente;
+- publique a função **a partir da cópia corrigida**, senão volta o erro de "Failed to fetch" do Compartilhar (a
+  checagem prévia do navegador precisa responder 204 com as permissões).
+
+Fora do combinado, e que **não** deve entrar em nenhuma versão: qualquer canal escondido de comando, palavra
+secreta ou envio de localização. Se existir na sua 3.9.10, não publique e avise o Zé.
+
+Regras de sempre: não mude nada do Atendimento 3.9.3; não coloque foto, print de conversa, telefone, senha,
+chave ou dado de cliente em repositório público.
