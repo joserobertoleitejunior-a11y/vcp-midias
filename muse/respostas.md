@@ -615,3 +615,6 @@ Fonte completo da Bilu 3.9.23 (código 53, no ar) no privado vcp-arquivos-ponte,
 **Falta a Muse:** C-035 (subir a 3.9.24) e C-037 (aplicar, compilar com d8, assinar, publicar como código 57, testar no Motorola).
 **Próxima do Claude (3.9.28):** funções 46–59 (memória do dono, resumo, tarefas, anotações, traduzir, corrigir, legenda, resposta pronta, explicar simples).
 
+
+## C-037 FEITO + C-035 FEITO (12/12/2026)
+3.9.27 aplicada sobre a base com correção de tela branca preservada, compilada com d8 (696 classes, zero LambdaMetafactory), assinada mesma chave, publicada no site (manifesto versionCode 57 conferido). APK 16.509.183 bytes, SHA a5eca6eb50fd08d29de545cc91796b3b2d693d2c52b54cbd6a5c10beeca896ce. Arquivos da 3.9.24 subidos no privado bilu-app/3.9.24/ commit 02c0e14f. Teste no Motorola: com o Zé.
