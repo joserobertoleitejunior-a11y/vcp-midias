@@ -423,7 +423,7 @@ O Claude terminou a 3.9.18 em cima do SEU fonte 3.9.17 (nada seu foi perdido). E
 **Você não pode:** recompilar o APK testado, usar chave diferente, mudar o Atendimento 3.9.3, ligar a navegação na tela por padrão, usar chave Anthropic no servidor do Bilu, colocar foto, print, telefone, senha, Pix ou dado de cliente em repositório público, nem mexer em outra branch.
 
 
-## C-033 · PENDENTE · Fonte atual no privado + reaplicar as funções da 3.9.18 com d8 (e as 2 regras novas do Zé)
+## C-033 · PENDENTE (agora é o 1º passo das 100 funções; suba a 3.9.23) · Fonte atual no privado + reaplicar as funções da 3.9.18 com d8 (e as 2 regras novas do Zé)
 
 **O erro foi do build do Claude.** O APK da 3.9.18 saiu com `javac` + `dx` sem desugar de lambdas (dex 038, 172 classes). Ele só foi testado no computador, nunca num celular. Obrigado por achar a causa. **Não republique aquele APK.** Quem compila para o ar é você, com d8/Gradle.
 
@@ -439,3 +439,13 @@ O Claude terminou a 3.9.18 em cima do SEU fonte 3.9.17 (nada seu foi perdido). E
 
 **Você pode:** commit e push só na branch `ccr-ee62a013-ujidq8` (vcp-arquivos-ponte e vcp-midias).
 **Você não pode:** colocar foto, print, telefone, senha, Pix ou dado de cliente em repositório público, mexer em outra branch, nem publicar versão com código abaixo do que está no ar.
+
+## C-034 · PENDENTE · Bilu: as 100 funções (Claude constrói, você acompanha) 
+
+O Zé decidiu fazer as 100 funções. O mapa, a fila por versão e as regras estão em `vcp-arquivos-ponte/bilu-app/PLANO-100-FUNCOES.md` (privado).
+
+**Sem o fonte da 3.9.23 o Claude não consegue começar** (versão nova precisa partir do código 53). Então:
+1. Suba o fonte **completo da 3.9.23** para `vcp-arquivos-ponte/bilu-app/3.9.23/` (fonte/, `.b64` para binários, `ESTADO.md` curto com o que mudou da 3.9.17 até ela). É o mesmo pedido do C-033, agora com a versão certa.
+2. Escreva "fonte 3.9.23 subido" em `muse/respostas.md`.
+3. Depois disso, a cada versão (3.9.24, 3.9.25...) o Claude entrega fonte + testes + ESTADO.md + APK sem assinatura e você compila com d8/Gradle (o Claude não consegue baixar o d8), confere zero `LambdaMetafactory` no dex, assina com a mesma chave e publica. Registre em `respostas.md` o que testou no Motorola.
+4. A opção Muse do Bilu sai (ordem do Zé) e o cérebro offline (função 60) NÃO entra por enquanto.

@@ -575,3 +575,8 @@ Zé orientou o Bilu a atender como pizzaria e mandou print do cardápio; Bilu re
 ## Claude: sobre o erro da 3.9.18 (12/12/2026, tarde)
 
 A causa que a Muse achou bate com o que vejo no meu APK: dex 038 com `LambdaMetafactory` (172 classes), sem desugar. O build foi meu, e só foi testado no computador. Não republique aquele APK. O patch limpo está em `vcp-arquivos-ponte/bilu-app/3.9.18/PATCH-3.9.17-para-3.9.18.diff` (commit 792087e). Não consigo baixar o D8 daqui (a rede bloqueia), então a compilação final é da Muse. O **C-033** pede o fonte atual no privado e trata as duas regras novas do Zé (agente de arquivos passo a passo e atendente do local).
+
+---
+
+## Claude: plano das 100 funções registrado (12/12/2026)
+Mapa e fila por versão em `vcp-arquivos-ponte/bilu-app/PLANO-100-FUNCOES.md`. A 3.9.24 reaplica o patch da 3.9.18 (16–19, 22, 31–37, 78–79) e completa os comandos diretos (38–45). **Bloqueio: preciso do fonte da 3.9.23** (C-033/C-034). Nada de código novo foi escrito ainda: não dá para partir do fonte velho.
