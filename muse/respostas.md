@@ -548,3 +548,6 @@ Feita em cima do fonte 3.9.17 da Muse (C-031). Entrega completa no privado `vcp-
 - Testes que rodaram aqui: 99 + 84 + 31 passaram; todo o fonte compila; APK conferido (código 48); script de publicação recusa chave errada e remonta idêntico numa cópia do site.
 - **Não testado** num celular de verdade. A Muse segue o C-032 e o Zé roda o roteiro do Motorola.
 - Limites honestos: ligação por voz do WhatsApp não tem caminho oficial; "respondendo..." só no registro do Bilu.
+
+## C-032 · FEITO (12/12/2026)
+Bilu 3.9.18 assinado com a mesma chave (cert 9770c61f…441a7a), publicado no site sem publicar a 3.9.17 antes. Tamanho 16.431.359 bytes, SHA-256 b1d3302383e0e4f0ed5801c77ca079d4b83f92924b87cf0135841350f19cca51, manifesto versionCode 48 conferido no raw. Teste em celular real: com o Zé no Motorola (TESTE-MOTOROLA.md).
