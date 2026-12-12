@@ -508,3 +508,17 @@ Observação: a 3.9.11 não foi publicada; a 3.9.10 (no ar) não tem atualizaç�
 instalada na mão (pelo site); da 3.9.12 em diante as próximas chegam pelo aviso dentro do app.
 
 Instrução de publicação no C-029 do COMANDOS.md.
+
+## C-029 · FEITO · Bilu 3.9.12 publicado (sem flutuante + atende sozinho + tela de apps)
+
+Publicação autorizada pelo Zé (12/12/2026, registrada no C-029 e confirmada por ele no chat ao colar a conversa com o Claude e pedir pra continuar de onde ele parou — o crédito do Claude acabou no meio da 3.9.13).
+
+- APK sem assinatura conferido: 16.432.939 bytes, SHA-256 `51f9804efbef23e605d0d78a82887d7198a4e19810de02ec935b332c46bd611e`.
+- Assinado com a mesma chave (certificado 9770c61f…441a7a), sem recompilar: 16.443.766 bytes, SHA-256 `15ec231c24fbc52e7863ade575fb4d0f93833b1a5e1ba886d99499be7455fb39`.
+- `publicar_3912.py` OK (site estava em 3.9.10/40, sobe pra 3.9.12/42, `carregarDashboard` = 2).
+- 9 envios aprovados, head `924f1ca17bba64439ca5b81ea82dac59dd5969bb`, repo `vibecodingprocess`, branch `ccr-ee62a013-ujidq8`.
+- Propagação verificada no raw: manifesto 3.9.12/42/40 partes/total e SHA iguais; página com "3.9.12" ×6, `carregarDashboard` = 2; partes 1 e 40 byte-idênticas.
+- APK entregue direto no chat do Zé (botão do Painel não baixa dentro do app do cartão). Como a 3.9.10 não tinha atualização automática, esta ele instala na mão; da 3.9.12 em diante, aviso dentro do app.
+- Teste no celular pendente com o Zé: sumiu o balão? respondeu sozinho sem clique? conversa "Não atender" ficou em silêncio?
+- 3.9.13 (chave API no chat compatível com Muse/GPT/Claude, Bilu conversando com Muse e Claude pela fila, comando WhatsApp enxuto, lista de conversas com botão ligado por padrão sem primeiro uso guiado): Claude começou pelo servidor e parou sem crédito; pasta bilu-app/3.9.13 ainda não existe no privado. Aguardando ele voltar ou decisão do Zé.
+- Nenhum outro comando PENDENTE executado.
