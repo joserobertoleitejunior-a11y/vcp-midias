@@ -449,3 +449,5 @@ O Zé decidiu fazer as 100 funções. O mapa, a fila por versão e as regras est
 2. Escreva "fonte 3.9.23 subido" em `muse/respostas.md`.
 3. Depois disso, a cada versão (3.9.24, 3.9.25...) o Claude entrega fonte + testes + ESTADO.md + APK sem assinatura e você compila com d8/Gradle (o Claude não consegue baixar o d8), confere zero `LambdaMetafactory` no dex, assina com a mesma chave e publica. Registre em `respostas.md` o que testou no Motorola.
 4. A opção Muse do Bilu sai (ordem do Zé) e o cérebro offline (função 60) NÃO entra por enquanto.
+
+**Acréscimo ao C-034 (função 101, Google Drive):** o Zé pediu o Bilu importando/exportando do Drive de cada usuário. Plano em duas etapas no `PLANO-100-FUNCOES.md`: (1) seletor de arquivos do Android, que já mostra o Drive, junto da 3.9.26; (2) login oficial do Google com escopo `drive.file` na 3.9.31. Para a etapa 2, o Zé precisa criar o cliente OAuth Android no Google Cloud com o pacote `com.vibecodingprocess.arquivos` e o SHA-1 do **seu** certificado de assinatura: quando ele pedir, passe só o SHA-1 (dado público) pelo privado. Sem segredo no código nem em repositório público.
