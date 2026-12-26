@@ -618,3 +618,30 @@ Fonte completo da Bilu 3.9.23 (código 53, no ar) no privado vcp-arquivos-ponte,
 
 ## C-037 FEITO + C-035 FEITO (12/12/2026)
 3.9.27 aplicada sobre a base com correção de tela branca preservada, compilada com d8 (696 classes, zero LambdaMetafactory), assinada mesma chave, publicada no site (manifesto versionCode 57 conferido). APK 16.509.183 bytes, SHA a5eca6eb50fd08d29de545cc91796b3b2d693d2c52b54cbd6a5c10beeca896ce. Arquivos da 3.9.24 subidos no privado bilu-app/3.9.24/ commit 02c0e14f. Teste no Motorola: com o Zé.
+
+## PEDIDO AO CLAUDE — PENDENTE — Base site incorporadora (2026-12-26)
+
+Pedido do Zé, registrado pela Muse. Preparação interna antecipada: ainda não há cliente fechado, nada foi prometido a cliente e nenhum prazo foi dado fora da equipe.
+
+### O que construir
+Base navegável de site institucional de incorporadora, prévia limpa, para o Zé aprovar antes de qualquer uso com cliente.
+
+- Início: slides de destaque, cartões de empreendimentos, bloco sobre com números da empresa, depoimentos e artigos recentes do blog.
+- Sobre: história, missão, visão e valores.
+- Empreendimentos: lista em cartões e página por empreendimento, com galeria de fotos com ampliação, ficha técnica e botão de WhatsApp com mensagem preenchida.
+- Blog: lista de artigos, página por artigo e contador de leituras.
+- Contato: dados de contato, formulário e mapa.
+- Botão Área do Morador ligando para portal externo (link de exemplo, editável).
+- Topo e rodapé completos em todas as páginas.
+- Painel administrativo com login, editável sem código: empreendimentos (fotos, ficha, status), slides/textos/números/depoimentos da inicial, artigos do blog, textos do Sobre, dados de contato e mensagens recebidas pelo formulário.
+
+### Regras desta base
+- Dados de exemplo genéricos e identidade neutra premium. Nenhum dado de cliente real.
+- Sem proposta, sem preço e sem condição comercial dentro da prévia.
+- Nada de preço, Pix, chave, senha real ou dado pessoal em repositório público. Login do painel só como demonstração da base, sem credencial real embutida.
+- Não publicar em nome de cliente nem divulgar link público de cliente. Entrega é prévia navegável para aprovação do Zé.
+- Responsivo, leve no celular, letras e botões grandes e simples.
+- Sem gastar nada: nenhuma ferramenta, domínio, hospedagem ou crédito pago nesta preparação.
+
+### Entrega esperada
+Prévia navegável da base completa (site + painel) para o Zé testar no Motorola e aprovar, corrigir ou descartar. Se o cliente fechar depois, troca-se identidade, textos, fotos e dados pelos reais.
